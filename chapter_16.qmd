@@ -1,4 +1,4 @@
-# Climate change: The ultimate challenge for economics
+# Climate Change: The Ultimate Challenge for Economics
 
 ## Climate change looms over our future
 
@@ -43,6 +43,6 @@ In the equations, c(t) is consumption; y(t) are other endogenous variables (such
 
 **References:**
 
--   Nobel Prize Lecture by William D. Nordhaus and Paul M. Romer.
+- Nobel Prize Lecture by William D. Nordhaus and Paul M. Romer.
 
--   Nordhaus, W. (2019). Climate change: The ultimate challenge for economics. American Economic Review, 109, 1991-2014.
+- Nordhaus, W. (2019). Climate change: The ultimate challenge for economics. American Economic Review, 109, 1991-2014.

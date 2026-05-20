@@ -26,7 +26,7 @@
 
 ## Steps to make decision under future design
 
--   Dialogue and decision-making with each generation
+- Dialogue and decision-making with each generation
 
 ![](figures/L6/L6_14.png){width="600" height="400"}
 
@@ -36,9 +36,9 @@
 
 ## Changes caused by FD
 
--   Awareness of things that do not change
--   Freedom from preconditions that cannot be noticed from the perspective of the current generation
--   Growth of free will and awareness that it is we who can change the future for the better
+- Awareness of things that do not change
+- Freedom from preconditions that cannot be noticed from the perspective of the current generation
+- Growth of free will and awareness that it is we who can change the future for the better
 
 ## Academic background of FD research
 

@@ -1,4 +1,4 @@
-# How new technology can drive sustained growth
+# How New Technology Can Drive Sustained Growth
 
 The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel has been awarded 57 times to 99 laureates between 1969 and 2025. Click on the links to get more information.
 
@@ -16,15 +16,15 @@ The Royal Swedish Academy of Sciences has decided to award the Sveriges Riksbank
 
 ![](figures/L20/L20_1.png){fig-align="center"}
 
--   “for having explained innovation-driven economic growth”
+- “for having explained innovation-driven economic growth”
 
 with one half to Joel Mokyr
 
--   “for having identified the prerequisites for sustained growth through technological progress”
+- “for having identified the prerequisites for sustained growth through technological progress”
 
 and the other half jointly to Philippe Aghion and Peter Howitt
 
--   “for the theory of sustained growth through creative destruction”
+- “for the theory of sustained growth through creative destruction”
 
 ### Punch line
 
@@ -46,9 +46,9 @@ Economic stagnation is a period characterized by slow or no growth, often with h
 
 Key Characteristics and Causes:
 
--   Low Growth & Employment: GDP growth is consistently minimal or non-existent, frequently accompanied by high unemployment rates.
--   Stagnant Wages: Income levels for workers fail to rise, limiting consumer purchasing power and demand.
--   Lack of Investment/Innovation: Businesses may reduce investment, and innovation slows down, often caused by structural issues or an aging workforce.
+- Low Growth & Employment: GDP growth is consistently minimal or non-existent, frequently accompanied by high unemployment rates.
+- Stagnant Wages: Income levels for workers fail to rise, limiting consumer purchasing power and demand.
+- Lack of Investment/Innovation: Businesses may reduce investment, and innovation slows down, often caused by structural issues or an aging workforce.
 
 ### The forces behind progress
 

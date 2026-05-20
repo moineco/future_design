@@ -1,4 +1,4 @@
-# Future failures: Disruption of C-cycle and N-cycle
+# Future Failures: Disruption of C-Cycle and N-Cycle
 
 About 99% of the mass of the human body is made up of six elements: oxygen, carbon, hydrogen, nitrogen, calcium, and phosphorus.
 
@@ -30,11 +30,11 @@ Mangroves, tidal marshes, and seagrasses have been recognized as blue carbon coa
 
 ### Effects of Changing the Carbon Cycle
 
--   All of this extra carbon needs to go somewhere. So far, land plants and the ocean have taken up about 55 percent of the extra carbon people have put into the atmosphere while about 45 percent has stayed in the atmosphere. Eventually, the land and oceans will take up most of the extra carbon dioxide, but as much as 20 percent may remain in the atmosphere for many thousands of years.
+- All of this extra carbon needs to go somewhere. So far, land plants and the ocean have taken up about 55 percent of the extra carbon people have put into the atmosphere while about 45 percent has stayed in the atmosphere. Eventually, the land and oceans will take up most of the extra carbon dioxide, but as much as 20 percent may remain in the atmosphere for many thousands of years.
 
--   The changes in the carbon cycle impact each reservoir. Excess carbon in the atmosphere warms the planet. Excess carbon in the ocean makes the water more acidic, putting marine life in danger.
+- The changes in the carbon cycle impact each reservoir. Excess carbon in the atmosphere warms the planet. Excess carbon in the ocean makes the water more acidic, putting marine life in danger.
 
--   Humans play a major role in the carbon cycle through activities such as the burning of fossil fuels or land development. As a result, the amount of carbon dioxide in the atmosphere is rapidly rising; it is already considerably greater than at any time in the last 3.6 million years.
+- Humans play a major role in the carbon cycle through activities such as the burning of fossil fuels or land development. As a result, the amount of carbon dioxide in the atmosphere is rapidly rising; it is already considerably greater than at any time in the last 3.6 million years.
 
 ### Greenhouse gas (GHG) emissions
 
@@ -44,11 +44,11 @@ GHG emissions accounting is an important factor in the design and implementation
 
 ## Nitrogen ($N$)
 
--   Nitrogen is everywhere! In fact, $N_2$ gas makes up about 78% of Earth's atmosphere by volume. Nitrogen is a key component of the bodies of living organisms. Nitrogen doesn't remain forever in the bodies of living organisms. Instead, it's converted from organic nitrogen back into $N_2$ gas by bacteria.
+- Nitrogen is everywhere! In fact, $N_2$ gas makes up about 78% of Earth's atmosphere by volume. Nitrogen is a key component of the bodies of living organisms. Nitrogen doesn't remain forever in the bodies of living organisms. Instead, it's converted from organic nitrogen back into $N_2$ gas by bacteria.
 
--   Having nitrogen around and being able to make use of it are two different things. We humans may not be able to fix nitrogen biologically, but we certainly do industrially! About 450 million metric tons of fixed nitrogen are made each year using a chemical method called the Haber-Bosch process, in which $N_2$ is reacted with hydrogen ($H_2$) at high temperatures. Most of this fixed nitrogen goes to make fertilizers we use on our lawns, gardens, and agricultural fields.
+- Having nitrogen around and being able to make use of it are two different things. We humans may not be able to fix nitrogen biologically, but we certainly do industrially! About 450 million metric tons of fixed nitrogen are made each year using a chemical method called the Haber-Bosch process, in which $N_2$ is reacted with hydrogen ($H_2$) at high temperatures. Most of this fixed nitrogen goes to make fertilizers we use on our lawns, gardens, and agricultural fields.
 
--   In general, human activity releases nitrogen into the environment by two main means: combustion of fossil fuels and use of nitrogen-containing fertilizers in agriculture. Both processes increase levels of nitrogen-containing compounds in the atmosphere.
+- In general, human activity releases nitrogen into the environment by two main means: combustion of fossil fuels and use of nitrogen-containing fertilizers in agriculture. Both processes increase levels of nitrogen-containing compounds in the atmosphere.
 
 ### Nitrogen cycle
 
@@ -56,15 +56,15 @@ The nitrogen cycle refers to the movement of nitrogen within and between the atm
 
 ![Figure: Nitrogen cycle](figures/L12/L12_4.jpg){width="400" height="300"}
 
--   The production and use of fertilizers for agricultural activities that increase the amount of nutrients in soil or water, especially nitrogen. These nutrients increase plant and algae growth. However, increased nutrient is not always a good thing.
+- The production and use of fertilizers for agricultural activities that increase the amount of nutrients in soil or water, especially nitrogen. These nutrients increase plant and algae growth. However, increased nutrient is not always a good thing.
 
 ![Figure: Algae growth](figures/L12/L12_5.jpg){width="400" height="300"}
 
--   Burning of fossil fuels releases nitrous oxide ($N_2O$), a greenhouse gas, into the atmosphere. The burning of fossil fuels also releases nitrogen oxides ($NO_x$), sulfur dioxide ($SO_2$), and carbon dioxide ($CO_2$) that react with water vapor, oxygen, and other chemicals to form acid rain.
+- Burning of fossil fuels releases nitrous oxide ($N_2O$), a greenhouse gas, into the atmosphere. The burning of fossil fuels also releases nitrogen oxides ($NO_x$), sulfur dioxide ($SO_2$), and carbon dioxide ($CO_2$) that react with water vapor, oxygen, and other chemicals to form acid rain.
 
--   Increased precipitation can increase erosion and thus increase the transport of nitrogen (and other chemical nutrients) into soils, freshwater environments, and coastal waters.
+- Increased precipitation can increase erosion and thus increase the transport of nitrogen (and other chemical nutrients) into soils, freshwater environments, and coastal waters.
 
--   Deforestation, habitat loss, and erosion can reduce the nutrient levels in soils.
+- Deforestation, habitat loss, and erosion can reduce the nutrient levels in soils.
 
 ### Organic nitrogen fertilizer use in wineries of Australia
 
@@ -84,8 +84,8 @@ The Haber--Bosch process, is the main industrial procedure for the production of
 
 Uses for Ammonia:
 
--   88% of ammonia is used to make fertilizers
--   Ammonia is oxidized to $NO_2$ and $NO_3$ for use in explosives
+- 88% of ammonia is used to make fertilizers
+- Ammonia is oxidized to $NO_2$ and $NO_3$ for use in explosives
 
 **References:**
 

@@ -1,6 +1,8 @@
-# Population growth and well-being
+# Population Growth and Well-Being
 
 ## World population is increasing steadily
+
+\[世界人口は着実に増加している\]
 
 The world population has been steadily growing over the past few decades. According to the United Nations, the world population reached 7.9 billion in 2021 and is expected to reach 9.7 billion by 2050.
 
@@ -10,9 +12,11 @@ Population growth has a significant impact on a wide range of issues, including 
 
 ![The size of the world population over last 12,000 years](figures/L7/L7_1.png){width="803"}
 
--   Current World Population: <https://www.worldometers.info/world-population/>
+- Current World Population: <https://www.worldometers.info/world-population/>
 
 ## World population density
+
+\[世界の人口密度\]
 
 The population density of the world varies greatly from region to region, with some areas being densely populated and others being sparsely populated.
 
@@ -34,7 +38,7 @@ Data source: United Nations, World Population Prospects (2022)
 
 ### One-Child Policy (1980-2015)
 
--   Goal: To curb rapid population growth, seen as a barrier to economic development.
+- Goal: To curb rapid population growth, seen as a barrier to economic development.
 
 The 1970s were a decade shaped by fears about overpopulation. As the world’s most populous country, China was never far from the debate. In 1979, China designed its one-child policy, which was rolled out nationally from 1980 to curb population growth by limiting couples to having just one child.
 
@@ -52,7 +56,7 @@ The one-child policy also led to a severe gender imbalance in the country. The t
 
 China scrapped its decades-old one-child policy in 2016, replacing it with a two-child limit which has failed to lead to a sustained upsurge in births.
 
--   Goal: To combat aging population and labor shortages.
+- Goal: To combat aging population and labor shortages.
 
 In the last few years, despite the end of the one-child policy in 2016 and the government encouraging larger families, fertility rates have dropped to one. The fall in fertility today is driven less by policy and more by social and economic changes.
 
@@ -64,13 +68,13 @@ China has formally revised its laws to allow couples to have up to three childre
 
 Source: <https://www.bbc.com/news/world-asia-china-58277473>
 
--   Goal: To improve the population structure and cope with an aging society.
+- Goal: To improve the population structure and cope with an aging society.
 
 ![China’s fertility rate](figures/L7/L7_10.png){fig-align="center" width="659"}
 
 Question: How a three-child policy might mean more children when the two-child version didn't and why birth restrictions have remained here at all given the demographic trend?
 
--   Generations of Chinese people have lived without siblings and are used to small families - affluence has meant less need for multiple children to become family-supporting workers, and young professionals say they'd rather give one child more advantages than spread their income among several kids.
+- Generations of Chinese people have lived without siblings and are used to small families - affluence has meant less need for multiple children to become family-supporting workers, and young professionals say they'd rather give one child more advantages than spread their income among several kids.
 
 ## World population growth rate
 
@@ -124,15 +128,15 @@ The second agricultural revolution is a term used to describe a period of agricu
 
 Some of the key innovations of the second agricultural revolution include:
 
--   **Mechanization**: The use of machines like tractors and plows made farming faster and more efficient.
+- **Mechanization**: The use of machines like tractors and plows made farming faster and more efficient.
 
--   **Chemical fertilizers**: Farmers began using synthetic fertilizers to improve soil fertility and crop yields.
+- **Chemical fertilizers**: Farmers began using synthetic fertilizers to improve soil fertility and crop yields.
 
--   **Irrigation**: The development of more efficient irrigation systems allowed farmers to grow crops in areas that were previously too dry or arid.
+- **Irrigation**: The development of more efficient irrigation systems allowed farmers to grow crops in areas that were previously too dry or arid.
 
--   **Selective breeding**: Farmers began selectively breeding crops and livestock to create stronger and more productive strains.
+- **Selective breeding**: Farmers began selectively breeding crops and livestock to create stronger and more productive strains.
 
--   **Crop rotation**: The practice of rotating crops between different fields to prevent soil depletion and pest infestations.
+- **Crop rotation**: The practice of rotating crops between different fields to prevent soil depletion and pest infestations.
 
 These innovations helped to increase food production, which in turn led to population growth and urbanization. The second agricultural revolution also paved the way for the development of modern agribusiness and the use of genetically modified crops.
 
@@ -148,13 +152,13 @@ The Green Revolution was primarily focused on developing countries in Asia, Lati
 
 Some of the key innovations of the Green Revolution include:
 
--   **High-yielding crop varieties**: Scientists developed new strains of crops such as wheat, rice, and maize that were more resistant to pests and diseases, had higher yields, and were more responsive to fertilizers.
+- **High-yielding crop varieties**: Scientists developed new strains of crops such as wheat, rice, and maize that were more resistant to pests and diseases, had higher yields, and were more responsive to fertilizers.
 
--   **Irrigation systems**: The development of efficient irrigation systems allowed farmers to grow crops in previously unsuitable areas.
+- **Irrigation systems**: The development of efficient irrigation systems allowed farmers to grow crops in previously unsuitable areas.
 
--   **Chemical fertilizers and pesticides**: The use of chemical fertilizers and pesticides increased crop yields and protected crops from pests and diseases.
+- **Chemical fertilizers and pesticides**: The use of chemical fertilizers and pesticides increased crop yields and protected crops from pests and diseases.
 
--   **Mechanization**: The use of tractors, combines, and other machinery made farming faster and more efficient.
+- **Mechanization**: The use of tractors, combines, and other machinery made farming faster and more efficient.
 
 The Green Revolution helped to increase food production in developing countries, and as a result, reduced hunger and malnutrition. However, there were also some negative consequences, including increased reliance on chemical fertilizers and pesticides, soil degradation, and the displacement of traditional farming practices.
 

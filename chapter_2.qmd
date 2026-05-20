@@ -1,4 +1,4 @@
-# Future design: Combination of three academic disciplines
+# Future Design: Combination of Three Academic Disciplines
 
 ## Three research areas
 
@@ -6,29 +6,29 @@ A field that combines three academic disciplines
 
 ![](figures/L2/L2_1.png){fig-align="center" width="300" height="250"}
 
--   Experimental Economics: What kind of interventions change behavioral habits and culture?
+- Experimental Economics: What kind of interventions change behavioral habits and culture?
 
--   Environmental Economics: How can we encourage economic activity to be more friendly to nature and the environment?
+- Environmental Economics: How can we encourage economic activity to be more friendly to nature and the environment?
 
--   Future Studies: How people, organizations, and society change by being conscious of the future?
+- Future Studies: How people, organizations, and society change by being conscious of the future?
 
 ![](figures/L2/L2_2.png){fig-align="center" width="400" height="250"}
 
 ## What is capitalism, where are the challenges?
 
--   Most countries in the world engage in competition and economic activities based on capitalism and market principles.
+- Most countries in the world engage in competition and economic activities based on capitalism and market principles.
 
--   Economic activities that permanently pursue profits (Katsuto Iwai, 2009, 2014)
+- Economic activities that permanently pursue profits (Katsuto Iwai, 2009, 2014)
 
 ![](figures/L2/L2_3.png){fig-align="center" width="350" height="200"}
 
 ## How do we deal with capitalism?
 
--   **Sustainability**
+- **Sustainability**
 
 The certainty that humanity, organizations, and society will continue.
 
--   **Future possibility**
+- **Future possibility**
 
 Scope of activities and distribution that future generations can achieve.
 
@@ -52,19 +52,19 @@ Inequality in industrial society: Various disparities and the importance of capi
 
 ### 15th-18th century
 
--   Transitional period from agricultural society to industrial society
+- Transitional period from agricultural society to industrial society
 
--   Differentiation based on geographical conditions (Products, resources, and labor from A to B)
+- Differentiation based on geographical conditions (Products, resources, and labor from A to B)
 
 ![](figures/L4/L4_1.png){width="600" height="400"}
 
 ### 19th-20th century
 
--   Industrial society during the growth period
+- Industrial society during the growth period
 
--   Differentiation by production process
+- Differentiation by production process
 
--   Importance of organizational tangible capital (factory/machine/transportation network)
+- Importance of organizational tangible capital (factory/machine/transportation network)
 
 Industrial society during the growth period
 
@@ -72,11 +72,11 @@ Industrial society during the growth period
 
 ### 21st century
 
--   Future post-industrial society (information age)
+- Future post-industrial society (information age)
 
--   Differentiation based on meaning and significance
+- Differentiation based on meaning and significance
 
--   Processing information, creating your own story
+- Processing information, creating your own story
 
 Future post-industrial society (information age)
 
@@ -96,15 +96,15 @@ Below is the profile of Homo Neanderthal:
 
 Source: <https://www.nationalgeographic.com/history/article/who-were-the-neanderthals>
 
--   Species: Homo neanderthalensis
--   Lived: from about 400,000 to 40,000 years ago
--   Where: across Europe and southwest and central Asia
--   Appearance: large nose, strong double-arched brow ridge, relatively short and stocky bodies
--   Brain size: at least 1,200 cm^3^ to 1,750 cm^3^
--   Height: about 1.50-1.75m
--   Weight: about 64-82kg
--   Diet: meat, plants and fungi, shellfish when available
--   Species named in: 1864 - Name meaning: 'human from the Neander Valley'
+- Species: Homo neanderthalensis
+- Lived: from about 400,000 to 40,000 years ago
+- Where: across Europe and southwest and central Asia
+- Appearance: large nose, strong double-arched brow ridge, relatively short and stocky bodies
+- Brain size: at least 1,200 cm^3^ to 1,750 cm^3^
+- Height: about 1.50-1.75m
+- Weight: about 64-82kg
+- Diet: meat, plants and fungi, shellfish when available
+- Species named in: 1864 - Name meaning: 'human from the Neander Valley'
 
 <!-- ## Calculate your Meaning in Life score -->
 
