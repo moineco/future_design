@@ -14,39 +14,39 @@ This course will consider the existence of *Future design* in an intersection of
 
 **Section 1: What is Future Design**
 
--   Lecture 1: Introduction to Future Design
+- Lecture 1: Introduction to Future Design
 
--   Lecture 2: Future Design: Combination of Three Academic Disciplines
+- Lecture 2: Future Design: Combination of Three Academic Disciplines
 
--   Lecture 3: Future Design: From the Perspective of Economics
+- Lecture 3: Future Design: From the Perspective of Economics
 
 **Section 2: Future Design and Environmental Economics**
 
--   Lecture 4: Population Growth and Well-Being
+- Lecture 4: Population Growth and Well-Being
 
--   Lecture 5: The Environment and Economics
+- Lecture 5: The Environment and Economics
 
--   Lecture 6: The Quality of the Environment
+- Lecture 6: The Quality of the Environment
 
--   Lecture 7: Globalization and the Environment
+- Lecture 7: Globalization and the Environment
 
--   Lecture 8: Market Failure: Public Goods, Public Bads and Externalities
+- Lecture 8: Market Failure: Public Goods, Public Bads and Externalities
 
--   Lecture 9: Future Failures: Disruption of $C$ Cycle and $N$ Cycle
+- Lecture 9: Future Failures: Disruption of $C$ Cycle and $N$ Cycle
 
 **Section 3: Future Design and Public Policy**
 
--   Lecture 10: The Economics of Biodiversity
+- Lecture 10: The Economics of Biodiversity
 
--   Lecture 11: A Safe Operating Space for Humanity
+- Lecture 11: A Safe Operating Space for Humanity
 
--   Lecture 12: How New Technology Can Drive Sustained Growth
+- Lecture 12: How New Technology Can Drive Sustained Growth
 
--   Lecture 13: Climate Change: The Ultimate Challenge for Economics
+- Lecture 13: Climate Change: The Ultimate Challenge for Economics
 
--   Lecture 14: Natural Experiments Help Answer Important Questions
+- Lecture 14: Natural Experiments Help Answer Important Questions
 
--   Lecture 15: How Institutions Affect Economic Development?
+- Lecture 15: How Institutions Affect Economic Development?
 
 <!-- ### Grading -->
 
