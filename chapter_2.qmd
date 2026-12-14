@@ -1,4 +1,4 @@
-# Future Design: Combination of Three Academic Disciplines
+# Future design: Combination of three academic disciplines
 
 ## Three research areas
 
@@ -20,19 +20,9 @@ A field that combines three academic disciplines
 
 - Economic activities that permanently pursue profits (Katsuto Iwai, 2009, 2014)
 
+- In our next class, we will discuss about the capitalism in detail.
+
 ![](figures/L2/L2_3.png){fig-align="center" width="350" height="200"}
-
-## How do we deal with capitalism?
-
-- **Sustainability**
-
-The certainty that humanity, organizations, and society will continue.
-
-- **Future possibility**
-
-Scope of activities and distribution that future generations can achieve.
-
-![](figures/L2/L2_4.png){fig-align="center" width="350" height="250"}
 
 ## History and evolution of economic activity
 

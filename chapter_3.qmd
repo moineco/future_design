@@ -1,4 +1,4 @@
-# Future design: From the perspective of economics
+# Capitalism: From the perspective of economics
 
 ## What is Capitalism?
 
@@ -6,13 +6,13 @@ Capitalism is an economic system that allows for and encourages the private owne
 
 ### How many countries are currently experiencing capitalism?
 
--   There is no single official number, because capitalism is not a binary label and most countries today operate mixed economic systems rather than “pure” capitalism.
+- There is no single official number, because capitalism is not a binary label and most countries today operate mixed economic systems rather than “pure” capitalism.
 
--   Pure capitalism: essentially none
+- Pure capitalism: essentially none
 
--   Capitalist or mixed-capitalist economies: \~170–180 countries
+- Capitalist or mixed-capitalist economies: \~170–180 countries
 
--   Non-capitalist command economies: very few (≈2–5)
+- Non-capitalist command economies: very few (≈2–5)
 
 ![Figure: Capitalist countries in 2025](figures/L3/capitalism_map.png){fig-align="center"}
 
@@ -22,21 +22,21 @@ Source: <https://worldpopulationreview.com/country-rankings/capitalist-countries
 
 #### What is the existence of future generations in the current political and economic system?
 
--   Is there any existing system that listen to future generations and make their voices heard?
+- Is there any existing system that listen to future generations and make their voices heard?
 
 ![](figures/L4/L4_4.png){width="424" height="276"}
 
 ### Economy: Capitalism
 
--   Financial market, Commodity market, and Labor market
+- Financial market, Commodity market, and Labor market
 
 ![](figures/L4/L4_5.png){width="400" height="300"}
 
-## Benefits of Capitalism 
+## Benefits of Capitalism
 
-The main benefit of capital is that it provides a strong incentive and motivation to produce, grow, innovate, improve, and move forward in a positive way. Those who believe in a free market system argue that free markets and competition result in superior businesses and, thus, better products and services.
+The main benefit of capitalism is that it provides a strong incentive and motivation to produce, grow, innovate, improve, and move forward in a positive way. Those who believe in a free market system argue that free markets and competition result in superior businesses and, thus, better products and services.
 
-Some of the the potential advantages of capitalism are listed below:
+Some of the potential advantages of capitalism are listed below:
 
 ### Capitalism encourages efficient production
 
@@ -44,7 +44,7 @@ Mixed-market capitalism rewards the most efficient producers since they can sell
 
 ### Capitalism facilitates rapid economic growth
 
-Limited government intervention encourages producers and consumers to accumulate wealth by offering their services to as many parties as they can. Before the widespread adoption of capitalism in the Industrial Revolution of the eighteenth and nineteenth centuries, resources were often acquired through conquest. Under capitalism, resources are required through free trade between any two parties allowing the producers of any resource to accumulate wealth and satisfying the needs of the consumer.
+Limited government intervention encourages producers and consumers to accumulate wealth by offering their services to as many parties as they can. Before the widespread adoption of capitalism in the Industrial Revolution of the eighteenth and nineteenth centuries, resources were often acquired through conquest. Under capitalism, resources are acquired through free trade between any two parties allowing the producers of any resource to accumulate wealth and satisfying the needs of the consumer.
 
 ### Capitalism rewards innovation
 
@@ -54,25 +54,25 @@ Capitalism provides incentives for economic growth. Exciting new products may sa
 
 Those who live in capitalist societies are allowed to choose their own occupations to earn money and have the freedom to choose where to invest or spend their money to pursue a higher standard of living. Competitive market economies encourage successful businesses to invest in up-and-coming companies, thus increasing the quality of production.
 
-### Does Absolute Capitalism Exist? 
+### Does Absolute Capitalism Exist?
 
 In theory, yes. In practice, no country in the world has ever achieved a 100% capitalist, “laissez-faire,” or free-market economy. All capitalist economies are mixed to one degree or another. The following are some high-profile examples.
 
-### Is America Capitalist? 
+### Is America Capitalist?
 
 Yes, but not completely. The United States is actually referred to as a mixed market economy, meaning that it blends characteristics of both capitalism and socialism.
 
 In the United States, the means of production (such as manufacturers or importers) are privately owned and operated for profit. This is a clearly capitalist approach. However, because the economy has regulations, taxation, and some subsidization, the United States is not a purely capitalist society. The government has at least partial control over education, roads, health care, and postal deliveries. It also provides subsidies to sectors including oil companies, financial companies, and agricultural producers. Additionally, private businesses must register with government agencies, and certain types of companies need government-approved licenses.
 
-### Is Japan Capitalist? 
+### Is Japan Capitalist?
 
-Yes, but in an altered form. Japan is a capitalist country in the form of “collective capitalism”. In Japan’s collective capitalist system, workers are usually compensated with job security, pensions, and social protection by their employers in return for loyalty and hard work. Collective capitalism focuses on long-term relationships, such as companies owning shares in other companies, resulting in cooperation between companies because they are invested in one other’s prosperity.
+Yes, but in an altered form. Japan is a capitalist country in the form of “collective capitalism”. In Japan’s collective capitalist system, workers are usually compensated with job security, pensions, and social protection by their employers in return for loyalty and hard work. Collective capitalism focuses on long-term relationships, such as companies owning shares in other companies, resulting in cooperation between companies because they are invested in one another’s prosperity.
 
 ## Alternative Economic Systems
 
 While capitalism isn’t perfect, there are not many other shining examples of other economic systems. The most common alternative systems are:
 
-### Socialism 
+### Socialism
 
 Socialism is the closest alternative to capitalism. It provides a system where both individuals and governments own the means of production, and they may compete. For example, in the oil industry, there may be a combination of state-owned oil producers and privately-owned ones. It gives the government more control over strategic assets and may provide more revenues than just collecting taxes.
 
@@ -82,7 +82,7 @@ The downside of socialism is that the government may not be as efficient an oper
 
 The communist economic system is one step further than socialism where the government owns the entire means of production (i.e., all businesses are state-owned) and the government provides all citizens with a fixed standard of living. Communism is the opposite of capitalism in that all businesses are state-owned, the economy is centrally planned, and the allocation of capital is not a free market.
 
-### Fascism 
+### Fascism
 
 Fascism is a nationalistic type of economic system where the government forces business to place the interest of the nation above their company’s. In fascism, the ruling party and central planners of the country dictate what business owners need to do. The primary focus of this system is on nation-building, and it may be coupled with strong military force.
 
@@ -134,16 +134,22 @@ Marx’s critique of capitalism remains highly relevant in today’s global econ
 
 Global supply chains and corporate imperialism also mirror his insights on expansion and exploitation. Multinational companies extract resources from the Global South while maintaining profits in the Global North. These dynamics reveal that Marx’s analysis wasn’t just historical—it provides a framework to understand capitalism’s enduring problems and systemic contradictions in the modern world.
 
-## Conclusion
-
-Marx’s critique of capitalism offers a powerful lens to examine the system’s foundational problems—exploitation, inequality, alienation, and environmental harm. While the world has changed since his time, many of the contradictions he identified remain unresolved. His analysis challenges us to look beyond surface-level reforms and question the deeper logic of capitalism itself. Whether one agrees with his solutions or not, understanding his critique is essential for anyone serious about economic justice, sustainability, and systemic change. As crises intensify globally, Marx’s ideas continue to provoke debate and inspire movements seeking a more equitable and humane future.
-
-## Punchline:
-
-> Our current economic systems, including capitalism, often do not prioritize the interests of future generations. Nevertheless, capitalism is widely regarded as the most acceptable economic system worldwide.
-
-## Democracy:
+## Democracy
 
 > Democracy - Vote, Parliament, and Trial
 
+Democracy also has a time problem: politicians face elections every few years, while climate change, pensions and public debt play out over decades.
+
+Future generations cannot vote, so neither markets nor elections represent them directly. This is the gap that Future Design tries to fill
+
 ![](figures/L4/L4_6.png){width="400" height="300"}
+
+## Conclusion
+
+Marx's critique of capitalism offers a powerful lens for examining the system's foundational problems: exploitation, inequality, alienation and environmental harm. The world has changed since his time, but many of the tensions he identified remain. Whether or not one agrees with his solutions, understanding his critique helps us question the deeper logic of the system rather than only its surface. Combined with mainstream concerns about externalities and short-termism, it shows why neither the market nor the ballot box, as currently designed, speaks for those not yet born.
+
+## Punchline:
+
+> Our current economic systems, including capitalism, rarely prioritize the interests of future generations. Nevertheless, capitalism remains the dominant economic system worldwide. The design question is not whether to replace it, but how to make it accountable to future generations.
+
+
