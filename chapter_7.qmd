@@ -1,22 +1,22 @@
 # Population growth and well-being
 
-## World population is increasing steadily
+## Opening question
 
-\[世界人口は着実に増加している\]
+**Can well-being improve as the population shrinks?**
 
-The world population has been steadily growing over the past few decades. According to the United Nations, the world population reached 7.9 billion in 2021 and is expected to reach 9.7 billion by 2050.
+Imagine that Kochi has fewer residents in 2050. What would tell you whether life had improved? Think about household income, access to shops and clinics, and the ability to get around without a car.
 
-The rate of population growth has been declining since the 1960s, thanks to improvements in healthcare and access to education, as well as the availability of birth control. However, population growth remains a concern in many parts of the world, particularly in developing countries where access to family planning services is limited.
+By the end of this lecture, you should be able to distinguish population size, growth, density, and age structure, explain how fertility policy can shape population change over time, and evaluate a policy from the perspective of people who will live with its consequences.
 
-Population growth has a significant impact on a wide range of issues, including food security, access to healthcare, and environmental sustainability. Managing population growth and ensuring sustainable development is a key challenge for policymakers around the world.
+## World population size and growth
+
+Population **size** is the number of people. The population **growth rate** measures how quickly that number changes. A positive growth rate means the population is still increasing. For example, if a population of 100 million grows by 2% in one year and 1% the next, it reaches 102 million and then about 103 million.
 
 ![The size of the world population over last 12,000 years](figures/L7/L7_1.png){width="803"}
 
 - Current World Population: <https://www.worldometers.info/world-population/>
 
 ## World population density
-
-\[世界の人口密度\]
 
 The population density of the world varies greatly from region to region, with some areas being densely populated and others being sparsely populated.
 
