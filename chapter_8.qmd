@@ -6,26 +6,51 @@
 
 **Environmental economics** is concerned with the impact of the economy on the environment, the significance of the environment to the economy, and the appropriate way of regulating economic activity so that balance is achieved among environmental, economic, and other social goals.
 
+Put more simply, environmental economics asks three linked questions:
+
+1.  **How does economic activity affect the environment?** Every act of production and consumption draws on nature (materials, energy, land, water) and returns something to it (emissions, waste, heat, altered landscapes).
+2.  **How does the environment support the economy?** Clean air, fertile soil, a stable climate, pollinators and fresh water are *inputs* to the economy, even though most of them never appear on a price list. Economists often call these assets **natural capital** and the benefits they provide **ecosystem services**.
+3.  **How should society govern the relationship between the two?** Because markets on their own tend to overuse the environment, the field studies which rules, prices and institutions can bring private decisions into line with the interests of society as a whole.
+
+::: callout-note
+**Key terms to remember**
+
+- **Externality:** a cost (or benefit) of an activity that falls on people who did not choose to bear it.
+- **Public good:** a good that is *non-rival* (my use does not reduce yours) and *non-excludable* (no one can be prevented from using it). Clean air and a stable climate are classic examples.
+- **Common-pool resource:** a resource that is non-excludable but rival, such as an open-access fishery or groundwater aquifer. Such resources are prone to the **tragedy of the commons** (Hardin, 1968).
+- **Natural capital:** the stock of natural assets (forests, soils, minerals, water, biodiversity) that yields a flow of goods and services over time.
+:::
+
 ### Natural resources for the future:
 
 Natural resources provide the foundation for the goods, services and infrastructure that make up our current socio-economic systems.
 
 - Biomass (wood, crops, including food, fuel, feedstock and plant-based materials)
 - Fossil fuels (coal, gas and oil)
-- Metals (such as iron, aluminum and cooper)
+- Metals (such as iron, aluminum and copper)
 - Non-metallic minerals (including sand, gravel and limestone)
 - Land
 - Water
 
-The use of natural resources has more than tripled from 1970, and continues to grow. Historical and current patterns of natural resource use are resulting in increasingly negative impacts on the environment and human health. The use of natural resources and the related benefits and environmental impacts are unevenly distributed across countries and regions. Without urgent and concerted action, rapid growth and inefficient use of natural resources will continue to create unsustainable pressures on the environment.
-
-There is no question that today environmental protection is recognized by societies and governments around the world, in both developed and developing nations, as being a top public policy and quality-of-life issue. Although people have been concerned about environmental quality for decades, or even centuries, the widespread societal recognition of the importance of environmental protection is a relatively recent phenomenon.
-
 ## Environmental Economics and Environmental Policy:
 
-**A. In the presence of few people, environment can cleansing itself automatically**
+**A. In the presence of few people, the environment can cleanse itself automatically**
 
 - If there were few people in the world, the earth's environment would be very forgiving and capable of absorbing most of what humans throw at it, **cleansing itself** automatically. The days of **low population** on the earth have passed; the total number of people on the planet and particularly the density of people in some parts of the planet magnify the size of environmental insults, overloading the capacity of the earth for self-cleansing.
+
+- Economists describe this self-cleansing capacity as the environment's **assimilative capacity**. Rivers break down organic waste, forests and oceans absorb carbon dioxide, and soils filter contaminants. As long as the flow of waste stays below this capacity, little lasting damage occurs. Once it is exceeded, pollutants begin to **accumulate**, and the damage can become long-lasting or even irreversible (for example, persistent chemicals, greenhouse gases that stay in the atmosphere for centuries, or the extinction of a species).
+
+- The world population passed **8 billion in 2022** and the United Nations projects that it will peak at around **10.3 billion in the 2080s**. However, population is only one part of the story. A widely used way of thinking about environmental pressure is the **IPAT identity**:
+
+  $$
+  I = P \times A \times T
+  $$
+
+  where **I** is environmental impact, **P** is population, **A** is affluence (consumption per person) and **T** is technology (impact per unit of consumption). The identity shows that impact can rise even with a stable population if consumption grows, and that cleaner technology can offset some of the pressure from more people and higher incomes.
+
+- **Japan in the 1950s and 1960s** shows what happens when density, rapid growth and dirty technology combine. During the "high-growth era" (roughly 1955 to 1973) the Japanese economy grew by close to 10% a year. Heavy industry such as chemicals, steel, petrochemicals, mining and smelting was concentrated along the narrow **Pacific Belt** coastline, often right next to fishing villages and crowded cities. Rivers, bays and urban air that had absorbed small amounts of waste for centuries were suddenly asked to absorb industrial volumes, and their assimilative capacity was overwhelmed within a few years. In the IPAT terms above, P was high and concentrated, A was rising fast, and T (impact per unit of output) was very high because pollution control was almost absent.
+
+<!-- Suggested figure: a map of Japan marking the Pacific Belt industrial zone and the sites of the Four Big Pollution Diseases (Minamata, Niigata/Agano River, Toyama/Jinzu River, Yokkaichi). -->
 
 ![Figure 8.1(Source: Ordukhani et. al, 2022)](figures/L8/L8_1.jpg){width="803"}
 
@@ -33,41 +58,64 @@ There is no question that today environmental protection is recognized by societ
 
 - **Income** is also important, not only because rich people tend to consume more and thus generate more pollution, but also because the environment is often viewed as a luxury good. For the poor who struggle to keep food on the table, environmental issues often take a backseat to other more pressing needs related to survival. As people become wealthier, they turn their attention increasingly to the quality of their living environment, which ultimately is the planet.
 
+- In economic terms, environmental quality behaves like a **normal good with a high income elasticity of demand**: as income rises, the demand for clean air, clean water and green spaces rises more than proportionally. Richer societies are also better able to afford pollution-control technology and to build the institutions needed to enforce environmental rules.
+
+- This idea underlies the **Environmental Kuznets Curve (EKC)** hypothesis (Grossman and Krueger, 1995). It suggests that pollution first rises as a poor country industrialises and then falls once income passes a certain level, producing an inverted-U shape. Evidence supports the EKC for some *local* pollutants, such as sulphur dioxide and urban particulate matter, but much less so for *global* pollutants such as carbon dioxide, where the costs are spread across the whole world and future generations. Growth alone, therefore, does not guarantee a cleaner environment; policy matters.
+
+- **Japan is often cited as a textbook EKC case for local air pollution.** Sulphur dioxide (SO~2~) concentrations in Japanese cities rose steeply during the high-growth era, peaked in the late 1960s, and then fell by more than half within about a decade, even though GDP kept rising. But the turning point did not arrive "automatically" with higher income. It followed a wave of disease, citizen protest, landmark court cases and tough new laws (all discussed in Section C). The Japanese case therefore supports the view that rising incomes create the *demand* for a cleaner environment, but that institutions, regulation and public pressure are what *deliver* it. It also shows the human cost of waiting for the turning point: thousands of people were harmed before the curve bent downward.
+
+- The relationship also works in the other direction: the poor are often the **most exposed** to environmental harm. They are more likely to live near polluting industries, rely on unsafe water sources, cook with smoky solid fuels, and depend directly on natural resources such as forests and fisheries for their livelihoods. Environmental degradation can therefore deepen poverty, which is why environmental and development goals are closely linked. In Japan, the first victims of Minamata disease were poor fishing families who ate fish from Minamata Bay every day; the people who bore the costs of pollution were not the people who received the benefits of industrial growth.
+
 **C. Challenges to define right amount of pollution**
 
-- What are the typical issues facing most countries of the world with regard to environmental policy? In developed countries, **pollution** and the **preservation of natural environments** (e.g., wilderness areas) are major concerns. Pollution problems usually involve two major issues-what is the right amount of pollution and how can we get polluters to control their emissions?
+- What are the typical issues facing most countries of the world with regard to environmental policy? In developed countries, **pollution** and the **preservation of natural environments** (e.g., wilderness areas) are major concerns. Pollution problems usually involve two major issues: what is the right amount of pollution, and how can we get polluters to control their emissions?
 
 ![Figure 8.2(Source: https://climatekids.nasa.gov/air-pollution/)](figures/L8/L8_2.png){width="803"}
 
-- Determining the **right amount of pollution** is not easy. Pollution is generated as a by-product of producing goods. To determine the costs of pollution control it is necessary to understand the structure of goods production and how costs will differ for different levels of pollution. Determining the right amount of pollution also involves determining damages from pollution. The words "damages from pollution" deceptively suggest that this is a natural science question, such as counting the dead fish on a polluted lake or determining the level of pollution at which people begin to get sick.
+- Determining the **right amount of pollution** is not easy. Pollution is generated as a by-product of producing goods. To determine the costs of pollution control it is necessary to understand the structure of goods production and how costs will differ for different levels of pollution. Determining the right amount of pollution also involves determining damages from pollution. The words "damages from pollution" deceptively suggest that this is a natural science question, such as counting the dead fish on a polluted lake or determining the level of pollution at which people begin to get sick. In fact, it is also an *economic* question, because it requires us to judge how much those dead fish or those illnesses are worth to the people affected.
 
-- **Air pollution** in an urban area can cause physical irritation (itchy eyes, running nose), reduced visibility, degraded visibility, decreased lung capacity, increased susceptibility to illness, and of course illness itself. Some of these effects are **tangible**, others are very **intangible**.
+- It may seem surprising that the "right" amount of pollution is usually **not zero**. Reducing pollution is costly: it requires cleaner equipment, different fuels, or producing less. The first units of pollution are usually cheap to eliminate, but each additional unit becomes more expensive (rising **marginal abatement cost**, MAC). At the same time, the harm from each extra unit of pollution tends to grow as pollution levels rise (rising **marginal damage**, MD). The economically efficient level of pollution is where these two are equal:
 
-- Economics is accustomed to condensing this variety of effects into a single measure the **willingness to pay** to reduce pollution. If pollution is bad, people are willing to devote some of their resources to eliminating the pollution.
+  $$
+  \text{Marginal Abatement Cost} = \text{Marginal Damage}
+  $$
 
-- The **government could tell** each polluter how much to emit, but this would be analogous to central planning in the old Soviet Union-we know it works up to a point but has severe problems, particularly when there are many firms and polluters involved.
+  Cutting pollution below this point would cost society more than the damage avoided; allowing more pollution would cause more damage than it saves in costs.
 
-- So the "simple" job of fixing the problem of pollution is **not so easy at the policy level** and can involve hard-to-solve problems, many in the domain of environmental economics.
+- **Case study: Japan's "Four Big Pollution Diseases."** Japan's post-war experience shows, in the starkest possible way, what happens when pollution is allowed to run far beyond the efficient level. Four disasters, now known in Japan as the *yondai kōgai-byō*, became national scandals in the 1950s and 1960s:
 
-- The examples we have used are from developed economies but a very similar analysis could apply to a **developing country**. Air pollution is a big problem in many cities of the developing world. Water pollution is probably the most severe environmental problem in many developing countries: water contaminated by human waste kills millions of people annually.
+  | Disease | Location | Pollutant and source | Main effects |
+  |----------------|----------------|--------------------------|----------------|
+  | **Minamata disease** | Minamata Bay, Kumamoto and Kagoshima Prefectures (officially identified 1956) | Methylmercury in wastewater from the Chisso Corporation's acetaldehyde plant, discharged from 1932 to 1968 | Severe damage to the nervous system: numbness, loss of coordination, impaired vision and hearing, convulsions, death; congenital cases in babies exposed in the womb |
+  | **Niigata Minamata disease** (second Minamata disease) | Agano River basin, Niigata Prefecture (identified 1965) | Methylmercury from Showa Denko's chemical plant | Same neurological effects as Minamata disease |
+  | **Itai-itai disease** ("it hurts, it hurts") | Jinzu River basin, Toyama Prefecture | Cadmium from the Kamioka mine of Mitsui Mining and Smelting, which contaminated rice paddies and drinking water | Kidney failure and softening of the bones, causing extreme pain and fractures, mainly in older women |
+  | **Yokkaichi asthma** | Yokkaichi, Mie Prefecture (from about 1960) | Sulphur oxides (SO~x~) from a large petrochemical complex (*kombinat*) and power plants | Chronic bronchitis, asthma and other respiratory disease among local residents |
 
-**D. Challenges to define natural environments**
+- **Minamata in more detail.** For years, Chisso released mercury-laden wastewater into Minamata Bay. The mercury was converted to **methylmercury**, which built up through the food chain in fish and shellfish (*bioaccumulation*). First cats, then birds, then people, especially fishing families, began to show strange neurological symptoms. Kumamoto University researchers pointed to organic mercury from the factory as early as 1959, but the company continued discharging and the national government did not officially recognise the cause until **1968**, the same year the process was shut down. As of December 2024, **3,000 people** had been officially certified as Minamata disease patients (1,791 in Kumamoto, 493 in Kagoshima and 716 in Niigata), and tens of thousands more have received medical aid or relief payments under later political settlements (1995 and the 2009 Special Measures Act). Many people who believe they were harmed are still seeking recognition today, more than 60 years later.
 
-- Another important type of policy question is the preservation of **natural environments, broadly defined**. This could involve preserving wild and scenic areas from development or protecting animal and plant species from extinction.
 
-- The point is that environmental protection usually involves the intervention of governments in the economy and it is often difficult to decide on the proper extent and nature of that intervention. Environmental economics as it is **applied to real environmental problems** can be invaluable in helping make those important decisions.
+- So the "simple" job of fixing the problem of pollution is **not so easy at the policy level** and can involve hard-to-solve problems, many in the domain of environmental economics. These include uncertainty about damages, monitoring and enforcement, the political economy of regulation (who wins and who loses), and the fact that many pollutants cross national borders.
 
 ## Sustainability
 
 The World Commission on Environment and Development (Brundtland Commission) defines sustainability as "development that meets the needs of the present without compromising the ability of future generations to meet their own needs".
 
+This definition, from the 1987 report *Our Common Future*, contains two key ideas: **needs**, in particular the essential needs of the world's poor, and **limits** imposed by the state of technology and social organisation on the environment's ability to meet present and future needs.
+
+Sustainability is commonly described as resting on **three pillars**, sometimes called the "triple bottom line":
+
+- **Environmental sustainability:** keeping ecosystems, the climate and natural resources healthy and functioning.
+- **Economic sustainability:** maintaining the capacity to produce goods, services and incomes over the long term.
+- **Social sustainability:** ensuring fairness, health, education and well-being, both within and between generations.
+
+Economists debate how far these different forms of capital can **substitute** for one another:
+
+- **Weak sustainability** holds that development is sustainable as long as the *total* stock of capital (manufactured, human and natural) does not decline. Using up a natural resource is acceptable if the proceeds are invested in other forms of capital, as recommended by the **Hartwick rule** (for example, investing oil revenues in education and infrastructure).
+- **Strong sustainability** holds that some natural capital is **critical** and cannot be replaced by human-made capital, such as a stable climate, the ozone layer or key ecosystems. These must be preserved in their own right.
+
 ## Environmental Economics and Economics
 
 - Economics is a well-developed discipline with an extensive body of theory, a paradigm associated with how the economic world works, strong empirical tools, and a number of branches, or fields of study, associated with pieces of the economy.
-
-- The fundamental building blocks of economics are contained in microeconomics- the theory of the consumer, the theory of the firm, and the theory of market interaction. This forms the basis for nearly all of economics. Related to microeconomics is the branch of statistics applied to economic phenomena--- econometrics. Microeconomics permeates all of economics and econometrics permeates all of applied economics.
-
-- Branching out from basic microeconomic theory are the several fundamental fields of economics. These would include macroeconomics (the study of aggregate as opposed to individual phenomena), public finance (the study of goods not provided by the market and the study of taxation), industrial organization (the in depth study of how firms interact with each other and with consumers and organize themselves into industries), and international trade (concerned with how distinct and independent economies interact). Each of these major fields is concerned with major portions of economic activity and each has unique contributions to make to the overall study of economics.
 
 - Environmental economics is an applied field, like many other applied fields in economics. Much of environmental economics involves adapting concepts developed in other branches of economics (particularly public finance and industrial organization) and applying them to environmental problems. Some aspects of environmental economics are unique to the field (such as valuation, mentioned above) and have potential use in economics outside of the environmental economics field.
 
