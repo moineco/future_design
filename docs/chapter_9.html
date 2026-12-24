@@ -71,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -229,14 +258,15 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#b.-water-pollution" id="toc-b.-water-pollution" class="nav-link" data-scroll-target="#b.-water-pollution"><span class="header-section-number">6.1.2</span> B. Water Pollution:</a></li>
   <li><a href="#c.-toxic-emissions" id="toc-c.-toxic-emissions" class="nav-link" data-scroll-target="#c.-toxic-emissions"><span class="header-section-number">6.1.3</span> C. Toxic Emissions:</a></li>
   <li><a href="#d.-ecosystem-health" id="toc-d.-ecosystem-health" class="nav-link" data-scroll-target="#d.-ecosystem-health"><span class="header-section-number">6.1.4</span> D. Ecosystem Health:</a></li>
-  <li><a href="#e.-ecological-footprint" id="toc-e.-ecological-footprint" class="nav-link" data-scroll-target="#e.-ecological-footprint"><span class="header-section-number">6.1.5</span> E. Ecological Footprint:</a></li>
   </ul></li>
-  <li><a href="#environmental-regulation" id="toc-environmental-regulation" class="nav-link" data-scroll-target="#environmental-regulation"><span class="header-section-number">6.2</span> Environmental regulation</a>
+  <li><a href="#the-ecological-footprint-natures-budget" id="toc-the-ecological-footprint-natures-budget" class="nav-link" data-scroll-target="#the-ecological-footprint-natures-budget"><span class="header-section-number">6.2</span> The Ecological Footprint: nature’s budget</a></li>
+  <li><a href="#environmental-regulation" id="toc-environmental-regulation" class="nav-link" data-scroll-target="#environmental-regulation"><span class="header-section-number">6.3</span> Environmental regulation</a>
   <ul class="collapse">
-  <li><a href="#european-union" id="toc-european-union" class="nav-link" data-scroll-target="#european-union"><span class="header-section-number">6.2.1</span> European Union</a></li>
-  <li><a href="#the-russian-federation" id="toc-the-russian-federation" class="nav-link" data-scroll-target="#the-russian-federation"><span class="header-section-number">6.2.2</span> The Russian Federation</a></li>
-  <li><a href="#united-states-of-america" id="toc-united-states-of-america" class="nav-link" data-scroll-target="#united-states-of-america"><span class="header-section-number">6.2.3</span> United States of America</a></li>
+  <li><a href="#european-union" id="toc-european-union" class="nav-link" data-scroll-target="#european-union"><span class="header-section-number">6.3.1</span> European Union</a></li>
+  <li><a href="#the-russian-federation" id="toc-the-russian-federation" class="nav-link" data-scroll-target="#the-russian-federation"><span class="header-section-number">6.3.2</span> The Russian Federation</a></li>
+  <li><a href="#united-states-of-america" id="toc-united-states-of-america" class="nav-link" data-scroll-target="#united-states-of-america"><span class="header-section-number">6.3.3</span> United States of America</a></li>
   </ul></li>
+  <li><a href="#a-message-from-2075" id="toc-a-message-from-2075" class="nav-link" data-scroll-target="#a-message-from-2075"><span class="header-section-number">6.4</span> A message from 2075</a></li>
   </ul>
 </nav>
     </div>
@@ -262,17 +292,71 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><strong>Who decides what quality of environment we live in, and who pays for it?</strong></p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Opening vote: what is clean air worth to you?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Would you accept an income that is <strong>10% lower, for life</strong>, in exchange for clean air and a safe river where you live?</p>
+<p>Raise your hand for <strong>yes</strong>, <strong>no</strong> or <strong>it depends</strong>. Write down your answer and one reason. We will vote again at the end of the lecture.</p>
+</div>
+</div>
+<p>There is no correct answer, but the choice shows what this lecture is about. Nobody can buy clean air for themselves alone in a shop. Its quality depends on what millions of other people, factories and farms do, and on the rules that governments set for them. In the first half of the lecture we examine what is wrong with the environment and why markets do not repair it. In the second half we ask how the European Union, Russia and the United States have tried to do so.</p>
 <p>Human activity is transforming nearly all of Earth’s natural systems. With the human population now exceeding 8 billion people and rapid growth in per capita consumption of goods and services, humanity’s growing ecological footprint is altering the planet’s land cover, rivers and oceans, climate system, biogeochemical cycles, and the functioning of its ecosystems (Foley, J., et. al., 2005).</p>
 <p><strong>Pollution is a problem historically</strong></p>
-<p>Pollution problems are not new to mankind. It has always been the case that urban areas have bad pollution problems, primarily because of the large concentrations of people. People are associated with emissions as well as being the reason pollution is damaging. What is new is the magnitude of the problem and the fact that the world is no longer infinite compared to the ability of people to pollute.</p>
+<p>Pollution problems are not new to mankind. Urban areas have always had bad pollution problems, primarily because of the large concentrations of people. People are associated with emissions as well as being the reason pollution is damaging. What is new is the magnitude of the problem and the fact that the world is no longer infinite compared to the ability of people to pollute. The table below shows how the reach of pollution has grown.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/L9/L9_1.jpg" class="img-fluid figure-img" width="803"></p>
 <figcaption>Figure 9.1</figcaption>
 </figure>
 </div>
+<p><strong>Then and now: pollution travels further</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">When</th>
+<th style="text-align: left;">What happened</th>
+<th style="text-align: left;">How far the harm reached</th>
+<th style="text-align: left;">Who had to act</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1952</strong></td>
+<td style="text-align: left;">The Great Smog, caused largely by coal smoke, covers London for five days. About 4,000 deaths were linked to it at the time, and later estimates are higher.</td>
+<td style="text-align: left;">One city</td>
+<td style="text-align: left;">One national government, which passed the Clean Air Act of 1956</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>1970s to 1990s</strong></td>
+<td style="text-align: left;">Sulfur from power plants returns as acid rain on forests and lakes, often in another country.</td>
+<td style="text-align: left;">A whole region</td>
+<td style="text-align: left;">Groups of neighboring countries</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Today</strong></td>
+<td style="text-align: left;">Greenhouse gases from every country mix in one atmosphere and change the climate for everyone.</td>
+<td style="text-align: left;">The whole planet, including people not yet born</td>
+<td style="text-align: left;">Almost every government at once</td>
+</tr>
+</tbody>
+</table>
+<p>As pollution travels further, polluters and victims move further apart. In 1952, Londoners were breathing smoke from their own fireplaces. Today, some of the people who will be harmed most by our emissions have not been born, so they cannot complain, vote or go to court.</p>
 <p><strong>Population growth and the high standard of living make the pollution problem significant</strong></p>
-<p>The enormous size of our current world’s population and the high standard of living of portions of the population are responsible for the pressures on the environment. A larger economy generates more pollution, all other things being equal; richer citizens usually demand higher levels of environmental quality. And as long as the world becomes more populated and wealthier, the pressures will only increase. This is not to say environmental problems cannot be solved, only that it will become increasingly difficult to protect the earth’s environment.</p>
+<p>The enormous size of our current world’s population and the high standard of living of portions of the population are responsible for the pressures on the environment. A larger economy generates more pollution, all other things being equal; richer citizens usually demand higher levels of environmental quality. And as long as the world becomes more populated and wealthier, the pressures are likely to increase. This is not to say environmental problems cannot be solved, only that it will become increasingly difficult to protect the earth’s environment. Growth raises both the amount of pollution and the demand for a cleaner environment, so <strong>policy helps decide which of the two wins</strong>.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/L9/L9_2.jpeg" class="img-fluid figure-img" width="803"></p>
@@ -282,17 +366,54 @@ ul.task-list li input[type="checkbox"] {
 <section id="main-categories-of-environmental-problems" class="level2" data-number="6.1">
 <h2 data-number="6.1" class="anchored" data-anchor-id="main-categories-of-environmental-problems"><span class="header-section-number">6.1</span> Main categories of environmental problems</h2>
 <p>We focus on four main categories of environmental problems: (A) air pollution, (B) water pollution, (C) toxic emissions, and (D) ecosystem health.</p>
+<p>We will treat the environment as a patient. Each category ends with a short <strong>patient chart</strong> that records the symptom, the cause, who suffers, and why the market does not cure the problem by itself. The last line matters most to an economist, because it explains why regulation is needed at all.</p>
 <section id="a.-air-pollution" class="level3" data-number="6.1.1">
 <h3 data-number="6.1.1" class="anchored" data-anchor-id="a.-air-pollution"><span class="header-section-number">6.1.1</span> A. Air Pollution:</h3>
 <ul>
-<li><p>Air pollution is primarily a by-product of energy consumption. Impurities in fuels lead to emissions of sulfur dioxide and particulate matter. It is a basic fact of chemistry that burning carbon-based fuels leads to emissions of oxidized carbon-carbon dioxide, a major greenhouse gas. Because our atmosphere contains significant amounts of nitrogen in addition to oxygen, burning fuels inevitably leads to emissions of nitrogen oxides.</p></li>
+<li><p>Air pollution is primarily a by-product of energy consumption. Impurities in fuels lead to emissions of sulfur dioxide and particulate matter. It is a basic fact of chemistry that burning carbon-based fuels leads to emissions of oxidized carbon, that is, carbon dioxide, a major greenhouse gas. Because our atmosphere contains significant amounts of nitrogen in addition to oxygen, burning fuels inevitably leads to emissions of nitrogen oxides.</p></li>
 <li><p>To a large extent, air pollutants are at their worst in urban areas, due to concentrations of people, both as sources of the pollution (directly or indirectly) and as victims of the pollution. Air pollution can lead to health problems, including sickness as well as physical irritation and reduced human performance.</p></li>
 </ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Patient chart: air
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Symptom</strong></td>
+<td style="text-align: left;">Sickness, physical irritation and reduced human performance. Air pollution was linked to about <strong>7.9 million deaths</strong> worldwide in 2023 (Health Effects Institute, 2025).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Cause</strong></td>
+<td style="text-align: left;">Burning fuels for electricity, transport, industry, heating and cooking.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Who suffers</strong></td>
+<td style="text-align: left;">City residents above all. About 90% of the deaths occur in low- and middle-income countries.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Why the market fails</strong></td>
+<td style="text-align: left;"><strong>Externality.</strong> Drivers and power plants pay for their fuel but not for the illness their smoke causes. Clean air is also a public good, so each person can wait for others to pay for it.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 </section>
 <section id="b.-water-pollution" class="level3" data-number="6.1.2">
 <h3 data-number="6.1.2" class="anchored" data-anchor-id="b.-water-pollution"><span class="header-section-number">6.1.2</span> B. Water Pollution:</h3>
 <ul>
-<li>Water pollution has traditionally been the result of organic material deposited in waterways or lakes. One particularly difficult water pollution problem is pollution of groundwater. Groundwater, water in underground aquifers, is the source of drinking water for many people. Because of the cleansing ability of the earth above the aquifer, groundwater has traditionally been relatively contaminant free.</li>
+<li>Water pollution has traditionally been the result of organic material deposited in waterways or lakes. One particularly difficult water pollution problem is pollution of groundwater. Groundwater, water in underground aquifers, is the source of drinking water for many people. Because of the cleansing ability of the earth above the aquifer, groundwater has traditionally been relatively contaminant free. Once an aquifer is contaminated, however, it is slow and expensive to clean.</li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -303,12 +424,48 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>Surface waters, such as lakes and rivers, are the ultimate repositories of much that is deposited on the land. Lakes and rivers throughout the developed world suffer to varying degrees from excessive levels of nutrients (from agricultural runoff) and acidification. Nutrients can promote the growth of algae and phytoplankton, which increase the turbidity of the waters.</li>
 </ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Patient chart: water
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Symptom</strong></td>
+<td style="text-align: left;">Algae, cloudy water, acidified lakes and contaminated wells.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Cause</strong></td>
+<td style="text-align: left;">Organic waste, fertilizer running off farmland, and acid deposition from the air.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Who suffers</strong></td>
+<td style="text-align: left;">People, fishers and wildlife downstream, and anyone who drinks from the aquifer.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Why the market fails</strong></td>
+<td style="text-align: left;"><strong>Costs flow downstream.</strong> The polluter upstream has little reason to stop. Farm runoff is also <em>diffuse</em>: it comes from thousands of fields, so it is much harder to measure and charge for than waste from one factory pipe.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 </section>
 <section id="c.-toxic-emissions" class="level3" data-number="6.1.3">
 <h3 data-number="6.1.3" class="anchored" data-anchor-id="c.-toxic-emissions"><span class="header-section-number">6.1.3</span> C. Toxic Emissions:</h3>
 <ul>
 <li><p>Toxic chemicals in the environment have been a problem for decades. There are significant discharges of heavy metals and other toxics into the aquatic environment, even in developed countries.</p></li>
-<li><p>Another serious toxic problem from the perspective of human health is lead. During this century, the most significant source of lead poisoning has been through air pollution, due to lead in motor fuels.</p></li>
+<li><p>Another serious toxic problem from the perspective of human health is lead. During the twentieth century, the most significant source of lead poisoning was air pollution, due to lead in motor fuels.</p></li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -316,15 +473,65 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Figure 9.4(Source: www.aqi.in)</figcaption>
 </figure>
 </div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+A patient who recovered: lead in petrol
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Lead was added to petrol from 1922. In 2002 the UN Environment Programme (UNEP) began a campaign to end its use in road vehicles, and in <strong>July 2021</strong> Algeria became the last country to stop selling it. UNEP estimates that the ban prevents more than <strong>1.2 million premature deaths a year</strong>.</p>
+<p><strong>Discuss:</strong> This took almost a century. Why did it take so long, and why did it succeed in the end when many other problems remain unsolved?</p>
+</div>
+</div>
 <ul>
-<li>Aside from intentional discharges of toxics into the environment, there are two other major sources of toxics-old toxic waste sites and accidental discharges. Toxic wastes do not rapidly decay and become harmless. Some abandoned industrial sites from the nineteenth century are still considered chemically hazardous.</li>
+<li>Aside from intentional discharges of toxics into the environment, there are two other major sources of toxics: old toxic waste sites and accidental discharges. Toxic wastes do not rapidly decay and become harmless. Some abandoned industrial sites from the nineteenth century are still considered chemically hazardous.</li>
 </ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Patient chart: toxics
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Symptom</strong></td>
+<td style="text-align: left;">Poisoned soil, water and people, sometimes long after the source has closed.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Cause</strong></td>
+<td style="text-align: left;">Heavy metals and other chemicals from industry, accidents and abandoned sites.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Who suffers</strong></td>
+<td style="text-align: left;">Children, workers, and people who live near old industrial sites, often without knowing the risk.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Why the market fails</strong></td>
+<td style="text-align: left;"><strong>Missing information and missing polluters.</strong> Victims often cannot see the danger or prove its source. When the owners of a site are long gone, there is nobody left to send the bill to.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 </section>
 <section id="d.-ecosystem-health" class="level3" data-number="6.1.4">
 <h3 data-number="6.1.4" class="anchored" data-anchor-id="d.-ecosystem-health"><span class="header-section-number">6.1.4</span> D. Ecosystem Health:</h3>
 <ul>
 <li><p>Most concepts of human health focus on the individual human, whereas ecosystem health treats the entire ecosystem as the unit of policy concern, not the individual animal or plant.</p></li>
-<li><p>An ecosystem can be said to possess integrity when it is wild—that is, free as much as possible from human intervention today, and “unmanaged,” although not necessarily pristine. This aspect of integrity is the most significant one; it is the aspect that differentiates the wild from ecosystem health, which allows support and manipulation.</p></li>
+<li><p>An ecosystem can be said to possess integrity when it is wild, that is, free as much as possible from human intervention today, and “unmanaged,” although not necessarily pristine. This wildness is what separates ecosystem <em>integrity</em> from ecosystem <em>health</em>, because a healthy ecosystem may still be supported and managed by people.</p></li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -333,90 +540,302 @@ ul.task-list li input[type="checkbox"] {
 </figure>
 </div>
 <ul>
-<li><p>Most of the foregoing environmental problems (air, water, toxics) are sometimes referred to as “brown” issues-associated with pollution, often from industrial sources. Some environmental issues do not directly involve pollution in the conventional sense.</p></li>
+<li><p>Most of the foregoing environmental problems (air, water, toxics) are sometimes referred to as “brown” issues, associated with pollution, often from industrial sources. Other environmental issues, known as “green” issues, do not directly involve pollution in the conventional sense.</p></li>
 <li><p>Many green issues have to do with the health of specific species of animals or plants, or ecosystems, consisting of interconnected species of animals and plants. The rapid rise in the earth’s population has inevitably placed great strain on wild ecosystems around the planet.</p></li>
 </ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Patient chart: ecosystems
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Symptom</strong></td>
+<td style="text-align: left;">Bleached corals, shrinking habitats and disappearing species.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Cause</strong></td>
+<td style="text-align: left;">Growth in population and consumption, which converts and strains wild land and sea.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Who suffers</strong></td>
+<td style="text-align: left;">Wild species, communities that live from forests and fisheries, and future generations.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Why the market fails</strong></td>
+<td style="text-align: left;"><strong>No price for nature’s services.</strong> A forest has a market price as timber or farmland, but usually none for sheltering species or storing carbon, so cutting it down can look profitable when it is not.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
 </section>
-<section id="e.-ecological-footprint" class="level3" data-number="6.1.5">
-<h3 data-number="6.1.5" class="anchored" data-anchor-id="e.-ecological-footprint"><span class="header-section-number">6.1.5</span> E. Ecological Footprint:</h3>
-<p>The Ecological Footprint (EF) is the only metric that measures how much nature we have and how much nature we use. Ecological Footprint accounting measures the demand on and supply of nature.</p>
+</section>
+<section id="the-ecological-footprint-natures-budget" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="the-ecological-footprint-natures-budget"><span class="header-section-number">6.2</span> The Ecological Footprint: nature’s budget</h2>
+<p>So far we have examined one problem at a time. The <strong>Ecological Footprint</strong> (EF) tries to add up many of our demands on nature in a single account. Like a household budget, it compares how much nature we <em>use</em> with how much nature we <em>have</em>. Ecological Footprint accounting measures the demand on and supply of nature.</p>
 <p>On the demand side, the Ecological Footprint adds up all the biologically productive areas for which a population, a person or a product competes. It measures the ecological assets that a given population or product requires to produce the natural resources it consumes (including plant-based food and fiber products, livestock and fish products, timber and other forest products, space for urban infrastructure) and to absorb its waste, especially carbon emissions.</p>
 <p>The Ecological Footprint tracks the use of productive surface areas. Typically these areas are: cropland, grazing land, fishing grounds, built-up land, forest area, and carbon demand on land.</p>
 <p>On the supply side, a city, state or nation’s biocapacity represents the productivity of its ecological assets (including cropland, grazing land, forest land, fishing grounds, and built-up land). These areas, especially if left unharvested, can also serve to absorb the waste we generate, especially our carbon emissions from burning fossil fuel.</p>
+<p>When the footprint is larger than biocapacity, we are in <strong>overshoot</strong>: we use up nature’s savings instead of living on its income. Global Footprint Network estimates that in 2026 humanity uses nature as if we had <strong>1.73 Earths</strong>, and that carbon emissions from fossil fuels make up <strong>61%</strong> of the total footprint. In 2026, <strong>Earth Overshoot Day</strong>, the date by which we had used what nature can renew in the whole year, fell on <strong>July 30</strong>.</p>
+<p><span class="math display">\[
+\text{Earth Overshoot Day} = \frac{\text{world biocapacity}}{\text{world Ecological Footprint}} \times 365 = \frac{365}{1.73} \approx \text{day } 211 \;(\text{July 30})
+\]</span></p>
+<p>The footprint is useful for communication, but it is not a complete health check. It leaves out many of the problems on our patient charts, such as toxic chemicals and most air pollutants.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Try it: your own overshoot day
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Estimate your footprint with the free calculator at <a href="https://www.footprintcalculator.org">www.footprintcalculator.org</a>.</li>
+<li>Compare your result with the person next to you. What explains most of the difference?</li>
+<li>Which part of your footprint could you change yourself, and which part depends on decisions made by governments or companies?</li>
+</ol>
+</div>
+</div>
+<p>The third question leads to the rest of the lecture. We are overspending nature’s budget, and individual choices can close only part of the gap. <strong>What can governments do?</strong></p>
 </section>
-</section>
-<section id="environmental-regulation" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="environmental-regulation"><span class="header-section-number">6.2</span> Environmental regulation</h2>
-<p>There is a surprising amount of similarity in how countries around the world have responded to environmental problems. I will discuss about very superficial examination of environmental protection regulation in the European Union, Russia, and the United States.</p>
-<section id="european-union" class="level3" data-number="6.2.1">
-<h3 data-number="6.2.1" class="anchored" data-anchor-id="european-union"><span class="header-section-number">6.2.1</span> European Union</h3>
+<section id="environmental-regulation" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="environmental-regulation"><span class="header-section-number">6.3</span> Environmental regulation</h2>
+<p>There is a surprising amount of similarity in how countries around the world have responded to environmental problems. This section briefly compares environmental regulation in the European Union, Russia, and the United States.</p>
+<p>Governments have two broad kinds of treatment to choose from. <strong>Rules</strong> tell polluters what they may emit. <strong>Economic incentives</strong>, such as fees and tradable permits, put a price on pollution and let polluters decide how to respond. All three cases below use a mixture of both.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th><strong>European Union</strong></th>
+<th><strong>Russia</strong></th>
+<th><strong>United States</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Regulatory approach</strong></td>
+<td>Directives that every member country must turn into national law</td>
+<td>Health-based standards inherited from the Soviet Union, with technology-based permits added from 2019</td>
+<td>Federal laws, with powers shared between the national government and the states</td>
+</tr>
+<tr class="even">
+<td><strong>Main economic incentive</strong></td>
+<td>Water charges in Germany and the Netherlands; EU-wide carbon trading since 2005</td>
+<td>Emission fees since the early 1990s</td>
+<td>Tradable sulfur permits, created in 1990</td>
+</tr>
+<tr class="odd">
+<td><strong>Result</strong></td>
+<td>Emissions from power and industry in the carbon market are about 50% below 2005</td>
+<td>Studies found the fees too low to provide much incentive</td>
+<td>Sulfur dioxide from power plants in 2023 was 96% below 1995</td>
+</tr>
+<tr class="even">
+<td><strong>Lesson</strong></td>
+<td>Pollution that crosses borders needs rules that cross borders</td>
+<td>A price changes behavior only if it is high enough</td>
+<td>A market can cut pollution, but it needs a firm limit, good monitoring and stable law</td>
+</tr>
+</tbody>
+</table>
+<p>These results had several causes, so they should not be credited to one policy alone. As you read the three cases, think about <strong>which policy you would borrow for your own country</strong>.</p>
+<section id="european-union" class="level3" data-number="6.3.1">
+<h3 data-number="6.3.1" class="anchored" data-anchor-id="european-union"><span class="header-section-number">6.3.1</span> European Union</h3>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/L9/L9_6.jpg" class="img-fluid figure-img" width="803"></p>
 <figcaption>Figure 9.6(Source: www.politics-dz.com)</figcaption>
 </figure>
 </div>
-<section id="regulatory-approach" class="level4" data-number="6.2.1.1">
-<h4 data-number="6.2.1.1" class="anchored" data-anchor-id="regulatory-approach"><span class="header-section-number">6.2.1.1</span> Regulatory Approach:</h4>
+<section id="regulatory-approach" class="level4" data-number="6.3.1.1">
+<h4 data-number="6.3.1.1" class="anchored" data-anchor-id="regulatory-approach"><span class="header-section-number">6.3.1.1</span> Regulatory Approach:</h4>
 <ul>
-<li><p>European Union policy with regard to the environment is implemented through the issuing of what are known as <strong>directives</strong>. A directive is an EU “law” that is binding on the governments of member countries, requiring each government to pass its own legislation to implement the directive.</p></li>
+<li><p>European Union policy with regard to the environment is implemented through the issuing of what are known as <strong>directives</strong>. A directive is an EU “law” that is binding on the governments of member countries, requiring each government to pass its own legislation to implement the directive. The directive fixes the result, and each country chooses how to reach it.</p></li>
 <li><p>One of the most widely noticed directives was the 1988 directive that set forth sulfur emission controls for large electricity-generating stations. The impetus for EU level action was the problem of acid rain and acid deposition, which are pollution problems that do not respect national borders.</p></li>
-<li><p>The directive is very specific as to how much emissions may come from new power plants; in fact, the directive specified the pollution control technology to be used on most new power plants.</p></li>
+<li><p>The directive was very specific as to how much new power plants could emit. It set <strong>emission limits</strong> for new plants and national ceilings for existing ones. In practice such limits can steer plants toward particular control equipment, but the directive did not name one required technology.</p></li>
+<li><p>The 1988 directive has since been replaced. Large industrial plants are now covered by the <strong>Industrial Emissions Directive</strong>, whose latest revision entered into force in August 2024. Permits are based on the <strong>best available techniques</strong> for each industry, and fines for the most serious violations by companies must be at least 3% of their annual turnover in the EU.</p></li>
 </ul>
 </section>
-<section id="the-use-of-economic-incentives" class="level4" data-number="6.2.1.2">
-<h4 data-number="6.2.1.2" class="anchored" data-anchor-id="the-use-of-economic-incentives"><span class="header-section-number">6.2.1.2</span> The Use of Economic Incentives:</h4>
+<section id="the-use-of-economic-incentives" class="level4" data-number="6.3.1.2">
+<h4 data-number="6.3.1.2" class="anchored" data-anchor-id="the-use-of-economic-incentives"><span class="header-section-number">6.3.1.2</span> The Use of Economic Incentives:</h4>
 <ul>
 <li><p>There is a longer history of the use of economic incentives in the EU than in most other parts of the world.</p></li>
-<li><p>One of the clearest economic incentives in use in the EU is the <strong>German Water Pollution charge</strong>, instituted in 1976 and implemented in 1981. The charge is established at the federal (national) level. It is left up to the states of Germany to implement and enforce the fee. However, it is unclear how much pollution has been reduced as a result of the fee.</p></li>
-<li><p>Another charge that appears to have some incentive effects is the <strong>Dutch charge on the discharge of organic material into sewer systems</strong>. The problem was how to pay for the water treatment facilities necessary to improve river water quality. Somewhat logically, the parties using the system were charged a fee, and the fee was based on the load the sources would place on the treatment facility. Thus the legislative motivation appears to be simply revenue raising.</p></li>
+<li><p>One of the clearest economic incentives in use in the EU is the <strong>German Water Pollution charge</strong>, instituted in 1976 and implemented in 1981. The charge is established at the federal (national) level. It is left up to the states of Germany to implement and enforce the fee. Water quality improved considerably in the following decades, and surveys found that firms and cities invested in treatment even before the charge took effect. Because strict permits applied at the same time, it is still unclear how much of the improvement was due to the fee itself.</p></li>
+<li><p>Another charge that appears to have some incentive effects is the <strong>Dutch charge on the discharge of organic material into sewer systems</strong>. The problem was how to pay for the water treatment facilities necessary to improve river water quality. Somewhat logically, the parties using the system were charged a fee, and the fee was based on the load the sources would place on the treatment facility. Thus the legislative motivation appears to have been simply revenue raising. Even so, the charge was more than twice as high as the German one, and research found that it had a notable effect on industrial polluters (Bressers, 1988). It became an effective environmental policy almost by accident.</p></li>
+<li><p>The largest incentive today is the <strong>EU Emissions Trading System</strong>, which began in 2005. It sets a falling cap on greenhouse gas emissions from power plants, heavy industry, aviation within Europe and, since 2024, shipping. Companies must hold a permit for each tonne they emit and can trade permits with each other. Emissions from the power and industry plants it covers are now about <strong>50% below 2005</strong> levels, and the target for 2030 is 62%.</p></li>
 </ul>
 </section>
 </section>
-<section id="the-russian-federation" class="level3" data-number="6.2.2">
-<h3 data-number="6.2.2" class="anchored" data-anchor-id="the-russian-federation"><span class="header-section-number">6.2.2</span> The Russian Federation</h3>
-<section id="regulatory-approach-1" class="level4" data-number="6.2.2.1">
-<h4 data-number="6.2.2.1" class="anchored" data-anchor-id="regulatory-approach-1"><span class="header-section-number">6.2.2.1</span> Regulatory Approach:</h4>
+<section id="the-russian-federation" class="level3" data-number="6.3.2">
+<h3 data-number="6.3.2" class="anchored" data-anchor-id="the-russian-federation"><span class="header-section-number">6.3.2</span> The Russian Federation</h3>
+<section id="regulatory-approach-1" class="level4" data-number="6.3.2.1">
+<h4 data-number="6.3.2.1" class="anchored" data-anchor-id="regulatory-approach-1"><span class="header-section-number">6.3.2.1</span> Regulatory Approach:</h4>
 <ul>
 <li><p>Much of the Russian approach to environmental protection has its origins in the <strong>Soviet Union</strong>. The 1970s was the beginning of significant Soviet actions to protect the environment. Both water pollution and air pollution controls were instituted in this period, along with the establishment of the country’s basic framework of pollution regulation. The then Soviet and now Russian regulatory approach relies on health-based ambient standards for a wide variety of pollutants.</p></li>
-<li><p>One of the major differences between environmental regulation in Russia and the rest of the world is the use of the <strong>“environmental fund,”</strong> though in recent years it has been absorbed into the general budget. The environmental fund is a major financial resource to be used to help clean up the environment and finance pollution control measures. Funds (pots of money) are associated with each level of environmental regulation-federal, regional, and local.</p></li>
+<li><p>One of the major differences between environmental regulation in Russia and the rest of the world is the use of the <strong>“environmental fund,”</strong> though in recent years it has been absorbed into the general budget. The environmental fund is a major financial resource to be used to help clean up the environment and finance pollution control measures. Funds (pots of money) are associated with each level of environmental regulation: federal, regional, and local.</p></li>
+<li><p>Since 2019 the largest polluters have been required to obtain <strong>integrated permits based on best available technologies</strong>, an idea similar to the EU’s. Critics argue that the standards were set close to what plants were already doing and that deadlines were delayed, so the permits have changed less than intended (Milov, 2025).</p></li>
+<li><p>The <strong>Clean Air</strong> program, also launched in 2019, aims to cut total emissions in 12 heavily polluted industrial cities by 20% between 2017 and the end of 2026. It has since been extended to 29 more cities.</p></li>
 </ul>
 </section>
-<section id="the-use-of-economic-incentives-1" class="level4" data-number="6.2.2.2">
-<h4 data-number="6.2.2.2" class="anchored" data-anchor-id="the-use-of-economic-incentives-1"><span class="header-section-number">6.2.2.2</span> The Use of Economic Incentives:</h4>
+<section id="the-use-of-economic-incentives-1" class="level4" data-number="6.3.2.2">
+<h4 data-number="6.3.2.2" class="anchored" data-anchor-id="the-use-of-economic-incentives-1"><span class="header-section-number">6.3.2.2</span> The Use of Economic Incentives:</h4>
 <ul>
 <li><p>Perhaps surprisingly, Russia makes extensive use of <strong>emission fees</strong> (as do many other countries of Eastern Europe and the former Soviet Union). In the late 1980s the Soviet Union was experimenting with emission fees and these were embraced by Russia in the early 1990s. The original intent of the emission fee was to finance the environmental funds. If the environmental funds were in turn to pay for environmental protection, it seemed logical that polluters should contribute to the fund based on their emission levels.</p></li>
-<li><p>Several studies of the emission fee system report that the <strong>fee levels are too low</strong> to provide much of an incentive for pollution control. Despite these findings, the fee system will be important to monitor as Russia’s market economy evolves in the coming years.</p></li>
+<li><p>Several studies of the emission fee system report that the <strong>fee levels are too low</strong> to provide much of an incentive for pollution control. If paying the fee is cheaper than cleaning up, a profit-seeking factory will pay the fee and continue to pollute.</p></li>
+<li><p>The fees still exist and are rising. The rates for 2025 were set at 1.51 times their 2018 level, and further step-by-step increases have been approved for 2026 to 2030. Whether this is enough to change behavior is still debated.</p></li>
 </ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Think like a factory owner
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Cutting one tonne of a pollutant costs your factory 1,000 rubles. The emission fee is 200 rubles per tonne.</p>
+<ol type="1">
+<li>What do you do, and why?</li>
+<li>The government doubles the fee to 400 rubles. Does your decision change?</li>
+<li>A fee that rises by 1.51 times over seven years sounds large. What else would you need to know before you call it a real increase?</li>
+</ol>
+<p><em>(The numbers for the factory are invented for this exercise.)</em></p>
+</div>
+</div>
 </section>
 </section>
-<section id="united-states-of-america" class="level3" data-number="6.2.3">
-<h3 data-number="6.2.3" class="anchored" data-anchor-id="united-states-of-america"><span class="header-section-number">6.2.3</span> United States of America</h3>
-<section id="regulatory-approach-2" class="level4" data-number="6.2.3.1">
-<h4 data-number="6.2.3.1" class="anchored" data-anchor-id="regulatory-approach-2"><span class="header-section-number">6.2.3.1</span> Regulatory Approach:</h4>
+<section id="united-states-of-america" class="level3" data-number="6.3.3">
+<h3 data-number="6.3.3" class="anchored" data-anchor-id="united-states-of-america"><span class="header-section-number">6.3.3</span> United States of America</h3>
+<section id="regulatory-approach-2" class="level4" data-number="6.3.3.1">
+<h4 data-number="6.3.3.1" class="anchored" data-anchor-id="regulatory-approach-2"><span class="header-section-number">6.3.3.1</span> Regulatory Approach:</h4>
 <ul>
 <li><p>The United States is a federal system with some powers vested and exercised at the national level and some powers residing at the level of the state. Although environmental protection legislation dates to the nineteenth century or before (as in many countries), substantive and major national environmental legislation was first passed in the 1960s.</p></li>
 <li><p>The post-World War II period saw rapid growth in the U.S. economy, along with increasing stress on the environment, increased per-capita income, and thus increased demand for environmental quality.</p></li>
 <li><p>California took action in the early 1960s to establish emission standards for automobiles. This was quickly followed by national legislation requiring manufacturers to install certain antipollution devices on new cars and, eventually, to meet ever-tightening limits on emissions of particular pollutants per mile traveled.</p></li>
 </ul>
 </section>
-<section id="the-use-of-economic-incentives-2" class="level4" data-number="6.2.3.2">
-<h4 data-number="6.2.3.2" class="anchored" data-anchor-id="the-use-of-economic-incentives-2"><span class="header-section-number">6.2.3.2</span> The Use of Economic Incentives:</h4>
+<section id="the-use-of-economic-incentives-2" class="level4" data-number="6.3.3.2">
+<h4 data-number="6.3.3.2" class="anchored" data-anchor-id="the-use-of-economic-incentives-2"><span class="header-section-number">6.3.3.2</span> The Use of Economic Incentives:</h4>
 <ul>
 <li><p>In 1990 a new market in sulfur emissions was established by legislation in an attempt to reduce sulfur emissions that lead to acid deposition (acid rain). At the time of the legislation, approximately 20 million tons of sulfur dioxide were emitted annually in the United States. The goal was to cut that in half. To accomplish that goal, a system of marketable emission permits was set up, phased in over a decade. This was the first major experiment in economic incentives in the United States.</p></li>
-<li><p>One obvious type of economic incentive is the widespread adoption of volume-based pricing for municipal solid waste. It is now very common for households to pay by the “bag” for disposal services.</p></li>
+<li><p>The basic idea is simple. Suppose plant A can cut a ton of sulfur for $100 and plant B for $500. If A cuts one extra ton and sells its permit to B for $300, total pollution stays the same and <strong>both plants are $200 better off</strong> than if each had made its own cut. (These prices are invented to show the principle.)</p></li>
+<li><p>The results were impressive. Power plants in the federal programs emitted about 650,000 tons of sulfur dioxide in 2023, which is <strong>96% below 1995</strong>. Trading was not the only cause. Cheaper rail transport of low-sulfur coal helped to keep costs down, and later regulations also mattered. Court decisions and new rules eventually led to the collapse of the permit market itself (Schmalensee and Stavins, 2013). A market created by law depends on that law remaining stable.</p></li>
+<li><p>Another type of economic incentive is the widespread adoption of volume-based pricing for municipal solid waste. It is now very common for households to pay by the “bag” for disposal services.</p></li>
 <li><p>There have been a number of other emission trading schemes in the United States, most prominently the offset system whereby new polluters entering a heavily polluted area may pay existing polluters to reduce emissions.</p></li>
+<li><p>For abandoned toxic sites, the federal <strong>Superfund</strong> program makes the responsible parties pay when they can be found. When they cannot, a trust fund helps to pay for the cleanup. A tax on chemicals that supports this fund expired at the end of 1995 and was brought back in July 2022. Between those dates the fund relied mostly on general taxpayers.</p></li>
 </ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Which policy would you borrow?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In groups of three or four, act as advisers to the environment minister of your own country.</p>
+<ol type="1">
+<li>Choose <strong>one</strong> of the policies above and <strong>one</strong> pollution problem at home that it could treat.</li>
+<li>Say who would pay, who would benefit and who would object.</li>
+<li>Name one condition that must be in place for the policy to work, such as honest monitoring or a high enough price.</li>
+<li>Present your advice in one minute.</li>
+</ol>
+</div>
+</div>
+</section>
+</section>
+</section>
+<section id="a-message-from-2075" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="a-message-from-2075"><span class="header-section-number">6.4</span> A message from 2075</h2>
+<p>The people most affected by our choices are missing from this classroom. In the policy approach known as <strong>Future Design</strong>, some participants take the role of an <strong>imaginary future generation</strong> and negotiate on its behalf. In a laboratory experiment in Japan, 60% of participants who faced such a group chose the sustainable option, compared with 28% when future generations were not made visible (Kamijo et al., 2017).</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Activity: judged by the future
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Step 1. Travel to 2075.</strong> Half of the class become citizens of 2075. You are the same age as you are now, but you live with the results of today’s decisions. The other half remain policymakers of today.</p>
+<p><strong>Step 2. The hearing.</strong> The citizens of 2075 question the policymakers about the patient charts:</p>
+<ul>
+<li><strong>Air:</strong> You knew that polluted air was killing millions of people a year. What did you do?</li>
+<li><strong>Water:</strong> You knew who was upstream. Why did nobody send them the bill?</li>
+<li><strong>Toxics:</strong> You removed lead from petrol. Why did you stop there, or did you?</li>
+<li><strong>Ecosystems:</strong> Which species do we know only from your photographs?</li>
+<li><strong>Footprint:</strong> You were using 1.73 Earths. Who did you think would pay the debt?</li>
+</ul>
+<p><strong>Step 3. The defense.</strong> The policymakers answer honestly. What did the policy cost, who resisted it, and what was uncertain at the time?</p>
+<p><strong>Step 4. The message.</strong> Everyone returns to today and completes this sentence:</p>
+<blockquote class="blockquote">
+<p>“We are writing from 2075 to thank you for the year you decided to …”</p>
+</blockquote>
+</div>
+</div>
+<p><strong>Vote again.</strong> Would you accept an income that is 10% lower, for life, in exchange for clean air and a safe river? Compare your answer with the one you wrote down at the start. If it changed, what changed it? If it did not, would a citizen of 2075 accept your reason?</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Summary of this lecture
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Pollution is old, but its reach has grown from single cities to the whole planet and to future generations.</li>
+<li>Air pollution, water pollution, toxic emissions and damaged ecosystems share one economic cause: those who do the harm rarely pay its full cost.</li>
+<li>Humanity uses nature faster than it can be renewed, by about 73% according to the Ecological Footprint.</li>
+<li>Governments treat these problems with rules, economic incentives or, most often, both.</li>
+<li>A fee works only if it is high enough, a permit market only if its limit and its law are firm, and a rule only if it is enforced.</li>
+<li><strong>Who decides, and who pays?</strong> Today’s voters, governments and companies decide. Much of the bill goes to people downstream, across borders and in the future.</li>
+</ul>
+</div>
+</div>
 <p><strong>References:</strong></p>
 <ol type="1">
 <li><p>Foley, J. A., DeFries, R., Asner, G. P., Barford, C., Bonan, G., Carpenter, S. R., … &amp; Snyder, P. K. (2005). Global consequences of land use. <em>Science</em>, 309(5734), 570-574.</p></li>
 <li><p>Wolf, M. J., Esty, D. C., Kim, H., Bell, M. L., Brigham, S., Nortonsmith, Q., … &amp; Emerson, J. W. (2022). New insights for tracking global and local trends in exposure to air pollutants. <em>Environmental Science &amp; Technology</em>, 56(7), 3984-3996.</p></li>
+<li><p>Bressers, H. T. A. (1988). A comparison of the effectiveness of incentives and directives: The case of Dutch water quality policy. <em>Review of Policy Research</em>, 7(3), 500-518.</p></li>
+<li><p>Kamijo, Y., Komiya, A., Mifune, N., &amp; Saijo, T. (2017). Negotiating with the future: Incorporating imaginary future generations into negotiations. <em>Sustainability Science</em>, 12(3), 409-420.</p></li>
+<li><p>Milov, V. (2025). <em>The ecology of authoritarianism: Tracking Russia’s environmental retreat since the 2022 invasion and its implications for global climate action</em>. Heinrich Böll Foundation, Washington, DC.</p></li>
+<li><p>Schmalensee, R., &amp; Stavins, R. N. (2013). The SO<sub>2</sub> allowance trading system: The ironic history of a grand policy experiment. <em>Journal of Economic Perspectives</em>, 27(1), 103-122.</p></li>
 </ol>
 <p><strong>Book: Charles D. Kolstad (2010), Environmental Economics (2nd Edition), Oxford University Press, New York</strong></p>
+<p><strong>Additional data sources used in this lecture:</strong></p>
+<ul>
+<li><strong>Pollution and health:</strong> Met Office, <a href="https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog">The Great Smog of 1952</a>; Health Effects Institute, <a href="https://www.stateofglobalair.org/sites/default/files/documents/2025-10/soga-2025-annual-report-executive-summary-infographic.pdf">State of Global Air 2025</a>; UNEP, <a href="https://www.unep.org/news-and-stories/press-release/era-leaded-petrol-over-eliminating-major-threat-human-and-planetary">Era of leaded petrol over</a> (2021).</li>
+<li><strong>Ecological Footprint:</strong> Global Footprint Network, <a href="https://overshoot.footprintnetwork.org/newsroom/press-release-june-2026-english/">Earth Overshoot Day 2026</a>.</li>
+<li><strong>European Union:</strong> <a href="https://legislation.gov.uk/eudr/1988/609/pdfs/eudr_19880609_adopted_en.pdf">Council Directive 88/609/EEC</a>; European Commission, <a href="https://environment.ec.europa.eu/topics/industrial-emissions-and-safety/industrial-and-livestock-rearing-emissions-directive-ied-20_en">Industrial and Livestock Rearing Emissions Directive</a> and <a href="https://climate.ec.europa.eu/news-other-reads/news/2025-carbon-market-report-eu-ets-lowers-power-sector-emissions-and-expands-maritime-transport-2025-12-03_en">2025 Carbon Market Report</a>; Ecologic Institute, <a href="https://www.ecologic.eu/sites/default/files/publication/2015/lago_2011_effluent_tax.pdf">Effluent tax in Germany</a> (2011).</li>
+<li><strong>Russia:</strong> Kommersant, <a href="https://kommersant.ru/doc/7890872">report on the 2025 pollution fee rates</a> (in Russian); ppt.ru, <a href="https://ppt.ru/news/ekologija/pravitelstvo-utverdilo-stavki-platy-za-nvos-na-blizhayshie-5-let">report on the 2026 to 2030 rates</a> (in Russian); Global Energy Monitor, <a href="https://www.gem.wiki/Russia%27s_Clean_Air_Federal_Programme">Russia’s Clean Air Federal Programme</a>.</li>
+<li><strong>United States:</strong> EPA, <a href="https://www.epa.gov/system/files/documents/2024-05/power-sector-programs-progress-report-fact-sheet.pdf">Power Sector Programs Progress Report fact sheet</a> (2024); Congressional Research Service, <a href="https://www.everycrsreport.com/files/2021-11-29_IF11982_8c2d4a2f065a4fefbaab012a1b45fae9ef3ed26d.html">Superfund tax legislation</a> (2021).</li>
+</ul>
 
 
-</section>
-</section>
 </section>
 
 </main> <!-- /main -->
