@@ -10,7 +10,8 @@
 
 ## Today's goal and flow
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 ![Figure: Turning your vision into a plan (Source: Tosajuku Future Design workshop materials)](figures/L18/city2046.jpg){width="500"}
@@ -19,17 +20,17 @@
 
 - The workshop is one 60-minute session. Every member of your group is a future design leader again.
 
-| Time              | Activity                                           |
-|:------------------|:---------------------------------------------------|
-| 0:00              | Goal and workshop etiquette                        |
-| 0:03              | Look back: your growth since Lecture 7             |
-| 0:11              | Recap: a bold vision sets a new mission            |
-| 0:17              | Write your mission                                 |
-| 0:23              | Write your strategy                                |
-| 0:30              | Group discussion: people of 2046 review your plans |
-| 0:48              | Revise your vision, mission and strategy           |
-| 0:55              | Homework                                           |
-| After the session | Survey (10 minutes, by QR code)                    |
+| Time | Activity |
+|:-----|:---------|
+| 0:00 | Goal and workshop etiquette |
+| 0:03 | Look back: your growth since Lecture 7 |
+| 0:11 | Recap: a bold vision sets a new mission |
+| 0:17 | Write your mission |
+| 0:23 | Write your strategy |
+| 0:30 | Group discussion: people of 2046 review your plans |
+| 0:48 | Revise your vision, mission and strategy |
+| 0:55 | Homework |
+| After the session | Survey (10 minutes, by QR code) |
 
 ### 日本語
 
@@ -39,22 +40,24 @@
 
 - ワークショップは60分間の1セッションです。グループ全員が、再びフューチャー・デザインのリーダーです。
 
-| 時間             | 内容                                       |
-|:-----------------|:-------------------------------------------|
-| 0:00             | 目標とワークショップのエチケット           |
-| 0:03             | 振り返り：第7回からの成長                  |
-| 0:11             | 復習：尖ったビジョンは新しいミッション     |
-| 0:17             | ミッションを考える                         |
-| 0:23             | ストラテジーを考える                       |
-| 0:30             | グループ討論：2046年の人として計画を見直す |
-| 0:48             | ビジョン・ミッション・ストラテジーを見直す |
-| 0:55             | 宿題                                       |
-| セッション終了後 | 調査（10分間、QRコードから回答）           |
+| 時間 | 内容 |
+|:-----|:-----|
+| 0:00 | 目標とワークショップのエチケット |
+| 0:03 | 振り返り：第7回からの成長 |
+| 0:11 | 復習：尖ったビジョンは新しいミッション |
+| 0:17 | ミッションを考える |
+| 0:23 | ストラテジーを考える |
+| 0:30 | グループ討論：2046年の人として計画を見直す |
+| 0:48 | ビジョン・ミッション・ストラテジーを見直す |
+| 0:55 | 宿題 |
+| セッション終了後 | 調査（10分間、QRコードから回答） |
+
 :::
 
 ## Workshop etiquette
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - **Everyone speaks.** No one person talks too much.
@@ -74,18 +77,20 @@
 - **相手の話に耳を傾けよう。** 「Yes, and」の精神で。割り込んだり、さえぎったりしません。
 
 - **違いを楽しもう。** 自分と異なる意見に関心を持ってみましょう。
+
 :::
 
 ## Look back: how far have you grown?
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - How far have you grown toward your vision since Lecture 7? Think about three things:
 
-  1.  **Your vision:** what did you set in Lecture 7? The online form shows it.
-  2.  **Your growth:** how far have you moved toward it since then?
-  3.  **Your walls:** what got in the way, and what did you learn?
+  1. **Your vision:** what did you set in Lecture 7? The online form shows it.
+  2. **Your growth:** how far have you moved toward it since then?
+  3. **Your walls:** what got in the way, and what did you learn?
 
 - Solo, 3 minutes: write your answers in the online form (memo 1).
 
@@ -95,18 +100,20 @@
 
 - 第7回から、ビジョンに向けてどの程度成長出来たでしょうか？次の3つを考えます。
 
-  1.  **自分のビジョン：** 第7回で何を設定したか？オンラインフォームに表示されます。
-  2.  **自分の成長：** それ以降、どの程度近づけたか？
-  3.  **直面した壁：** 何が妨げになり、何を学んだか？
+  1. **自分のビジョン：** 第7回で何を設定したか？オンラインフォームに表示されます。
+  2. **自分の成長：** それ以降、どの程度近づけたか？
+  3. **直面した壁：** 何が妨げになり、何を学んだか？
 
 - ソロ3分：オンラインフォームに記入します（メモ欄①）。
 
 - グループ5分：1人1分で成長を共有します。
+
 :::
 
 ## Recap: a bold vision sets a new mission
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 ![Figure: From the current state to a bold vision (Source: Tosajuku Future Design workshop materials)](figures/L18/bust_vision.jpg){width="200"}
@@ -115,10 +122,13 @@
 
 - Between today and that vision lie the problems you must overcome and the capital you must build. **That gap is your mission.**
 
-```{mermaid}
-flowchart BT
-  A["Current state<br>you today"] -->|"Mission: problems to solve,<br>capital to build"| B["Bold vision<br>you, 20 years from now"]
-```
+| From today to your vision |
+|:---:|
+| **Bold vision**: you, 20 years from now |
+| ↑ |
+| **Mission**: problems to solve, capital to build |
+| ↑ |
+| **Current state**: you today |
 
 - **Change your mind, and your life changes:** mind → attitude → action → habit → character → destiny → life. Vision, mission and strategy can each be conceived, set and acted on (Nomura, 2005).
 
@@ -130,17 +140,22 @@ flowchart BT
 
 - 現状とビジョンの間には、克服・解決すべき課題と、蓄積すべき資本があります。**そのギャップがミッションになります。**
 
-```{mermaid}
-flowchart BT
-  A["現状<br>今の自分"] -->|"ミッション：解決すべき課題、<br>蓄積すべき資本"| B["尖ったビジョン<br>20年後の自分"]
-```
+| 現状からビジョンへ |
+|:---:|
+| **尖ったビジョン**：20年後の自分 |
+| ↑ |
+| **ミッション**：解決すべき課題、蓄積すべき資本 |
+| ↑ |
+| **現状**：今の自分 |
 
 - **心が変われば、人生が変わる：** 心 → 態度 → 行動 → 習慣 → 人格 → 運命 → 人生。ビジョン・ミッション・ストラテジーは、それぞれ着想・設定・実行できます（野村、2005）。
+
 :::
 
 ## Mission: the problems on the way
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 ![Figure: Thinking about your mission (Source: Tosajuku Future Design workshop materials)](figures/L18/meeting.jpg){width="300"}
@@ -148,7 +163,7 @@ flowchart BT
 DEFINITION: A mission is the set of problems, questions and challenges you must overcome, solve or explore to reach your vision, together with the capital you must build, ideally each with a date.
 
 | Part | Question | What to write |
-|:----------------|:---------------------|:--------------------------------|
+|:-----|:---------|:--------------|
 | **Problem** | What must you solve? | The problems and questions between you and your vision |
 | **Capital** | What must you build? | The knowledge, skills, trust and experience you will need |
 | **Time** | By when? | A date for each one, if you can |
@@ -161,18 +176,20 @@ DEFINITION: A mission is the set of problems, questions and challenges you must 
 
 定義：ミッションとは、ビジョン達成のために克服・解決・探求するべき課題、問い、問題と、蓄積すべき資本のことです。出来ればそれぞれに期限を設けます。
 
-| 要素     | 問い             | 書くこと                       |
-|:---------|:-----------------|:-------------------------------|
+| 要素 | 問い | 書くこと |
+|:-----|:-----|:---------|
 | **課題** | 何を解決するか？ | ビジョンとの間にある課題・問い |
 | **資本** | 何を蓄積するか？ | 必要な知識・スキル・信頼・経験 |
-| **期限** | いつまでに？     | 出来ればそれぞれに期限を       |
+| **期限** | いつまでに？ | 出来ればそれぞれに期限を |
 
 - ソロ5分：3〜5つの箇条書きをオンラインフォームに記入します（メモ欄②）。
+
 :::
 
 ## Strategy: habits that carry you there
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 DEFINITION: A strategy is the set of changes to your daily actions, habits, use of time and way of thinking, together with a way to keep those changes going.
@@ -196,43 +213,47 @@ DEFINITION: A strategy is the set of changes to your daily actions, habits, use 
 - **継続と予想：** どの位継続して、どんな人間に何時頃なるのか？
 
 - ソロ5分：ストラテジーを箇条書きでオンラインフォームに記入します（メモ欄③）。
+
 :::
 
 ## Group discussion: people of 2046 review your plans
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - Every member is a future design leader again. Write "2046" on your name card. Take turns, about 3½ minutes each. (18 minutes)
 
 | Step | Time | What happens |
-|:-----------------|:-----------------|:------------------------------------|
+|:-----|:-----|:-------------|
 | Read your plan | 1 min | Read your vision, mission and strategy to the group. |
 | Answer as people of 2046 | 2½ min | The others respond as people living in 2046: Would we thank you for this vision? What is missing from your mission and strategy? |
 
 - Rules:
 
-  1.  Speak in the present tense, as if it is 2046.
-  2.  Each presenter notes the feedback in the online form (memo 4).
+  1. Speak in the present tense, as if it is 2046.
+  2. Each presenter notes the feedback in the online form (memo 4).
 
 ### 日本語
 
 - 全員が再びフューチャー・デザインのリーダーです。名札に「2046」と書き、1人約3分半ずつ順番に行います（18分）。
 
 | ステップ | 時間 | 内容 |
-|:-------------------------------|:-------------------|:-------------------|
+|:---------|:-----|:-----|
 | 計画を読み上げる | 1分 | 自分のビジョン・ミッション・ストラテジーをグループに読み上げる。 |
 | 2046年の人として応える | 2分半 | 他のメンバーが2046年に生きる人として応える：このビジョンに感謝するか？ミッションとストラテジーに足りないものは何か？ |
 
 - ルール：
 
-  1.  2046年にいるつもりで、現在形で話します。
-  2.  発表者は受け取った意見をオンラインフォームに記入します（メモ欄④）。
+  1. 2046年にいるつもりで、現在形で話します。
+  2. 発表者は受け取った意見をオンラインフォームに記入します（メモ欄④）。
+
 :::
 
 ## Revise your vision, mission and strategy
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - Use the feedback from the people of 2046 and complete these sentences in the online form (memo 5). (7 minutes)
@@ -262,18 +283,20 @@ DEFINITION: A strategy is the set of changes to your daily actions, habits, use 
   - ミッションはギャップ全体を埋めるか？
   - ストラテジーは日々実行でき、継続出来るか？
   - 2046年の人々は感謝するか？
+
 :::
 
 ## Final homework and survey
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 ![Figure: Your bold vision (Source: Tosajuku Future Design workshop materials)](figures/L18/future_girl.jpg){width="500"}
 
 - **Final homework: your bold vision.** In 20 years, what value will you create, in a way only you can, for yourself, others, organisations and society? What work will you do, and what society and way of life will you help create?
 
-- Submit your final vision, mission and strategy in the online form by **\[date\]**.
+- Submit your final vision, mission and strategy in the online form by **[date]**.
 
 - Start your strategy tomorrow.
 
@@ -285,11 +308,12 @@ DEFINITION: A strategy is the set of changes to your daily actions, habits, use 
 
 - **最後の宿題：尖ったビジョン。** 20年後、自分にしか出来ない形で、自分・他者・組織・社会へどんな価値を創造し、どんな仕事をしたいのか。その時の理想像と、実現したい社会や暮らしは何か。
 
-- **\[日付\]**までに、最終的なビジョン・ミッション・ストラテジーをオンラインフォームで提出してください。
+- **[日付]**までに、最終的なビジョン・ミッション・ストラテジーをオンラインフォームで提出してください。
 
 - 明日からストラテジーを始めましょう。
 
 - **セッションの直後：** 最後のスライドのQRコードから、Qualtricsで調査（10分）に回答してください。
+
 :::
 
 **References（参考文献）:**
