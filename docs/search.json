@@ -394,7 +394,7 @@
     "href": "chapter_10.html",
     "title": "7  Future Design Workshop 1: Finding your bold vision",
     "section": "",
-    "text": "7.1 Find your bold vision\n（フューチャー・デザイン・ワークショップ1：尖ったビジョンを見つける）",
+    "text": "7.1 Finding your bold vision\n（フューチャー・デザイン・ワークショップ1：尖ったビジョンを見つける）",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Future Design Workshop 1: Finding your bold vision</span>"
     ]
@@ -444,7 +444,7 @@
     "href": "chapter_10.html#why-a-bold-vision-matters",
     "title": "7  Future Design Workshop 1: Finding your bold vision",
     "section": "7.5 Why a bold vision matters",
-    "text": "7.5 Why a bold vision matters\n\nEnglish日本語\n\n\n\nWithout dreams, there are no ideals. Without ideals, there are no plans. Without plans, there is no action. Without action, there is no success. So, without dreams, there is no success. — Yoshida Shoin\n\n\n\n\nFigure: Yoshida Shoin (Source: Tosajuku Future Design workshop materials)\n\n\n\nNow replace “dream” with “bold vision”.\nA bold vision has a striking edge: it is differentiated and original, not ordinary.\n\nIt is an exciting, short statement of the future that others want to share, too. You can picture it.\nIt guides you whenever you are unsure what to decide or do.\n\nThe gap between where you are today and your vision is the new problem you set yourself. In other words, a bold vision sets a new mission.\n\n\n\n\n\n\nflowchart BT\n  A[\"Current state&lt;br&gt;where you are today\"] --&gt;|\"Gap = new mission\"| B[\"Bold vision&lt;br&gt;the future you picture\"]\n\n\n\n\n\n\nDEFINITION: A bold vision is a short, exciting picture of your future that has a striking edge (it is differentiated and original) and guides your decisions and actions.\n\n\n\n夢なき者に理想なし、理想なき者に計画なし、計画なき者に実行なし、実行なき者に成功なし。故に、夢なき者に成功なし。 ― 吉田松陰\n\n\n\n\n図：吉田松陰（出典：土佐塾フューチャー・デザイン・ワークショップ資料）\n\n\n\n「夢」を「尖ったビジョン」に置き換えてみましょう。\n尖ったビジョンには「ハッとする」尖りがあります。差異化・独自性があり、ありきたりではありません。\n\n自分だけでなく他の人も共感する、ワクワク感のある短いステートメント。映像が浮かびます。\n意思決定や行動に迷った時の指針になります。\n\n現状とビジョンのギャップが、自分で設定する新しい課題になります。つまり、尖ったビジョンの着想は、新しいミッションの設定です。\n\n\n\n\n\n\nflowchart BT\n  A[\"現状&lt;br&gt;今の自分\"] --&gt;|\"ギャップ＝新しいミッション\"| B[\"尖ったビジョン&lt;br&gt;思い描く未来\"]\n\n\n\n\n\n\n定義：尖ったビジョンとは、「ハッとする」尖り（差異化・独自性）を持ち、意思決定や行動の指針となる、ワクワクする短い未来像のことです。",
+    "text": "7.5 Why a bold vision matters\n\nEnglish日本語\n\n\n\nWithout dreams, there are no ideals. Without ideals, there are no plans. Without plans, there is no action. Without action, there is no success. So, without dreams, there is no success. — Yoshida Shoin\n\n\n\n\nFigure: Yoshida Shoin (Source: Tosajuku Future Design workshop materials)\n\n\n\nNow replace “dream” with “bold vision”.\nA bold vision has a striking edge: it is differentiated and original, not ordinary.\n\nIt is an exciting, short statement of the future that others want to share, too. You can picture it.\nIt guides you whenever you are unsure what to decide or do.\n\nThe gap between where you are today and your vision is the new problem you set yourself. In other words, a bold vision sets a new mission.\n\n\n\n\nFrom today to your vision\n\n\n\n\nBold vision: the future you picture\n\n\n↑\n\n\nGap = new mission\n\n\n↑\n\n\nCurrent state: where you are today\n\n\n\nDEFINITION: A bold vision is a short, exciting picture of your future that has a striking edge (it is differentiated and original) and guides your decisions and actions.\n\n\n\n夢なき者に理想なし、理想なき者に計画なし、計画なき者に実行なし、実行なき者に成功なし。故に、夢なき者に成功なし。 ― 吉田松陰\n\n\n\n\n図：吉田松陰（出典：土佐塾フューチャー・デザイン・ワークショップ資料）\n\n\n\n「夢」を「尖ったビジョン」に置き換えてみましょう。\n尖ったビジョンには「ハッとする」尖りがあります。差異化・独自性があり、ありきたりではありません。\n\n自分だけでなく他の人も共感する、ワクワク感のある短いステートメント。映像が浮かびます。\n意思決定や行動に迷った時の指針になります。\n\n現状とビジョンのギャップが、自分で設定する新しい課題になります。つまり、尖ったビジョンの着想は、新しいミッションの設定です。\n\n\n\n\n現状からビジョンへ\n\n\n\n\n尖ったビジョン：思い描く未来\n\n\n↑\n\n\nギャップ＝新しいミッション\n\n\n↑\n\n\n現状：今の自分\n\n\n\n定義：尖ったビジョンとは、「ハッとする」尖り（差異化・独自性）を持ち、意思決定や行動の指針となる、ワクワクする短い未来像のことです。",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>Future Design Workshop 1: Finding your bold vision</span>"
     ]
@@ -937,6 +937,16 @@
     "text": "Charles D. Kolstad (2010), Environmental Economics, 2nd Edition (Oxford University Press, New York 2010).\nSchippers, M., and Ziegler, N. (2019). Life crafting as a way to find purpose and meaning in life. Frontiers in Psychology, 10, 2778.\nNurra, C., and Oyserman, D. (2018). From future self to current action: An identity-based motivation perspective. Self and Identity, 17, 343-364.\nFrankl, V. E. (2014). The will to meaning: Foundations and applications of logotherapy. Penguin.\nKang, Y., Strecher, V., Kim, E., and Falk, E. (2019). Purpose in life and conflict-related neural responses during health decision-making. Health Psychology, 38, 545.\nKim, E., Strecher, V., and Ryff, C. (2014). Purpose in life and use of preventive health care services. Proceedings of the National Academy of Sciences, 111, 16331-16336.\nFreedland, K. E. (2019). The behavioral medicine research council: Its origins, mission, and methods. Health Psychology, 38, 277.\nHill, P., and Turiano, N. (2014). Purpose in life as a predictor of mortality across adulthood. Psychological Science, 25, 1482-1486.",
     "crumbs": [
       "References"
+    ]
+  },
+  {
+    "objectID": "chapter_10.html#finding-your-bold-vision",
+    "href": "chapter_10.html#finding-your-bold-vision",
+    "title": "7  Future Design Workshop 1: Finding your bold vision",
+    "section": "",
+    "text": "Each section below has two tabs. Choose English or 日本語.（以下の各節には2つのタブがあります。English か 日本語 を選んでください。）",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Future Design Workshop 1: Finding your bold vision</span>"
     ]
   }
 ]

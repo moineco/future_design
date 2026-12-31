@@ -2,29 +2,30 @@
 
 （フューチャー・デザイン・ワークショップ1：尖ったビジョンを見つける）
 
-## Find your bold vision
+## Finding your bold vision
 
 - Each section below has two tabs. Choose **English** or **日本語**.（以下の各節には2つのタブがあります。**English** か **日本語** を選んでください。）
 
 ## Today's goal and flow
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - Today's goal is to find **work only you can do**, and to picture a future that no one has imagined yet.
 
 - The workshop is one 60-minute session. Every member of your group is a future design leader.
 
-| Time              | Activity                              |
-|:------------------|:--------------------------------------|
-| 0:00              | Goal and workshop etiquette           |
-| 0:03              | Warm-up: you in 20 years              |
-| 0:10              | Short talk: why a bold vision matters |
-| 0:25              | Three approaches, solo work           |
-| 0:37              | Group discussion as people of 2046    |
-| 0:52              | Draft your bold vision                |
-| 0:57              | Homework                              |
-| After the session | Survey (10 minutes, by QR code)       |
+| Time | Activity |
+|:-----|:---------|
+| 0:00 | Goal and workshop etiquette |
+| 0:03 | Warm-up: you in 20 years |
+| 0:10 | Short talk: why a bold vision matters |
+| 0:25 | Three approaches, solo work |
+| 0:37 | Group discussion as people of 2046 |
+| 0:52 | Draft your bold vision |
+| 0:57 | Homework |
+| After the session | Survey (10 minutes, by QR code) |
 
 ### 日本語
 
@@ -32,21 +33,23 @@
 
 - ワークショップは60分間の1セッションです。グループ全員がフューチャー・デザインのリーダーです。
 
-| 時間             | 内容                             |
-|:-----------------|:---------------------------------|
-| 0:00             | 目標とワークショップのエチケット |
-| 0:03             | ウォーミングアップ：20年後の自分 |
-| 0:10             | 講義：尖ったビジョンの重要性     |
-| 0:25             | 3つのアプローチ（ソロワーク）    |
-| 0:37             | 2046年の人としてグループ討論     |
-| 0:52             | 尖ったビジョンの下書き           |
-| 0:57             | 宿題                             |
+| 時間 | 内容 |
+|:-----|:-----|
+| 0:00 | 目標とワークショップのエチケット |
+| 0:03 | ウォーミングアップ：20年後の自分 |
+| 0:10 | 講義：尖ったビジョンの重要性 |
+| 0:25 | 3つのアプローチ（ソロワーク） |
+| 0:37 | 2046年の人としてグループ討論 |
+| 0:52 | 尖ったビジョンの下書き |
+| 0:57 | 宿題 |
 | セッション終了後 | 調査（10分間、QRコードから回答） |
+
 :::
 
 ## Workshop etiquette
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - **Everyone speaks.** No one person talks too much.
@@ -66,18 +69,20 @@
 - **相手の話に耳を傾けよう。** 「Yes, and」の精神で。割り込んだり、さえぎったりしません。
 
 - **違いを楽しもう。** 自分と異なる意見に関心を持ってみましょう。
+
 :::
 
 ## Warm-up: you in 20 years
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - Picture yourself 20 years from now, in 2046. Think about three things:
 
-  1.  **Person:** the person I want to be.
-  2.  **Work:** the work I want to do.
-  3.  **Society:** the society I want to create.
+  1. **Person:** the person I want to be.
+  2. **Work:** the work I want to do.
+  3. **Society:** the society I want to create.
 
 ![Figure: You in 2046 (Source: Tosajuku Future Design workshop materials)](figures/L10/city2046.jpg){width="500"}
 
@@ -89,20 +94,22 @@
 
 - 20年後、2046年の自分を思い描いてみましょう。次の3つを考えます。
 
-  1.  **人：** こんな人間になりたい。
-  2.  **仕事：** こんな仕事をしてみたい。
-  3.  **社会：** こんな社会を実現したい。
+  1. **人：** こんな人間になりたい。
+  2. **仕事：** こんな仕事をしてみたい。
+  3. **社会：** こんな社会を実現したい。
 
 ![図：2046年の自分（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L10/city2046.jpg){width="500"}
 
 - ソロ4分：思いつくアイデアを、できるだけ多くオンラインフォームにメモします（メモ欄①）。
 
 - グループ3分：1人30秒で、自己紹介と20年後の自分を発表します。
+
 :::
 
 ## Why a bold vision matters
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 > Without dreams, there are no ideals. Without ideals, there are no plans. Without plans, there is no action. Without action, there is no success. So, without dreams, there is no success. — Yoshida Shoin
@@ -113,15 +120,18 @@
 
 - A bold vision has a **striking edge**: it is differentiated and original, not ordinary.
 
-  1.  It is an exciting, short statement of the future that others want to share, too. You can picture it.
-  2.  It guides you whenever you are unsure what to decide or do.
+  1. It is an exciting, short statement of the future that others want to share, too. You can picture it.
+  2. It guides you whenever you are unsure what to decide or do.
 
 - The gap between where you are today and your vision is the **new problem you set yourself**. In other words, a bold vision sets a new mission.
 
-```{mermaid}
-flowchart BT
-  A["Current state<br>where you are today"] -->|"Gap = new mission"| B["Bold vision<br>the future you picture"]
-```
+| From today to your vision |
+|:---:|
+| **Bold vision**: the future you picture |
+| ↑ |
+| Gap = **new mission** |
+| ↑ |
+| **Current state**: where you are today |
 
 DEFINITION: A bold vision is a short, exciting picture of your future that has a striking edge (it is differentiated and original) and guides your decisions and actions.
 
@@ -135,31 +145,36 @@ DEFINITION: A bold vision is a short, exciting picture of your future that has a
 
 - 尖ったビジョンには**「ハッとする」尖り**があります。差異化・独自性があり、ありきたりではありません。
 
-  1.  自分だけでなく他の人も共感する、ワクワク感のある短いステートメント。映像が浮かびます。
-  2.  意思決定や行動に迷った時の指針になります。
+  1. 自分だけでなく他の人も共感する、ワクワク感のある短いステートメント。映像が浮かびます。
+  2. 意思決定や行動に迷った時の指針になります。
 
 - 現状とビジョンのギャップが、**自分で設定する新しい課題**になります。つまり、尖ったビジョンの着想は、新しいミッションの設定です。
 
-```{mermaid}
-flowchart BT
-  A["現状<br>今の自分"] -->|"ギャップ＝新しいミッション"| B["尖ったビジョン<br>思い描く未来"]
-```
+| 現状からビジョンへ |
+|:---:|
+| **尖ったビジョン**：思い描く未来 |
+| ↑ |
+| ギャップ＝**新しいミッション** |
+| ↑ |
+| **現状**：今の自分 |
 
 定義：尖ったビジョンとは、「ハッとする」尖り（差異化・独自性）を持ち、意思決定や行動の指針となる、ワクワクする短い未来像のことです。
+
 :::
 
 ## How economic activity has changed
 
-::::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 | Stage | Society | Exchange | Wealth and capital | From about |
-|:------------|:------------|:------------|:-------------------|:------------|
+|:------|:--------|:---------|:-------------------|:-----------|
 | 1 | Hunter-gatherer society | Barter | No strict idea of wealth or capital | \_\_\_ years ago |
 | 2 | Agricultural society | Exchange by money | Ideas of capital, rich and poor take shape | \_\_\_ years ago |
 | 3 | Industrial society | Mass production, mass consumption | Pursuit of material wealth; gaps between rich and poor. Capital: tangible and intangible technology, knowledge and culture | \_\_\_ years ago |
 
-::: {layout-ncol="3"}
+::: {layout-ncol=3}
 ![Hunter-gatherer society](figures/L10/hunter.jpg)
 
 ![Agricultural society](figures/L10/farming.jpg)
@@ -172,12 +187,12 @@ flowchart BT
 ### 日本語
 
 | 段階 | 社会 | 交換 | 富と資本 | 始まり |
-|:-------------|:-------------|:-------------|:---------------|:-------------|
+|:-----|:-----|:-----|:---------|:-------|
 | 1 | 狩猟採集社会 | 物々交換 | 厳密な貧富や資本の概念は無い | 約\_\_\_年前から |
 | 2 | 農耕社会 | 貨幣による交換 | 資本と貧富の概念が形成される | 約\_\_\_年前から |
 | 3 | 産業社会 | 大量生産・大量消費 | 物質的豊かさの追求と、貧富などの格差。資本：有形と無形の技術・知識・文化 | 約\_\_\_年前から |
 
-::: {layout-ncol="3"}
+::: {layout-ncol=3}
 ![狩猟採集社会](figures/L10/hunter.jpg)
 
 ![農耕社会](figures/L10/farming.jpg)
@@ -186,22 +201,24 @@ flowchart BT
 :::
 
 - クイズ：それぞれの段階は、何年前に始まったでしょう？授業で一緒に考えます。
-:::::
+
+:::
 
 ## Differentiation as the source of profit
 
-::::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - Capitalism keeps asking people, organisations and society to **differentiate** in search of profit. What makes a difference has moved from place, to production, to meaning.
 
 | Period | Source of difference | What it means |
-|:----------------|:--------------------------------|:---------------------|
+|:-------|:---------------------|:--------------|
 | 15th–18th century | **Place** | From farming to industry: profit from physical and geographic conditions, moving goods, resources and labour from A to B. |
 | 19th–20th century | **Production** | Growing industry: profit from the production process, built on factories, machines and transport networks. Valued: solving problems that already have answers. |
 | 21st century | **Meaning** | The information age: profit from meaning and significance, turning information into knowledge, stories and lived skill. Rising value: setting a vision and new problems, and acting on them. |
 
-::: {layout-ncol="3"}
+::: {layout-ncol=3}
 ![Place: trade by sea](figures/L10/port.jpg)
 
 ![Production: the factory line](figures/L10/factory.jpg)
@@ -213,20 +230,20 @@ flowchart BT
 
 ![Figure: Standing out from the crowd (Source: Tosajuku Future Design workshop materials)](figures/L10/yellowbird.jpg){width="600"}
 
-- Work that others, machines or AI can also do is easy to replace, so it earns less over time.
-- Work only you can do is hard to replace, so it creates value that others thank you for.
+  - Work that others, machines or AI can also do is easy to replace, so it earns less over time.
+  - Work only you can do is hard to replace, so it creates value that others thank you for.
 
 ### 日本語
 
 - 資本主義は、人々・組織・社会に、利潤を求めて**差異化**することを求め続けます。差異の源泉は、場所から生産へ、そして意味へと移ってきました。
 
 | 時代 | 差異の源泉 | 内容 |
-|:------------------|:-----------------------------------|:------------------|
+|:-----|:-----------|:-----|
 | 15〜18世紀 | **場所** | 農耕社会から産業社会への過渡期。物理的・地理的条件による差異化（商品・資源・労働をAからBへ）。 |
 | 19〜20世紀 | **生産** | 成長期の産業社会。生産過程による差異化。工場・機械・交通網などの有形資本が重要。価値：答えのある課題を解く能力。 |
 | 21世紀 | **意味** | 情報の時代。意味と意義による差異化。情報の知識化・物語化・身体化。価値が増大：ビジョン・課題設定・継続実行能力。 |
 
-::: {layout-ncol="3"}
+::: {layout-ncol=3}
 ![場所：海の交易](figures/L10/port.jpg)
 
 ![生産：工場の生産ライン](figures/L10/factory.jpg)
@@ -238,21 +255,23 @@ flowchart BT
 
 ![図：周りと異なる存在（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L10/yellowbird.jpg){width="600"}
 
-- 他の人・機械・AIでも出来る仕事は、代わりがきくため、時間とともに稼げなくなります。
-- 貴方にしか出来ない仕事は、代わりがきかず、人から感謝される価値を生みます。
-:::::
+  - 他の人・機械・AIでも出来る仕事は、代わりがきくため、時間とともに稼げなくなります。
+  - 貴方にしか出来ない仕事は、代わりがきかず、人から感謝される価値を生みます。
+
+:::
 
 ## Capital
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 DEFINITION: Capital is anything you can accumulate that raises productivity and creativity.
 
 - Capital exists at four levels: the individual, the group, the organisation and society.
 
-|   | Intangible capital | Tangible capital |
-|:-------------|:------------------------------|:--------------------------|
+|  | Intangible capital | Tangible capital |
+|:--|:-------------------|:-----------------|
 | **Individual** | Human: knowledge, skills, experience, health, confidence, values, vision and problem-setting ability | Personal: home, PC, car, tools, savings, muscle |
 | **Group** | Relational: trust, teamwork, shared understanding, communication, fellowship | Shared: common spaces, shared equipment and tools |
 | **Organisation** | Intellectual: know-how, technology, patents, data, brand, culture, processes | Physical and financial: offices, factories, machines, land, funds |
@@ -278,8 +297,8 @@ $$
 
 - 資本は、個人・グループ・組織・社会の4つのレベルに存在します。
 
-|   | 無形資本 | 有形資本 |
-|:---------------|:---------------------------|:---------------------------|
+|  | 無形資本 | 有形資本 |
+|:--|:---------|:---------|
 | **個人** | 人的資本：知識、スキル、経験、健康、自信、価値観、ビジョン課題設定能力、継続実行能力 | 個人資産：住宅、PC、自動車、道具、金融資産、筋肉 |
 | **グループ** | 関係資本：信頼、チームワーク、共通理解、コミュニケーション、仲間意識 | 共有資産：共同スペース、共有の設備・道具 |
 | **組織** | 知的・組織資本：ノウハウ、技術、特許、データ、ブランド、組織文化 | 物的・金融資本：オフィス、工場、機械、土地、資金 |
@@ -298,18 +317,20 @@ $$
 $$
 
 - 価値創造・感謝の量が、貴方の収入になります。
+
 :::
 
 ## No bold vision, no new problem
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
-| Vision          | Problem you can see       |
-|:----------------|:--------------------------|
-| No vision       | The problem is never seen |
-| Ordinary vision | An ordinary problem       |
-| Bold vision     | A new problem             |
+| Vision | Problem you can see |
+|:-------|:--------------------|
+| No vision | The problem is never seen |
+| Ordinary vision | An ordinary problem |
+| Bold vision | A new problem |
 
 - Without a new problem, nothing new gets created, so no new value.
 
@@ -319,37 +340,39 @@ $$
 
 ### 日本語
 
-| ビジョン             | 見える課題             |
-|:---------------------|:-----------------------|
-| ビジョン無し         | 課題を認識出来ていない |
-| ありきたりなビジョン | ありきたりな課題       |
-| 尖ったビジョン       | 新しい課題             |
+| ビジョン | 見える課題 |
+|:---------|:-----------|
+| ビジョン無し | 課題を認識出来ていない |
+| ありきたりなビジョン | ありきたりな課題 |
+| 尖ったビジョン | 新しい課題 |
 
 - 新しい課題が無ければ、新しい価値創造にも繋がりません。
 
 - **心が変われば、人生が変わる：** 心 → 態度 → 行動 → 習慣 → 人格 → 運命 → 人生。
 
 - ビジョン・ミッション・ストラテジーは、それぞれ着想・設定・実行できます。「ビジョン課題設定・継続実行能力」は後天的に伸ばせます（野村、2005）。
+
 :::
 
 ## Three approaches to a bold vision
 
-::::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 ![Figure: How do we find a bold vision? (Source: Tosajuku Future Design workshop materials)](figures/L10/thinkers.jpg){width="400"}
 
 | Approach | View | Question | Time |
-|:-------------------|:---------------|:-------------------|:---------------|
-| 1\. Experience and capital | Inward | What do you love and are good at, and what distinctive experience could you build from it? | 4 min |
-| 2\. Discomfort | Outward | What feels wrong, odd or dull to you? It may be a problem only you have noticed. | 4 min |
-| 3\. Future design | Time | How has the world changed from the past to now, and how will it change in the next 20 years? | 4 min, then discussion |
+|:---------|:-----|:---------|:-----|
+| 1. Experience and capital | Inward | What do you love and are good at, and what distinctive experience could you build from it? | 4 min |
+| 2. Discomfort | Outward | What feels wrong, odd or dull to you? It may be a problem only you have noticed. | 4 min |
+| 3. Future design | Time | How has the world changed from the past to now, and how will it change in the next 20 years? | 4 min, then discussion |
 
 ### Approach 1: experience and capital
 
-1.  List many things you have enjoyed, liked and been good at in your life so far.
-2.  Starting from them, what exciting experiences and capital do you want to build next, unlike anyone else's?
-3.  Write them in the online form (memo 2).
+1. List many things you have enjoyed, liked and been good at in your life so far.
+2. Starting from them, what exciting experiences and capital do you want to build next, unlike anyone else's?
+3. Write them in the online form (memo 2).
 
 ![Figure: Build experience unlike anyone else's](figures/L10/leafcow.jpg){width="300"}
 
@@ -357,9 +380,9 @@ $$
 
 ### Approach 2: discomfort
 
-1.  List the discomforts you notice in daily life, your studies, your town and society.
-2.  For each, ask: why does this bother me, when others seem not to notice?
-3.  Write them in the online form (memo 3).
+1. List the discomforts you notice in daily life, your studies, your town and society.
+2. For each, ask: why does this bother me, when others seem not to notice?
+3. Write them in the online form (memo 3).
 
 ![Figure: Point out what feels wrong](figures/L10/samurai.jpg){width="300"}
 
@@ -373,7 +396,7 @@ $$
 
 - 2 minutes, now to 2046: what will still exist in 20 years, what will have vanished, and what will be new?
 
-::: {layout-ncol="2"}
+::: {layout-ncol=2}
 ![Then: the horse carriage](figures/L10/carriage.jpg)
 
 ![Now: the car](figures/L10/car.jpg)
@@ -388,16 +411,16 @@ DEFINITION: Future design is an approach in which people take the standpoint of 
 ![図：尖ったビジョンはどうやって見つけるの？（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L10/thinkers.jpg){width="400"}
 
 | アプローチ | 視点 | 問い | 時間 |
-|:-------------------------|:---------------|:---------------|:---------------|
-| 1\. 経験・資本蓄積 | 内向的 | 好きな事・得意な事は何か。そこからどんな独自の経験を築けるか？ | 4分 |
-| 2\. 違和感・面白く無い | 外向的 | 何に違和感や面白く無さを感じるか？自分しか気付いていない問題かもしれない。 | 4分 |
-| 3\. フューチャー・デザイン | 時系列的 | 過去から現在、世界はどう変わったか。これから20年でどう変わるか？ | 4分＋討論 |
+|:-----------|:-----|:-----|:-----|
+| 1. 経験・資本蓄積 | 内向的 | 好きな事・得意な事は何か。そこからどんな独自の経験を築けるか？ | 4分 |
+| 2. 違和感・面白く無い | 外向的 | 何に違和感や面白く無さを感じるか？自分しか気付いていない問題かもしれない。 | 4分 |
+| 3. フューチャー・デザイン | 時系列的 | 過去から現在、世界はどう変わったか。これから20年でどう変わるか？ | 4分＋討論 |
 
 ### アプローチ1：経験・資本蓄積
 
-1.  これまでの人生で、面白かった事・好きな事・得意な事を数多く書き出します。
-2.  それらを起点に、人と異なる、ワクワクする経験や資本蓄積をこれからどう重ねたいか考えます。
-3.  オンラインフォームに記入します（メモ欄②）。
+1. これまでの人生で、面白かった事・好きな事・得意な事を数多く書き出します。
+2. それらを起点に、人と異なる、ワクワクする経験や資本蓄積をこれからどう重ねたいか考えます。
+3. オンラインフォームに記入します（メモ欄②）。
 
 ![図：人と異なる経験を重ねる](figures/L10/leafcow.jpg){width="300"}
 
@@ -405,9 +428,9 @@ DEFINITION: Future design is an approach in which people take the standpoint of 
 
 ### アプローチ2：違和感・面白く無い
 
-1.  日常生活、学び、地域、社会の中で感じる違和感を書き出します。
-2.  それぞれについて、なぜ自分は気になるのに、他の人は気にしないのかを考えます。
-3.  オンラインフォームに記入します（メモ欄③）。
+1. 日常生活、学び、地域、社会の中で感じる違和感を書き出します。
+2. それぞれについて、なぜ自分は気になるのに、他の人は気にしないのかを考えます。
+3. オンラインフォームに記入します（メモ欄③）。
 
 ![図：違和感を指摘する](figures/L10/samurai.jpg){width="300"}
 
@@ -421,7 +444,7 @@ DEFINITION: Future design is an approach in which people take the standpoint of 
 
 - 2分・現在から2046年へ：今あって20年後もあるもの、無くなるもの、今無くて20年後に新しくあるものは何か？
 
-::: {layout-ncol="2"}
+::: {layout-ncol=2}
 ![過去：馬車](figures/L10/carriage.jpg)
 
 ![現在：自動車](figures/L10/car.jpg)
@@ -430,11 +453,13 @@ DEFINITION: Future design is an approach in which people take the standpoint of 
 - 両方をオンラインフォームに記入します（メモ欄④）。
 
 定義：フューチャー・デザインとは、人々が将来世代の立場に立ち、その立場から今の社会や意思決定をデザインする方法です（西條、2020）。
-:::::
+
+:::
 
 ## Group discussion: now you all live in 2046
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - Every member of your group is a future design leader. Write "2046" on your name card and speak as a person living then. (15 minutes)
@@ -445,8 +470,8 @@ DEFINITION: Future design is an approach in which people take the standpoint of 
 
 - Rules:
 
-  1.  Speak in the present tense, as if it is 2046. No "but today we can't…".
-  2.  One member types the group's 5 key ideas into the group form.
+  1. Speak in the present tense, as if it is 2046. No "but today we can't…".
+  2. One member types the group's 5 key ideas into the group form.
 
 ### 日本語
 
@@ -458,13 +483,15 @@ DEFINITION: Future design is an approach in which people take the standpoint of 
 
 - ルール：
 
-  1.  2046年にいるつもりで、現在形で話します。「でも今は無理…」は禁止です。
-  2.  1人が、グループの主なアイデア5つをグループ用フォームに入力します。
+  1. 2046年にいるつもりで、現在形で話します。「でも今は無理…」は禁止です。
+  2. 1人が、グループの主なアイデア5つをグループ用フォームに入力します。
+
 :::
 
 ## Draft your bold vision
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - Using all three approaches, complete these sentences in the online form (memo 5). (5 minutes)
@@ -494,16 +521,18 @@ DEFINITION: Future design is an approach in which people take the standpoint of 
   - 他の人でも言えることではないか？
   - 映像が浮かぶか？
   - 迷った時の指針になるか？
+
 :::
 
 ## Homework and survey
 
-::: panel-tabset
+::: {.panel-tabset}
+
 ### English
 
 - **Before Lecture 13:** sharpen your bold vision and keep polishing it: the person you want to be, the work only you can do, and the society you want to create.
 
-- Submit it in the online form by **\[date\]**.
+- Submit it in the online form by **[date]**.
 
 - In Lecture 13 we turn your vision into a mission and a strategy.
 
@@ -513,11 +542,12 @@ DEFINITION: Future design is an approach in which people take the standpoint of 
 
 - **第13回までに：** 尖ったビジョンを磨き続けてください。未来のなりたい自分、自分にしか出来ない仕事、実現したい社会です。
 
-- **\[日付\]**までにオンラインフォームで提出してください。
+- **[日付]**までにオンラインフォームで提出してください。
 
 - 第13回では、ビジョンをミッションとストラテジーにつなげます。
 
 - **セッションの直後：** 最後のスライドのQRコードから、Qualtricsで調査（10分）に回答してください。
+
 :::
 
 **References（参考文献）:**
