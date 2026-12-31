@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.6.42">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>7&nbsp; Globalization and the environment – Introduction to Social Design Engineering</title>
+<title>7&nbsp; Future Design Workshop 1: Finding your bold vision（フューチャー・デザイン・ワークショップ1：尖ったビジョンを見つける） – Introduction to Social Design Engineering</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -32,17 +38,20 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <link href="./chapter_11.html" rel="next">
 <link href="./chapter_9.html" rel="prev">
-<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b53751a350365c71b6c909e95f209ed1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5df17783e47628fdd0a009a58fb5d268.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-c1966a8c70583a3816b1e3a216c1caf1.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d14fc70f2469ec0da4e09fb94d13d2e2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-37a0ccb6f5b9899fcb884e11bb6f7458.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d14fc70f2469ec0da4e09fb94d13d2e2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -70,11 +79,205 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
-<body class="nav-sidebar floating">
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -83,7 +286,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter_10.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Globalization and the environment</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter_10.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Future Design Workshop 1: Finding your bold vision（フューチャー・デザイン・ワークショップ1：尖ったビジョンを見つける）</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -156,7 +359,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chapter_10.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Globalization and the environment</span></span></a>
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Future Design Workshop 1: Finding your bold vision（フューチャー・デザイン・ワークショップ1：尖ったビジョンを見つける）</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -192,7 +395,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chapter_18.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">How institutions affect economic development?</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Future Design Workshop 2: From vision to mission and strategy（フューチャー・デザイン・ワークショップ2：ビジョンからミッションとストラテジーへ）</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -223,29 +426,29 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#what-is-globalization" id="toc-what-is-globalization" class="nav-link active" data-scroll-target="#what-is-globalization"><span class="header-section-number">7.1</span> What is Globalization</a>
-  <ul class="collapse">
-  <li><a href="#negative-impacts" id="toc-negative-impacts" class="nav-link" data-scroll-target="#negative-impacts"><span class="header-section-number">7.1.1</span> Negative Impacts</a></li>
-  </ul></li>
-  <li><a href="#positive-impacts" id="toc-positive-impacts" class="nav-link" data-scroll-target="#positive-impacts"><span class="header-section-number">7.2</span> Positive Impacts</a></li>
-  <li><a href="#the-environmental-kuznets-curve-ekc" id="toc-the-environmental-kuznets-curve-ekc" class="nav-link" data-scroll-target="#the-environmental-kuznets-curve-ekc"><span class="header-section-number">7.3</span> The Environmental Kuznets Curve (EKC)</a>
-  <ul class="collapse">
-  <li><a href="#the-inverted-u-shaped-ekc" id="toc-the-inverted-u-shaped-ekc" class="nav-link" data-scroll-target="#the-inverted-u-shaped-ekc"><span class="header-section-number">7.3.1</span> The inverted U-shaped EKC</a></li>
-  <li><a href="#the-n-shaped-ekc" id="toc-the-n-shaped-ekc" class="nav-link" data-scroll-target="#the-n-shaped-ekc"><span class="header-section-number">7.3.2</span> The N-shaped EKC</a></li>
-  </ul></li>
-  <li><a href="#causes-of-environmental-kuznets-curve" id="toc-causes-of-environmental-kuznets-curve" class="nav-link" data-scroll-target="#causes-of-environmental-kuznets-curve"><span class="header-section-number">7.4</span> Causes of Environmental Kuznets curve</a></li>
-  <li><a href="#criticisms-of-kuznets-environmental-curve" id="toc-criticisms-of-kuznets-environmental-curve" class="nav-link" data-scroll-target="#criticisms-of-kuznets-environmental-curve"><span class="header-section-number">7.5</span> Criticisms of Kuznets Environmental Curve</a></li>
-  <li><a href="#trade-liberalization-and-environmental-kuznets-curve" id="toc-trade-liberalization-and-environmental-kuznets-curve" class="nav-link" data-scroll-target="#trade-liberalization-and-environmental-kuznets-curve"><span class="header-section-number">7.6</span> Trade liberalization and Environmental Kuznets Curve</a></li>
-  <li><a href="#the-problem-of-pollution-havens" id="toc-the-problem-of-pollution-havens" class="nav-link" data-scroll-target="#the-problem-of-pollution-havens"><span class="header-section-number">7.7</span> The Problem of “Pollution Havens”</a></li>
+  <li><a href="#lecture-slides講義スライド" id="toc-lecture-slides講義スライド" class="nav-link active" data-scroll-target="#lecture-slides講義スライド"><span class="header-section-number">7.1</span> Lecture slides（講義スライド）</a></li>
+  <li><a href="#todays-goal-and-flow" id="toc-todays-goal-and-flow" class="nav-link" data-scroll-target="#todays-goal-and-flow"><span class="header-section-number">7.2</span> Today’s goal and flow</a></li>
+  <li><a href="#workshop-etiquette" id="toc-workshop-etiquette" class="nav-link" data-scroll-target="#workshop-etiquette"><span class="header-section-number">7.3</span> Workshop etiquette</a></li>
+  <li><a href="#warm-up-you-in-20-years" id="toc-warm-up-you-in-20-years" class="nav-link" data-scroll-target="#warm-up-you-in-20-years"><span class="header-section-number">7.4</span> Warm-up: you in 20 years</a></li>
+  <li><a href="#why-a-bold-vision-matters" id="toc-why-a-bold-vision-matters" class="nav-link" data-scroll-target="#why-a-bold-vision-matters"><span class="header-section-number">7.5</span> Why a bold vision matters</a></li>
+  <li><a href="#how-economic-activity-has-changed" id="toc-how-economic-activity-has-changed" class="nav-link" data-scroll-target="#how-economic-activity-has-changed"><span class="header-section-number">7.6</span> How economic activity has changed</a></li>
+  <li><a href="#differentiation-as-the-source-of-profit" id="toc-differentiation-as-the-source-of-profit" class="nav-link" data-scroll-target="#differentiation-as-the-source-of-profit"><span class="header-section-number">7.7</span> Differentiation as the source of profit</a></li>
+  <li><a href="#capital" id="toc-capital" class="nav-link" data-scroll-target="#capital"><span class="header-section-number">7.8</span> Capital</a></li>
+  <li><a href="#no-bold-vision-no-new-problem" id="toc-no-bold-vision-no-new-problem" class="nav-link" data-scroll-target="#no-bold-vision-no-new-problem"><span class="header-section-number">7.9</span> No bold vision, no new problem</a></li>
+  <li><a href="#three-approaches-to-a-bold-vision" id="toc-three-approaches-to-a-bold-vision" class="nav-link" data-scroll-target="#three-approaches-to-a-bold-vision"><span class="header-section-number">7.10</span> Three approaches to a bold vision</a></li>
+  <li><a href="#group-discussion-now-you-all-live-in-2046" id="toc-group-discussion-now-you-all-live-in-2046" class="nav-link" data-scroll-target="#group-discussion-now-you-all-live-in-2046"><span class="header-section-number">7.11</span> Group discussion: now you all live in 2046</a></li>
+  <li><a href="#draft-your-bold-vision" id="toc-draft-your-bold-vision" class="nav-link" data-scroll-target="#draft-your-bold-vision"><span class="header-section-number">7.12</span> Draft your bold vision</a></li>
+  <li><a href="#homework-and-survey" id="toc-homework-and-survey" class="nav-link" data-scroll-target="#homework-and-survey"><span class="header-section-number">7.13</span> Homework and survey</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
+
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Globalization and the environment</span></h1>
+<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Future Design Workshop 1: Finding your bold vision（フューチャー・デザイン・ワークショップ1：尖ったビジョンを見つける）</span></h1>
 </div>
 
 
@@ -262,128 +465,1106 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="what-is-globalization" class="level2" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="what-is-globalization"><span class="header-section-number">7.1</span> What is Globalization</h2>
-<p>Definition: Globalization describes the growing interdependence of the world’s economies, cultures, and populations, brought about by cross-border trade in goods and services, technology, and flows of investment, people, and information.</p>
-<p>Globalization significantly impacts the environment by increasing pollution (transportation, industry), deforestation, and resource depletion through heightened trade, production, and consumption, but it also offers potential benefits like diffusing cleaner technologies and fostering global environmental regulations, creating a complex dynamic where economic growth often clashes with ecological sustainability, requiring careful policy to balance.</p>
-<section id="negative-impacts" class="level3" data-number="7.1.1">
-<h3 data-number="7.1.1" class="anchored" data-anchor-id="negative-impacts"><span class="header-section-number">7.1.1</span> Negative Impacts</h3>
+<section id="lecture-slides講義スライド" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="lecture-slides講義スライド"><span class="header-section-number">7.1</span> Lecture slides（講義スライド）</h2>
 <ul>
-<li><p>Pollution: Increased global shipping and manufacturing raise greenhouse gas emissions, contributing to climate change, ocean acidification, and poor air quality, with major issues like plastic waste accumulation.</p></li>
-<li><p>Deforestation &amp; Land Degradation: Expansion of commercial agriculture, urbanization, and logging clear forests, leading to habitat loss, soil erosion, desertification, and biodiversity decline.</p></li>
-<li><p>Resource Depletion: Greater demand for resources like fresh water and fossil fuels strains natural supplies, particularly in developing nations.</p></li>
+<li><p>Please look through the slides before the lecture. The class notes below follow the slides in the same order.（講義の前にスライドに目を通してください。以下の講義ノートは、スライドと同じ順番で書かれています。）</p></li>
+<li><p>English slides: <a href="SLIDE-LINK-EN">Lecture 7 slides (English)</a></p></li>
+<li><p>日本語スライド：<a href="SLIDE-LINK-JA">第7回スライド（日本語）</a></p></li>
+<li><p>Each section below has two tabs. Choose <strong>English</strong> or <strong>日本語</strong>.（以下の各節には2つのタブがあります。<strong>English</strong> か <strong>日本語</strong> を選んでください。）</p></li>
 </ul>
 </section>
-</section>
-<section id="positive-impacts" class="level2" data-number="7.2">
-<h2 data-number="7.2" class="anchored" data-anchor-id="positive-impacts"><span class="header-section-number">7.2</span> Positive Impacts</h2>
+<section id="todays-goal-and-flow" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="todays-goal-and-flow"><span class="header-section-number">7.2</span> Today’s goal and flow</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="" aria-current="page">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
 <ul>
-<li><p>Technology Diffusion: Globalization can spread cleaner technologies and more efficient production methods globally.</p></li>
-<li><p>Environmental Governance: It fosters international cooperation, leading to global agreements and coordinated environmental practices (e.g., treaties on tropical timber).</p></li>
-<li><p>Economic Growth &amp; Reform: While sometimes driving pollution, growth also provides resources for environmental investment; some research suggests political globalization can moderate emissions.</p></li>
+<li><p>Today’s goal is to find <strong>work only you can do</strong>, and to picture a future that no one has imagined yet.</p></li>
+<li><p>The workshop is one 60-minute session. Every member of your group is a future design leader.</p></li>
 </ul>
-</section>
-<section id="the-environmental-kuznets-curve-ekc" class="level2" data-number="7.3">
-<h2 data-number="7.3" class="anchored" data-anchor-id="the-environmental-kuznets-curve-ekc"><span class="header-section-number">7.3</span> The Environmental Kuznets Curve (EKC)</h2>
-<p>Definition: The environmental Kuznets curve suggests that economic development initially leads to a deterioration in the environment, but after a certain level of economic growth, a society begins to improve its relationship with the environment and levels of environmental degradation reduces.</p>
-<section id="the-inverted-u-shaped-ekc" class="level3" data-number="7.3.1">
-<h3 data-number="7.3.1" class="anchored" data-anchor-id="the-inverted-u-shaped-ekc"><span class="header-section-number">7.3.1</span> The inverted U-shaped EKC</h3>
-<ul>
-<li>Empirical evidence suggests that as economies grow, they initially do increasing environmental damage–but they become more environmentally friendly once they become sufficiently rich. China, where the environment is deteriorating as the economy expands, is in effect moving from A to B. Richer countries may be moving from C to D, using some of their growth to improve the environment.</li>
-</ul>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="figures/L10/L10_1.jpg" class="img-fluid figure-img" width="598"></p>
-<figcaption>Figure: Environmental Kuznet Curve</figcaption>
-</figure>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Time</th>
+<th style="text-align: left;">Activity</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0:00</td>
+<td style="text-align: left;">Goal and workshop etiquette</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0:03</td>
+<td style="text-align: left;">Warm-up: you in 20 years</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0:10</td>
+<td style="text-align: left;">Short talk: why a bold vision matters</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0:25</td>
+<td style="text-align: left;">Three approaches, solo work</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0:37</td>
+<td style="text-align: left;">Group discussion as people of 2046</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0:52</td>
+<td style="text-align: left;">Draft your bold vision</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0:57</td>
+<td style="text-align: left;">Homework</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">After the session</td>
+<td style="text-align: left;">Survey (10 minutes, by QR code)</td>
+</tr>
+</tbody>
+</table>
 </div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
 <ul>
-<li><p>In the early 1990s, Princeton economists Gene Grossman and Alan Krueger, studying the relationship between national income levels and pollutants such as sulfur dioxide, found that these offsetting effects of economic growth lead to a distinctive “inverted U” relationship between per-capita income and environmental damage known as the environmental Kuznets curve. This concept, whose relevance has been confirmed by a great deal of further research, is illustrated schematically in Figure 9a.</p></li>
-<li><p>The idea is that as a country’s income per-capita rises due to economic growth, the initial effect is growing damage to the environment. Thus, China, whose economy has surged in recent decades, is in effect moving from point A to point B: As the country burns more coal in its power plants and produces more goods in its factories, it emits more sulfur dioxide into the air and dumps more effluent into its rivers.</p></li>
-<li><p>But when a country gets sufficiently rich, it can afford to take action to protect the environment. As the United States has grown richer in recent decades, it has also moved to limit pollution. For example, cars are required to have catalytic converters that reduce smog, and a government-licensing scheme limits emissions of sulfur dioxide from power plants. In terms of Figure 9a, the United States has on some fronts, such as local air pollution, moved from C to D: growing richer and doing less damage to the environment. Figure 9b shows different stages of EKC.</p></li>
+<li><p>今日の目標は、<strong>自分にしか出来ない仕事</strong>を見つけ、まだ誰も着想していない未来を思い描くことです。</p></li>
+<li><p>ワークショップは60分間の1セッションです。グループ全員がフューチャー・デザインのリーダーです。</p></li>
 </ul>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="figures/L10/L10_2.jpg" class="img-fluid figure-img" width="642"></p>
-<figcaption>Figure: Different stages in EKC</figcaption>
-</figure>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">時間</th>
+<th style="text-align: left;">内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0:00</td>
+<td style="text-align: left;">目標とワークショップのエチケット</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0:03</td>
+<td style="text-align: left;">ウォーミングアップ：20年後の自分</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0:10</td>
+<td style="text-align: left;">講義：尖ったビジョンの重要性</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0:25</td>
+<td style="text-align: left;">3つのアプローチ（ソロワーク）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0:37</td>
+<td style="text-align: left;">2046年の人としてグループ討論</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0:52</td>
+<td style="text-align: left;">尖ったビジョンの下書き</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0:57</td>
+<td style="text-align: left;">宿題</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">セッション終了後</td>
+<td style="text-align: left;">調査（10分間、QRコードから回答）</td>
+</tr>
+</tbody>
+</table>
 </div>
-<ul>
-<li>Below is the UK CO2 output per capita. In a way it neatly mirrors the environmental Kuznets curve. From 1820 to 1970, CO2 pollution increased from 2 tonnes per capita to 12 tonnes. But, since then it has fallen. A large part of this reflects the decline in coal production, one of the main stays of the industrial revolution.</li>
-</ul>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="figures/L10/uk-co2-per-capita-1820-2019.png" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
-</figure>
 </div>
-</section>
-<section id="the-n-shaped-ekc" class="level3" data-number="7.3.2">
-<h3 data-number="7.3.2" class="anchored" data-anchor-id="the-n-shaped-ekc"><span class="header-section-number">7.3.2</span> The N-shaped EKC</h3>
-<ul>
-<li><p>Scholars supporting N-shaped EKC have proposed a different theory. They believed that even at a higher stage of economic development if innovation cannot keep up with the speed of economic growth and the increase in technological effects is slower than the scale effect, environmental pollution may reappear (Lorente and Álvarez-Herranz, 2016).</p></li>
-<li><p>In other words, the shape of the EKC may extend from an inverted U-shape to an N-shape. This N-shaped model assumes that economic growth leads to environmental degradation that reverses with economic progress after reaching a positive peak and that pollution levels approach a negative peak before starting to rise again with further economic progress.</p></li>
-<li><p>Compared with the inverted U-shaped EKC, the most critical gap lies in the rebound of environmental pollution in the third stage. Scholars refer to this pattern as the technological obsolescence effect, representing the re-emergence of scale effects and overcoming the compositional and technological effects that preceded the second turning point (Lorente and Álvarez-Herranz, 2016; Balsalobre-Lorente et al., 2018).</p></li>
-<li><p>The emergence of this phenomenon is believed to be related to neglected environmental regulations and slow technological innovation.</p></li>
-</ul>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="figures/L10/L10_4.png" class="img-fluid figure-img" width="766"></p>
-<figcaption>Figure: N-shaped EKC</figcaption>
-</figure>
-</div>
-</section>
-</section>
-<section id="causes-of-environmental-kuznets-curve" class="level2" data-number="7.4">
-<h2 data-number="7.4" class="anchored" data-anchor-id="causes-of-environmental-kuznets-curve"><span class="header-section-number">7.4</span> Causes of Environmental Kuznets curve</h2>
-<ul>
-<li><p><strong>Empirical evidence of declining pollution levels with economic growth</strong>. Studies found that higher economic growth in the US led to increased use of cars, but at the same time – due to regulation, levels of air pollution (in particular sulphur dioxide levels declined). See: Kuznets curve a Primer</p></li>
-<li><p><strong>Spare income with growth</strong>. With higher rates of economic growth, people have more discretionary income after paying for basic necessities; therefore, they are more amenable to paying higher prices in return for better environmental standards.</p></li>
-<li><p><strong>Focus on living standards as opposed to real GDP</strong>. Traditional economic theory concentrates on increasing real GDP and rates of economic growth. But there is a growing awareness the link between economic growth and living standards can be weak. Focusing on living standards can become politically popular.</p></li>
-<li><p><strong>Improved technology</strong>. The primary driving force behind long-term economic growth is improved technology and higher productivity. With higher productivity, we can see higher output, with less raw materials used. For example, since the 1950s, the technology of car use has significantly improved fuel efficiency. In the 1950s, many cars had very low miles per gallon. In recent years, car manufacturers have made strides in reducing fuel consumption and have started to develop hybrid technology.</p></li>
-<li><p><strong>Solar and renewable energy</strong>. A good example of how improved technology has reduced potential for environmental damage is the progress in solar technology. In recent years, the cost of solar energy has significantly fallen – raising the prospect of clean technology. See: Solar technology</p></li>
-<li><p><strong>De-industrialization</strong>. Initially, economic development leads to shifting from farming to manufacturing. This leads to greater environmental degradation. However, increased productivity and rising real incomes see a third shift from industrial to the service sector. An economy like the UK has seen industrialization shrink as a share of the economy. The service sector usually has a lower environmental impact than manufacturing.</p></li>
-<li><p><strong>Role of government regulation</strong>. Economic growth and development usually see a growth in the size of government as a share of GDP. The government are able to implement taxes and regulations in an attempt to solve environmental externalities which harm health and living standards.</p></li>
-<li><p><strong>Diminishing marginal utility of income</strong>. Rising income has a diminishing marginal utility. The benefit from your first £10,000 annual income is very high. But, if income rises from £90,000- £100,000 the gain is very limited in comparison. Having a very high salary is of little consolation if you live with environmental degradation (e.g.&nbsp;congestion, pollution and ill health). Therefore a rational person who is seeing rising incomes will begin to place greater stress on improving other aspects of living standards.</p></li>
-</ul>
-</section>
-<section id="criticisms-of-kuznets-environmental-curve" class="level2" data-number="7.5">
-<h2 data-number="7.5" class="anchored" data-anchor-id="criticisms-of-kuznets-environmental-curve"><span class="header-section-number">7.5</span> Criticisms of Kuznets Environmental Curve</h2>
-<ul>
-<li><p><strong>Empirical evidence is mixed</strong>. There is no guarantee that economic growth will see a decline in pollutants. We have seen a fall in visible pollution (e.g.&nbsp;London smogs of the 1950s). But, a growth in less visible pollutants, such as Amonia, Nitrous Oxide (N₂O)- increasing at about ~1 ppb per year in recent decades and Methane 2.6× higher today than in the 1700s.</p></li>
-<li><p><strong>Pollution is not simply a function of income, but many factors</strong>. For example, the effectiveness of government regulation, the development of the economy, population levels.</p></li>
-<li><p><strong>Global pollution</strong>. Many developed economies have seen a reduction in industry and growth in the service sector, but they are still importing goods from developing countries. In that sense, they are exporting environmental degradation. Pollution may reduce in the UK, US, but countries who export to these countries are seeing higher levels of environmental degradation. One example is with regard to deforestation. Higher-income countries tend to stop the process of deforestation, but at the same time, they still import meat and furniture from countries who are creating farmland out of forests.</p></li>
-<li><p><strong>Growth leads to greater resource use</strong>. Some economists argue that there is a degree of reduced environmental degradation post-industrialization. But, if the economy continues to expand, then inevitably some resources will continue to be used in greater measure. There is no guarantee that long-term levels of environmental degradation will continue to fall.</p></li>
-<li><p><strong>Countries with the highest GDP have highest levels of CO2 emission</strong>. For example, US has CO2 emissions of 17.564 tonnes per-capita. Ethiopia has by comparison 0.075 tonnes per-capita. China’s CO2 emissions have increased from 1,500 million tonnes in 1981 to 8,000 million tonnes in 2009.</p></li>
-</ul>
-</section>
-<section id="trade-liberalization-and-environmental-kuznets-curve" class="level2" data-number="7.6">
-<h2 data-number="7.6" class="anchored" data-anchor-id="trade-liberalization-and-environmental-kuznets-curve"><span class="header-section-number">7.6</span> Trade liberalization and Environmental Kuznets Curve</h2>
-<ul>
-<li><p>Trade liberalization is often advocated on the grounds that it will promote economic growth. To the extent that it succeeds in accomplishing this end, it will raise per-capita income. Will this improve or worsen environmental quality? It depends which side of the environmental Kuznets curve an economy is on. In their original paper, which was in part a response to critics of the North American Free Trade Agreement who argued that the agreement would be environmentally harmful, Grossman and Krueger suggested that Mexico might be on the right side of the curve—that is, to the extent that NAFTA raises Mexican income, it might actually lead to a reduction in environmental damage.</p></li>
-<li><p>However, the environmental Kuznets curve does not, by any means, necessarily imply that globalization is good for the environment. In fact, it’s fairly easy to make the argument that at a world level, globalization has indeed harmed the environment—at least so far.</p></li>
-<li><p>This argument would run as follows: The biggest single beneficiary of globalization has arguably been China, whose export-led economy has experienced incredible growth since 1980. Meanwhile, the single biggest environmental issue is surely climate change: There is broad scientific consensus that emissions of carbon dioxide and other greenhouse gases are leading to a rise in the Earth’s average temperature.</p></li>
-<li><p>China’s boom has been associated with a huge increase in its emissions of carbon dioxide. Figure 9c shows carbon dioxide emissions of the United States, Europe, and China from 1980 to 2011. In 1980, China was a minor factor in global warming; by 2008, it was, by a substantial margin, the world’s leading emitter of greenhouse gases. It’s important to realize, though, that the problem here isn’t globalization per se—it’s China’s economic success, which has to some extent come as a result of globalization. And despite environmental concerns, it’s difficult to argue that China’s growth, which has raised hundreds of millions of people out of dire poverty, is a bad thing.</p></li>
-</ul>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="figures/L10/L10_3.jpg" class="img-fluid figure-img" width="607"></p>
-<figcaption>Figure: Carbon Dioxide Emissions (The rapid economic growth of China has turned it from a minor factor in climate change to the world’s largest emitter of carbon dioxide.)</figcaption>
-</figure>
 </div>
 </section>
-<section id="the-problem-of-pollution-havens" class="level2" data-number="7.7">
-<h2 data-number="7.7" class="anchored" data-anchor-id="the-problem-of-pollution-havens"><span class="header-section-number">7.7</span> The Problem of “Pollution Havens”</h2>
-<p>When ships get too old to continue operating, they are disassembled to recover their scrap metal and other materials. One way to look at “ship-breaking” is that it is a form of recycling: Instead of leaving a ship to rust, a ship-breaking firm extracts and reuses its components. Ultimately, this salvaging means that less iron ore needs to be mined, less oil extracted, and so on. One might expect ship-breaking to be good for the environment. The task itself, however, can be environmentally hazardous: Everything from the residual oil in a ship’s tanks to the plastic in its chairs and interior fittings, if not handled carefully, can be toxic to the local environment.</p>
-<p>Pollution is the classic example of a negative externality—a cost that individuals impose on others but don’t pay for. That’s why pollution is a valid reason for government intervention. However, different forms of pollution have very different geographical reach—and only those that extend across national boundaries obviously justify international concern.</p>
-<p>Thus, to the extent that Indian ship breaking pollutes the local environment. this is a problem for India; it’s less clear that it is a problem for other countries. Similarly, air pollution in Mexico City is a problem for Mexico; it’s not clear why it’s a valid U.S. interest. On the other hand, emissions of carbon dioxide affect the future climate for all countries: They’re an international externality and deserve to be the subject of international negotiation.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="figures/L10/Shipbreaking-1200x675.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img"></p>
-</figure>
+<section id="workshop-etiquette" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="workshop-etiquette"><span class="header-section-number">7.3</span> Workshop etiquette</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<ul>
+<li><p><strong>Everyone speaks.</strong> No one person talks too much.</p></li>
+<li><p><strong>Say what you think.</strong> Put every idea on the table. No judging.</p></li>
+<li><p><strong>Listen to each other.</strong> In the spirit of “Yes, and”. No interrupting.</p></li>
+<li><p><strong>Enjoy differences.</strong> Take an interest in views unlike your own.</p></li>
+</ul>
 </div>
-<p><strong>References:</strong></p>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<ul>
+<li><p><strong>全員発言。</strong> 一人が話しすぎないようにします。</p></li>
+<li><p><strong>思ったことは素直に。</strong> 意見はすべてテーブル上に出します。判断しません。</p></li>
+<li><p><strong>相手の話に耳を傾けよう。</strong> 「Yes, and」の精神で。割り込んだり、さえぎったりしません。</p></li>
+<li><p><strong>違いを楽しもう。</strong> 自分と異なる意見に関心を持ってみましょう。</p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="warm-up-you-in-20-years" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="warm-up-you-in-20-years"><span class="header-section-number">7.4</span> Warm-up: you in 20 years</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<ul>
+<li><p>Picture yourself 20 years from now, in 2046. Think about three things:</p>
 <ol type="1">
-<li>Paul Krugman, Maurice Obstfeld, and Marc Melitz, International Trade: Theory and Policy, 11th edition.</li>
+<li><strong>Person:</strong> the person I want to be.</li>
+<li><strong>Work:</strong> the work I want to do.</li>
+<li><strong>Society:</strong> the society I want to create.</li>
+</ol></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/city2046.jpg" class="img-fluid figure-img" width="500"></p>
+<figcaption>Figure: You in 2046 (Source: Tosajuku Future Design workshop materials)</figcaption>
+</figure>
+</div>
+<ul>
+<li><p>Solo, 4 minutes: jot down as many ideas as you can in the online form (memo 1).</p></li>
+<li><p>Group, 3 minutes: introduce yourself and your 20-year self in 30 seconds each.</p></li>
+</ul>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<ul>
+<li><p>20年後、2046年の自分を思い描いてみましょう。次の3つを考えます。</p>
+<ol type="1">
+<li><strong>人：</strong> こんな人間になりたい。</li>
+<li><strong>仕事：</strong> こんな仕事をしてみたい。</li>
+<li><strong>社会：</strong> こんな社会を実現したい。</li>
+</ol></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/city2046.jpg" class="img-fluid figure-img" width="500"></p>
+<figcaption>図：2046年の自分（出典：土佐塾フューチャー・デザイン・ワークショップ資料）</figcaption>
+</figure>
+</div>
+<ul>
+<li><p>ソロ4分：思いつくアイデアを、できるだけ多くオンラインフォームにメモします（メモ欄①）。</p></li>
+<li><p>グループ3分：1人30秒で、自己紹介と20年後の自分を発表します。</p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="why-a-bold-vision-matters" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="why-a-bold-vision-matters"><span class="header-section-number">7.5</span> Why a bold vision matters</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<blockquote class="blockquote">
+<p>Without dreams, there are no ideals. Without ideals, there are no plans. Without plans, there is no action. Without action, there is no success. So, without dreams, there is no success. — Yoshida Shoin</p>
+</blockquote>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/yoshida.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>Figure: Yoshida Shoin (Source: Tosajuku Future Design workshop materials)</figcaption>
+</figure>
+</div>
+<ul>
+<li><p>Now replace “dream” with “bold vision”.</p></li>
+<li><p>A bold vision has a <strong>striking edge</strong>: it is differentiated and original, not ordinary.</p>
+<ol type="1">
+<li>It is an exciting, short statement of the future that others want to share, too. You can picture it.</li>
+<li>It guides you whenever you are unsure what to decide or do.</li>
+</ol></li>
+<li><p>The gap between where you are today and your vision is the <strong>new problem you set yourself</strong>. In other words, a bold vision sets a new mission.</p></li>
+</ul>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart BT
+  A["Current state&lt;br&gt;where you are today"] --&gt;|"Gap = new mission"| B["Bold vision&lt;br&gt;the future you picture"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>DEFINITION: A bold vision is a short, exciting picture of your future that has a striking edge (it is differentiated and original) and guides your decisions and actions.</p>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<blockquote class="blockquote">
+<p>夢なき者に理想なし、理想なき者に計画なし、計画なき者に実行なし、実行なき者に成功なし。故に、夢なき者に成功なし。 ― 吉田松陰</p>
+</blockquote>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/yoshida.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>図：吉田松陰（出典：土佐塾フューチャー・デザイン・ワークショップ資料）</figcaption>
+</figure>
+</div>
+<ul>
+<li><p>「夢」を「尖ったビジョン」に置き換えてみましょう。</p></li>
+<li><p>尖ったビジョンには<strong>「ハッとする」尖り</strong>があります。差異化・独自性があり、ありきたりではありません。</p>
+<ol type="1">
+<li>自分だけでなく他の人も共感する、ワクワク感のある短いステートメント。映像が浮かびます。</li>
+<li>意思決定や行動に迷った時の指針になります。</li>
+</ol></li>
+<li><p>現状とビジョンのギャップが、<strong>自分で設定する新しい課題</strong>になります。つまり、尖ったビジョンの着想は、新しいミッションの設定です。</p></li>
+</ul>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart BT
+  A["現状&lt;br&gt;今の自分"] --&gt;|"ギャップ＝新しいミッション"| B["尖ったビジョン&lt;br&gt;思い描く未来"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>定義：尖ったビジョンとは、「ハッとする」尖り（差異化・独自性）を持ち、意思決定や行動の指針となる、ワクワクする短い未来像のことです。</p>
+</div>
+</div>
+</div>
+</section>
+<section id="how-economic-activity-has-changed" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="how-economic-activity-has-changed"><span class="header-section-number">7.6</span> How economic activity has changed</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-5-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-1" role="tab" aria-controls="tabset-5-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-2" role="tab" aria-controls="tabset-5-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-5-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-5-1-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Stage</th>
+<th style="text-align: left;">Society</th>
+<th style="text-align: left;">Exchange</th>
+<th style="text-align: left;">Wealth and capital</th>
+<th style="text-align: left;">From about</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Hunter-gatherer society</td>
+<td style="text-align: left;">Barter</td>
+<td style="text-align: left;">No strict idea of wealth or capital</td>
+<td style="text-align: left;">___ years ago</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Agricultural society</td>
+<td style="text-align: left;">Exchange by money</td>
+<td style="text-align: left;">Ideas of capital, rich and poor take shape</td>
+<td style="text-align: left;">___ years ago</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Industrial society</td>
+<td style="text-align: left;">Mass production, mass consumption</td>
+<td style="text-align: left;">Pursuit of material wealth; gaps between rich and poor. Capital: tangible and intangible technology, knowledge and culture</td>
+<td style="text-align: left;">___ years ago</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-layout-panel" data-layout-ncol="3">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/hunter.jpg" class="img-fluid figure-img"></p>
+<figcaption>Hunter-gatherer society</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/farming.jpg" class="img-fluid figure-img"></p>
+<figcaption>Agricultural society</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/gaps.jpg" class="img-fluid figure-img"></p>
+<figcaption>Industrial society: gaps between rich and poor</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<ul>
+<li>Quiz: how many years ago did each stage begin? We answer this together in class.</li>
+</ul>
+</div>
+<div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">段階</th>
+<th style="text-align: left;">社会</th>
+<th style="text-align: left;">交換</th>
+<th style="text-align: left;">富と資本</th>
+<th style="text-align: left;">始まり</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">狩猟採集社会</td>
+<td style="text-align: left;">物々交換</td>
+<td style="text-align: left;">厳密な貧富や資本の概念は無い</td>
+<td style="text-align: left;">約___年前から</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">農耕社会</td>
+<td style="text-align: left;">貨幣による交換</td>
+<td style="text-align: left;">資本と貧富の概念が形成される</td>
+<td style="text-align: left;">約___年前から</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">産業社会</td>
+<td style="text-align: left;">大量生産・大量消費</td>
+<td style="text-align: left;">物質的豊かさの追求と、貧富などの格差。資本：有形と無形の技術・知識・文化</td>
+<td style="text-align: left;">約___年前から</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-layout-panel" data-layout-ncol="3">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/hunter.jpg" class="img-fluid figure-img"></p>
+<figcaption>狩猟採集社会</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/farming.jpg" class="img-fluid figure-img"></p>
+<figcaption>農耕社会</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/gaps.jpg" class="img-fluid figure-img"></p>
+<figcaption>産業社会：貧富などの格差</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<ul>
+<li>クイズ：それぞれの段階は、何年前に始まったでしょう？授業で一緒に考えます。</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="differentiation-as-the-source-of-profit" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="differentiation-as-the-source-of-profit"><span class="header-section-number">7.7</span> Differentiation as the source of profit</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-6-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-1" role="tab" aria-controls="tabset-6-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-2" role="tab" aria-controls="tabset-6-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-6-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-6-1-tab">
+<ul>
+<li>Capitalism keeps asking people, organisations and society to <strong>differentiate</strong> in search of profit. What makes a difference has moved from place, to production, to meaning.</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Period</th>
+<th style="text-align: left;">Source of difference</th>
+<th style="text-align: left;">What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">15th–18th century</td>
+<td style="text-align: left;"><strong>Place</strong></td>
+<td style="text-align: left;">From farming to industry: profit from physical and geographic conditions, moving goods, resources and labour from A to B.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">19th–20th century</td>
+<td style="text-align: left;"><strong>Production</strong></td>
+<td style="text-align: left;">Growing industry: profit from the production process, built on factories, machines and transport networks. Valued: solving problems that already have answers.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">21st century</td>
+<td style="text-align: left;"><strong>Meaning</strong></td>
+<td style="text-align: left;">The information age: profit from meaning and significance, turning information into knowledge, stories and lived skill. Rising value: setting a vision and new problems, and acting on them.</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-layout-panel" data-layout-ncol="3">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/port.jpg" class="img-fluid figure-img"></p>
+<figcaption>Place: trade by sea</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/factory.jpg" class="img-fluid figure-img"></p>
+<figcaption>Production: the factory line</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/digital.jpg" class="img-fluid figure-img"></p>
+<figcaption>Meaning: the information age</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<ul>
+<li><strong>The more you differ, the more value you create.</strong></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/yellowbird.jpg" class="img-fluid figure-img" width="600"></p>
+<figcaption>Figure: Standing out from the crowd (Source: Tosajuku Future Design workshop materials)</figcaption>
+</figure>
+</div>
+<ul>
+<li>Work that others, machines or AI can also do is easy to replace, so it earns less over time.</li>
+<li>Work only you can do is hard to replace, so it creates value that others thank you for.</li>
+</ul>
+</div>
+<div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
+<ul>
+<li>資本主義は、人々・組織・社会に、利潤を求めて<strong>差異化</strong>することを求め続けます。差異の源泉は、場所から生産へ、そして意味へと移ってきました。</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">時代</th>
+<th style="text-align: left;">差異の源泉</th>
+<th style="text-align: left;">内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">15〜18世紀</td>
+<td style="text-align: left;"><strong>場所</strong></td>
+<td style="text-align: left;">農耕社会から産業社会への過渡期。物理的・地理的条件による差異化（商品・資源・労働をAからBへ）。</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">19〜20世紀</td>
+<td style="text-align: left;"><strong>生産</strong></td>
+<td style="text-align: left;">成長期の産業社会。生産過程による差異化。工場・機械・交通網などの有形資本が重要。価値：答えのある課題を解く能力。</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">21世紀</td>
+<td style="text-align: left;"><strong>意味</strong></td>
+<td style="text-align: left;">情報の時代。意味と意義による差異化。情報の知識化・物語化・身体化。価値が増大：ビジョン・課題設定・継続実行能力。</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-layout-panel" data-layout-ncol="3">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/port.jpg" class="img-fluid figure-img"></p>
+<figcaption>場所：海の交易</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/factory.jpg" class="img-fluid figure-img"></p>
+<figcaption>生産：工場の生産ライン</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 33.3%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/digital.jpg" class="img-fluid figure-img"></p>
+<figcaption>意味：情報の時代</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<ul>
+<li><strong>周りと異なるほど、価値を生み出せます。</strong></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/yellowbird.jpg" class="img-fluid figure-img" width="600"></p>
+<figcaption>図：周りと異なる存在（出典：土佐塾フューチャー・デザイン・ワークショップ資料）</figcaption>
+</figure>
+</div>
+<ul>
+<li>他の人・機械・AIでも出来る仕事は、代わりがきくため、時間とともに稼げなくなります。</li>
+<li>貴方にしか出来ない仕事は、代わりがきかず、人から感謝される価値を生みます。</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="capital" class="level2" data-number="7.8">
+<h2 data-number="7.8" class="anchored" data-anchor-id="capital"><span class="header-section-number">7.8</span> Capital</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-7-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-1" role="tab" aria-controls="tabset-7-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-2" role="tab" aria-controls="tabset-7-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-7-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-7-1-tab">
+<p>DEFINITION: Capital is anything you can accumulate that raises productivity and creativity.</p>
+<ul>
+<li>Capital exists at four levels: the individual, the group, the organisation and society.</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Intangible capital</th>
+<th style="text-align: left;">Tangible capital</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Individual</strong></td>
+<td style="text-align: left;">Human: knowledge, skills, experience, health, confidence, values, vision and problem-setting ability</td>
+<td style="text-align: left;">Personal: home, PC, car, tools, savings, muscle</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Group</strong></td>
+<td style="text-align: left;">Relational: trust, teamwork, shared understanding, communication, fellowship</td>
+<td style="text-align: left;">Shared: common spaces, shared equipment and tools</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Organisation</strong></td>
+<td style="text-align: left;">Intellectual: know-how, technology, patents, data, brand, culture, processes</td>
+<td style="text-align: left;">Physical and financial: offices, factories, machines, land, funds</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Society</strong></td>
+<td style="text-align: left;">Social and cultural: language, social trust, laws, culture, norms, education, networks</td>
+<td style="text-align: left;">Infrastructure and nature: roads, rail, schools, hospitals, energy, forests, water</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>The more kinds of capital you build, and the more unusual the mix, the more you stand out.</p></li>
+<li><p><strong>Combine unusual experiences into your edge.</strong> Experiences and capital A, B, C, D, E and F, combined in your own way, become work only you can do: value that other people, other companies, AI and IT can’t create.</p></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/combine.jpg" class="img-fluid figure-img" width="500"></p>
+<figcaption>Figure: Combining your own experiences and capital (Source: Tosajuku Future Design workshop materials)</figcaption>
+</figure>
+</div>
+<ul>
+<li><strong>How much value do you create?</strong></li>
+</ul>
+<p><span class="math display">\[
+\text{Value} = \text{Better impact} \times \text{How long it lasts}
+\]</span></p>
+<ul>
+<li>The value you create, and the thanks you receive, become your income.</li>
+</ul>
+</div>
+<div id="tabset-7-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-2-tab">
+<p>定義：資本とは、蓄積出来るモノやコトのうち、生産性と創造性を高めるものです。</p>
+<ul>
+<li>資本は、個人・グループ・組織・社会の4つのレベルに存在します。</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">無形資本</th>
+<th style="text-align: left;">有形資本</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>個人</strong></td>
+<td style="text-align: left;">人的資本：知識、スキル、経験、健康、自信、価値観、ビジョン課題設定能力、継続実行能力</td>
+<td style="text-align: left;">個人資産：住宅、PC、自動車、道具、金融資産、筋肉</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>グループ</strong></td>
+<td style="text-align: left;">関係資本：信頼、チームワーク、共通理解、コミュニケーション、仲間意識</td>
+<td style="text-align: left;">共有資産：共同スペース、共有の設備・道具</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>組織</strong></td>
+<td style="text-align: left;">知的・組織資本：ノウハウ、技術、特許、データ、ブランド、組織文化</td>
+<td style="text-align: left;">物的・金融資本：オフィス、工場、機械、土地、資金</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>社会</strong></td>
+<td style="text-align: left;">社会関係・文化資本：言語、社会的信頼、法律・制度、文化、規範、教育水準</td>
+<td style="text-align: left;">社会インフラ・自然資本：道路、鉄道、学校、病院、エネルギー設備、森林、水</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>資本を蓄積するほど、異なる資本を掛け算するほど、自分が尖り始めます。</p></li>
+<li><p><strong>独自の経験・資本の掛け算が尖りになります。</strong> 経験・資本A、B、C、D、E、Fを自分なりに組み合わせると、他社・他者・AI・ITでは出来ない価値創造、つまり貴方にしか出来ない仕事になります。</p></li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/combine.jpg" class="img-fluid figure-img" width="500"></p>
+<figcaption>図：独自の経験・資本の掛け算（出典：土佐塾フューチャー・デザイン・ワークショップ資料）</figcaption>
+</figure>
+</div>
+<ul>
+<li><strong>どれだけの価値を生み出せるか？</strong></li>
+</ul>
+<p><span class="math display">\[
+\text{価値} = \text{より良いインパクト} \times \text{インパクトの継続時間}
+\]</span></p>
+<ul>
+<li>価値創造・感謝の量が、貴方の収入になります。</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="no-bold-vision-no-new-problem" class="level2" data-number="7.9">
+<h2 data-number="7.9" class="anchored" data-anchor-id="no-bold-vision-no-new-problem"><span class="header-section-number">7.9</span> No bold vision, no new problem</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-8-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-1" role="tab" aria-controls="tabset-8-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-8-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-2" role="tab" aria-controls="tabset-8-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-8-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-8-1-tab">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Vision</th>
+<th style="text-align: left;">Problem you can see</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">No vision</td>
+<td style="text-align: left;">The problem is never seen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ordinary vision</td>
+<td style="text-align: left;">An ordinary problem</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bold vision</td>
+<td style="text-align: left;">A new problem</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>Without a new problem, nothing new gets created, so no new value.</p></li>
+<li><p><strong>Change your mind, and your life changes:</strong> mind → attitude → action → habit → character → destiny → life.</p></li>
+<li><p>Vision, mission and strategy can each be conceived, set and acted on. The ability to set a vision and keep acting on it can be learned (Nomura, 2005).</p></li>
+</ul>
+</div>
+<div id="tabset-8-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-8-2-tab">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">ビジョン</th>
+<th style="text-align: left;">見える課題</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ビジョン無し</td>
+<td style="text-align: left;">課題を認識出来ていない</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ありきたりなビジョン</td>
+<td style="text-align: left;">ありきたりな課題</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">尖ったビジョン</td>
+<td style="text-align: left;">新しい課題</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>新しい課題が無ければ、新しい価値創造にも繋がりません。</p></li>
+<li><p><strong>心が変われば、人生が変わる：</strong> 心 → 態度 → 行動 → 習慣 → 人格 → 運命 → 人生。</p></li>
+<li><p>ビジョン・ミッション・ストラテジーは、それぞれ着想・設定・実行できます。「ビジョン課題設定・継続実行能力」は後天的に伸ばせます（野村、2005）。</p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="three-approaches-to-a-bold-vision" class="level2" data-number="7.10">
+<h2 data-number="7.10" class="anchored" data-anchor-id="three-approaches-to-a-bold-vision"><span class="header-section-number">7.10</span> Three approaches to a bold vision</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-9-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-1" role="tab" aria-controls="tabset-9-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-2" role="tab" aria-controls="tabset-9-2" aria-selected="false" href="">Approach 1: experience and capital</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-3" role="tab" aria-controls="tabset-9-3" aria-selected="false" href="">Approach 2: discomfort</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-4" role="tab" aria-controls="tabset-9-4" aria-selected="false" href="">Approach 3: future design</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-5" role="tab" aria-controls="tabset-9-5" aria-selected="false" href="">日本語</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-6" role="tab" aria-controls="tabset-9-6" aria-selected="false" href="">アプローチ1：経験・資本蓄積</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-7-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-7" role="tab" aria-controls="tabset-9-7" aria-selected="false" href="">アプローチ2：違和感・面白く無い</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-8-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-8" role="tab" aria-controls="tabset-9-8" aria-selected="false" href="">アプローチ3：フューチャー・デザイン</a></li></ul>
+<div class="tab-content">
+<div id="tabset-9-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-9-1-tab">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/thinkers.jpg" class="img-fluid figure-img" width="400"></p>
+<figcaption>Figure: How do we find a bold vision? (Source: Tosajuku Future Design workshop materials)</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Approach</th>
+<th style="text-align: left;">View</th>
+<th style="text-align: left;">Question</th>
+<th style="text-align: left;">Time</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1. Experience and capital</td>
+<td style="text-align: left;">Inward</td>
+<td style="text-align: left;">What do you love and are good at, and what distinctive experience could you build from it?</td>
+<td style="text-align: left;">4 min</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2. Discomfort</td>
+<td style="text-align: left;">Outward</td>
+<td style="text-align: left;">What feels wrong, odd or dull to you? It may be a problem only you have noticed.</td>
+<td style="text-align: left;">4 min</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3. Future design</td>
+<td style="text-align: left;">Time</td>
+<td style="text-align: left;">How has the world changed from the past to now, and how will it change in the next 20 years?</td>
+<td style="text-align: left;">4 min, then discussion</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-9-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-2-tab">
+<ol type="1">
+<li>List many things you have enjoyed, liked and been good at in your life so far.</li>
+<li>Starting from them, what exciting experiences and capital do you want to build next, unlike anyone else’s?</li>
+<li>Write them in the online form (memo 2).</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/leafcow.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>Figure: Build experience unlike anyone else’s</figcaption>
+</figure>
+</div>
+<ul>
+<li>Why it works: something only you can do may be hiding in those experiences.</li>
+</ul>
+</div>
+<div id="tabset-9-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-3-tab">
+<ol type="1">
+<li>List the discomforts you notice in daily life, your studies, your town and society.</li>
+<li>For each, ask: why does this bother me, when others seem not to notice?</li>
+<li>Write them in the online form (memo 3).</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/samurai.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>Figure: Point out what feels wrong</figcaption>
+</figure>
+</div>
+<ul>
+<li>Why it works: that discomfort may be a problem only you have noticed.</li>
+</ul>
+</div>
+<div id="tabset-9-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-4-tab">
+<ul>
+<li><p>Future design asks us to look across generations: past generations (100, 50 and 20 years ago), us today (2026) and future generations (2046).</p></li>
+<li><p>2 minutes, past to now: how have Japan and Kochi changed in the world over 100, 50 and 20 years? What existed then and still exists, what has gone, and what is new?</p></li>
+<li><p>2 minutes, now to 2046: what will still exist in 20 years, what will have vanished, and what will be new?</p></li>
+</ul>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/carriage.jpg" class="img-fluid figure-img"></p>
+<figcaption>Then: the horse carriage</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/car.jpg" class="img-fluid figure-img"></p>
+<figcaption>Now: the car</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<ul>
+<li>Write both in the online form (memo 4).</li>
+</ul>
+<p>DEFINITION: Future design is an approach in which people take the standpoint of future generations, and design today’s society and decisions from that standpoint (Saijo, 2020).</p>
+</div>
+<div id="tabset-9-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-5-tab">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/thinkers.jpg" class="img-fluid figure-img" width="400"></p>
+<figcaption>図：尖ったビジョンはどうやって見つけるの？（出典：土佐塾フューチャー・デザイン・ワークショップ資料）</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">アプローチ</th>
+<th style="text-align: left;">視点</th>
+<th style="text-align: left;">問い</th>
+<th style="text-align: left;">時間</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1. 経験・資本蓄積</td>
+<td style="text-align: left;">内向的</td>
+<td style="text-align: left;">好きな事・得意な事は何か。そこからどんな独自の経験を築けるか？</td>
+<td style="text-align: left;">4分</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2. 違和感・面白く無い</td>
+<td style="text-align: left;">外向的</td>
+<td style="text-align: left;">何に違和感や面白く無さを感じるか？自分しか気付いていない問題かもしれない。</td>
+<td style="text-align: left;">4分</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3. フューチャー・デザイン</td>
+<td style="text-align: left;">時系列的</td>
+<td style="text-align: left;">過去から現在、世界はどう変わったか。これから20年でどう変わるか？</td>
+<td style="text-align: left;">4分＋討論</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="tabset-9-6" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-6-tab">
+<ol type="1">
+<li>これまでの人生で、面白かった事・好きな事・得意な事を数多く書き出します。</li>
+<li>それらを起点に、人と異なる、ワクワクする経験や資本蓄積をこれからどう重ねたいか考えます。</li>
+<li>オンラインフォームに記入します（メモ欄②）。</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/leafcow.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>図：人と異なる経験を重ねる</figcaption>
+</figure>
+</div>
+<ul>
+<li>なぜ効くのか：その経験の中に、自分にしか出来ない事が隠れているかもしれません。</li>
+</ul>
+</div>
+<div id="tabset-9-7" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-7-tab">
+<ol type="1">
+<li>日常生活、学び、地域、社会の中で感じる違和感を書き出します。</li>
+<li>それぞれについて、なぜ自分は気になるのに、他の人は気にしないのかを考えます。</li>
+<li>オンラインフォームに記入します（メモ欄③）。</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/samurai.jpg" class="img-fluid figure-img" width="300"></p>
+<figcaption>図：違和感を指摘する</figcaption>
+</figure>
+</div>
+<ul>
+<li>なぜ効くのか：その違和感や面白く無さは、自分しか気付いていない問題である可能性があります。</li>
+</ul>
+</div>
+<div id="tabset-9-8" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-8-tab">
+<ul>
+<li><p>フューチャー・デザインでは、世代を超えて考えます。過去世代（100年前・50年前・20年前）、今の私たち（2026年）、将来世代（2046年）です。</p></li>
+<li><p>2分・過去から現在へ：100年前、50年前、20年前から現在へ、世界の中で日本と高知はどう変化してきたか？過去にあって今もあるもの、無くなったもの、過去に無くて今あるものは何か？</p></li>
+<li><p>2分・現在から2046年へ：今あって20年後もあるもの、無くなるもの、今無くて20年後に新しくあるものは何か？</p></li>
+</ul>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/carriage.jpg" class="img-fluid figure-img"></p>
+<figcaption>過去：馬車</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/L10/car.jpg" class="img-fluid figure-img"></p>
+<figcaption>現在：自動車</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<ul>
+<li>両方をオンラインフォームに記入します（メモ欄④）。</li>
+</ul>
+<p>定義：フューチャー・デザインとは、人々が将来世代の立場に立ち、その立場から今の社会や意思決定をデザインする方法です（西條、2020）。</p>
+</div>
+</div>
+</div>
+</section>
+<section id="group-discussion-now-you-all-live-in-2046" class="level2" data-number="7.11">
+<h2 data-number="7.11" class="anchored" data-anchor-id="group-discussion-now-you-all-live-in-2046"><span class="header-section-number">7.11</span> Group discussion: now you all live in 2046</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-10-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-1" role="tab" aria-controls="tabset-10-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-10-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-2" role="tab" aria-controls="tabset-10-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-10-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-10-1-tab">
+<ul>
+<li><p>Every member of your group is a future design leader. Write “2046” on your name card and speak as a person living then. (15 minutes)</p></li>
+<li><p><strong>Round 1, 5 minutes: life in 2046.</strong> Each member, 1 minute: what is your life like, and what is society like around you?</p></li>
+<li><p><strong>Round 2, 10 minutes: looking back at 2026.</strong> What would we thank the people of 2026 for? What would we blame them for?</p></li>
+<li><p>Rules:</p>
+<ol type="1">
+<li>Speak in the present tense, as if it is 2046. No “but today we can’t…”.</li>
+<li>One member types the group’s 5 key ideas into the group form.</li>
+</ol></li>
+</ul>
+</div>
+<div id="tabset-10-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-10-2-tab">
+<ul>
+<li><p>グループ全員がフューチャー・デザインのリーダーです。名札に「2046」と書き、その時代に生きる人として話しましょう（15分）。</p></li>
+<li><p><strong>ラウンド1・5分：2046年の暮らし。</strong> 1人1分ずつ：あなたの暮らしはどうなっていますか？周りの社会はどうですか？</p></li>
+<li><p><strong>ラウンド2・10分：2026年を振り返る。</strong> 2026年の人々の何に感謝しますか？何を責めますか？</p></li>
+<li><p>ルール：</p>
+<ol type="1">
+<li>2046年にいるつもりで、現在形で話します。「でも今は無理…」は禁止です。</li>
+<li>1人が、グループの主なアイデア5つをグループ用フォームに入力します。</li>
+</ol></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="draft-your-bold-vision" class="level2" data-number="7.12">
+<h2 data-number="7.12" class="anchored" data-anchor-id="draft-your-bold-vision"><span class="header-section-number">7.12</span> Draft your bold vision</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-11-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-11-1" role="tab" aria-controls="tabset-11-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-11-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-11-2" role="tab" aria-controls="tabset-11-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-11-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-11-1-tab">
+<ul>
+<li><p>Using all three approaches, complete these sentences in the online form (memo 5). (5 minutes)</p>
+<ul>
+<li>In 20 years, I am …</li>
+<li>I do the work that only I can do: …</li>
+<li>I help create a society where …</li>
+</ul></li>
+<li><p>Check your draft:</p>
+<ul>
+<li>Does it have a striking edge?</li>
+<li>Could anyone else say the same?</li>
+<li>Can you picture it?</li>
+<li>Would it guide a decision?</li>
+</ul></li>
+</ul>
+</div>
+<div id="tabset-11-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-11-2-tab">
+<ul>
+<li><p>3つのアプローチをすべて使い、オンラインフォームで次の文を完成させます（メモ欄⑤）（5分）。</p>
+<ul>
+<li>20年後、私は……</li>
+<li>自分にしか出来ない仕事として……</li>
+<li>……な社会の実現に貢献している。</li>
+</ul></li>
+<li><p>下書きを確認しましょう：</p>
+<ul>
+<li>「ハッとする」尖りがあるか？</li>
+<li>他の人でも言えることではないか？</li>
+<li>映像が浮かぶか？</li>
+<li>迷った時の指針になるか？</li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section id="homework-and-survey" class="level2" data-number="7.13">
+<h2 data-number="7.13" class="anchored" data-anchor-id="homework-and-survey"><span class="header-section-number">7.13</span> Homework and survey</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-12-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-12-1" role="tab" aria-controls="tabset-12-1" aria-selected="true" href="">English</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-12-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-12-2" role="tab" aria-controls="tabset-12-2" aria-selected="false" href="">日本語</a></li></ul>
+<div class="tab-content">
+<div id="tabset-12-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-12-1-tab">
+<ul>
+<li><p><strong>Before Lecture 13:</strong> sharpen your bold vision and keep polishing it: the person you want to be, the work only you can do, and the society you want to create.</p></li>
+<li><p>Submit it in the online form by <strong>[date]</strong>.</p></li>
+<li><p>In Lecture 13 we turn your vision into a mission and a strategy.</p></li>
+<li><p><strong>Right after the session:</strong> answer the survey (10 minutes) in Qualtrics, using the QR code on the last slide.</p></li>
+</ul>
+</div>
+<div id="tabset-12-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-12-2-tab">
+<ul>
+<li><p><strong>第13回までに：</strong> 尖ったビジョンを磨き続けてください。未来のなりたい自分、自分にしか出来ない仕事、実現したい社会です。</p></li>
+<li><p><strong>[日付]</strong>までにオンラインフォームで提出してください。</p></li>
+<li><p>第13回では、ビジョンをミッションとストラテジーにつなげます。</p></li>
+<li><p><strong>セッションの直後：</strong> 最後のスライドのQRコードから、Qualtricsで調査（10分）に回答してください。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<p><strong>References（参考文献）:</strong></p>
+<ol type="1">
+<li><p>Nomura, K. (2005). <em>Nomura Note</em>（野村克也『野村ノート』）. Shogakukan, Tokyo.</p></li>
+<li><p>Saijo, T. (2020). Future Design: Bequeathing Sustainable Natural Environments and Sustainable Societies to Future Generations. <em>Sustainability</em>, 12(16), 6467.</p></li>
+<li><p>Iwai, K. (2009; 2014), and Maruyama, S. and NHK “Capitalism of Desire” production team（丸山俊一・NHK「欲望の資本主義」制作班）, as cited in the Tosajuku Future Design workshop materials (2026).</p></li>
+<li><p>Research Institute for Future Design, Kochi University of Technology (2026). Tosajuku Future Design Workshop materials.</p></li>
 </ol>
 
 
@@ -391,380 +1572,256 @@ ul.task-list li input[type="checkbox"] {
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
-window.document.addEventListener("DOMContentLoaded", function (event) {
-  const toggleBodyColorMode = (bsSheetEl) => {
-    const mode = bsSheetEl.getAttribute("data-mode");
-    const bodyEl = window.document.querySelector("body");
-    if (mode === "dark") {
-      bodyEl.classList.add("quarto-dark");
-      bodyEl.classList.remove("quarto-light");
-    } else {
-      bodyEl.classList.add("quarto-light");
-      bodyEl.classList.remove("quarto-dark");
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
     }
-  }
-  const toggleBodyColorPrimary = () => {
-    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
-    if (bsSheetEl) {
-      toggleBodyColorMode(bsSheetEl);
-    }
-  }
-  toggleBodyColorPrimary();  
-  const disableStylesheet = (stylesheets) => {
-    for (let i=0; i < stylesheets.length; i++) {
-      const stylesheet = stylesheets[i];
-      stylesheet.rel = 'prefetch';
-    }
-  }
-  const enableStylesheet = (stylesheets) => {
-    for (let i=0; i < stylesheets.length; i++) {
-      const stylesheet = stylesheets[i];
-      stylesheet.rel = 'stylesheet';
-    }
-  }
-  const manageTransitions = (selector, allowTransitions) => {
-    const els = window.document.querySelectorAll(selector);
-    for (let i=0; i < els.length; i++) {
-      const el = els[i];
-      if (allowTransitions) {
-        el.classList.remove('notransition');
-      } else {
-        el.classList.add('notransition');
-      }
-    }
-  }
-  const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
-    const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
-    const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
-    let newTheme = '';
-    if(darkModeDefault) {
-      newTheme = isAlternate ? baseTheme : alternateTheme;
-    } else {
-      newTheme = isAlternate ? alternateTheme : baseTheme;
-    }
-    const changeGiscusTheme = () => {
-      // From: https://github.com/giscus/giscus/issues/336
-      const sendMessage = (message) => {
-        const iframe = document.querySelector('iframe.giscus-frame');
-        if (!iframe) return;
-        iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
-      }
-      sendMessage({
-        setConfig: {
-          theme: newTheme
-        }
-      });
-    }
-    const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
-    if (isGiscussLoaded) {
-      changeGiscusTheme();
-    }
-  }
-  const toggleColorMode = (alternate) => {
-    // Switch the stylesheets
-    const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
-    manageTransitions('#quarto-margin-sidebar .nav-link', false);
-    if (alternate) {
-      enableStylesheet(alternateStylesheets);
-      for (const sheetNode of alternateStylesheets) {
-        if (sheetNode.id === "quarto-bootstrap") {
-          toggleBodyColorMode(sheetNode);
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
         }
       }
-    } else {
-      disableStylesheet(alternateStylesheets);
-      toggleBodyColorPrimary();
-    }
-    manageTransitions('#quarto-margin-sidebar .nav-link', true);
-    // Switch the toggles
-    const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
-    for (let i=0; i < toggles.length; i++) {
-      const toggle = toggles[i];
-      if (toggle) {
-        if (alternate) {
-          toggle.classList.add("alternate");     
-        } else {
-          toggle.classList.remove("alternate");
-        }
-      }
-    }
-    // Hack to workaround the fact that safari doesn't
-    // properly recolor the scrollbar when toggling (#1455)
-    if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
-      manageTransitions("body", false);
-      window.scrollTo(0, 1);
-      setTimeout(() => {
-        window.scrollTo(0, 0);
-        manageTransitions("body", true);
-      }, 40);  
-    }
-  }
-  const isFileUrl = () => { 
-    return window.location.protocol === 'file:';
-  }
-  const hasAlternateSentinel = () => {  
-    let styleSentinel = getColorSchemeSentinel();
-    if (styleSentinel !== null) {
-      return styleSentinel === "alternate";
-    } else {
       return false;
     }
-  }
-  const setStyleSentinel = (alternate) => {
-    const value = alternate ? "alternate" : "default";
-    if (!isFileUrl()) {
-      window.localStorage.setItem("quarto-color-scheme", value);
-    } else {
-      localAlternateSentinel = value;
-    }
-  }
-  const getColorSchemeSentinel = () => {
-    if (!isFileUrl()) {
-      const storageValue = window.localStorage.getItem("quarto-color-scheme");
-      return storageValue != null ? storageValue : localAlternateSentinel;
-    } else {
-      return localAlternateSentinel;
-    }
-  }
-  const darkModeDefault = false;
-  let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
-  // Dark / light mode switch
-  window.quartoToggleColorScheme = () => {
-    // Read the current dark / light value 
-    let toAlternate = !hasAlternateSentinel();
-    toggleColorMode(toAlternate);
-    setStyleSentinel(toAlternate);
-    toggleGiscusIfUsed(toAlternate, darkModeDefault);
-  };
-  // Ensure there is a toggle, if there isn't float one in the top right
-  if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-    const a = window.document.createElement('a');
-    a.classList.add('top-right');
-    a.classList.add('quarto-color-scheme-toggle');
-    a.href = "";
-    a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
-    const i = window.document.createElement("i");
-    i.classList.add('bi');
-    a.appendChild(i);
-    window.document.body.appendChild(a);
-  }
-  // Switch to dark mode if need be
-  if (hasAlternateSentinel()) {
-    toggleColorMode(true);
-  } else {
-    toggleColorMode(false);
-  }
-  const icon = "";
-  const anchorJS = new window.AnchorJS();
-  anchorJS.options = {
-    placement: 'right',
-    icon: icon
-  };
-  anchorJS.add('.anchored');
-  const isCodeAnnotation = (el) => {
-    for (const clz of el.classList) {
-      if (clz.startsWith('code-annotation-')) {                     
-        return true;
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
       }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
     }
-    return false;
-  }
-  const onCopySuccess = function(e) {
-    // button target
-    const button = e.trigger;
-    // don't keep focus
-    button.blur();
-    // flash "checked"
-    button.classList.add('code-copy-button-checked');
-    var currentTitle = button.getAttribute("title");
-    button.setAttribute("title", "Copied!");
-    let tooltip;
-    if (window.bootstrap) {
-      button.setAttribute("data-bs-toggle", "tooltip");
-      button.setAttribute("data-bs-placement", "left");
-      button.setAttribute("data-bs-title", "Copied!");
-      tooltip = new bootstrap.Tooltip(button, 
-        { trigger: "manual", 
-          customClass: "code-copy-button-tooltip",
-          offset: [0, -8]});
-      tooltip.show();    
-    }
-    setTimeout(function() {
-      if (tooltip) {
-        tooltip.hide();
-        button.removeAttribute("data-bs-title");
-        button.removeAttribute("data-bs-toggle");
-        button.removeAttribute("data-bs-placement");
-      }
-      button.setAttribute("title", currentTitle);
-      button.classList.remove('code-copy-button-checked');
-    }, 1000);
-    // clear code selection
-    e.clearSelection();
-  }
-  const getTextToCopy = function(trigger) {
-      const codeEl = trigger.previousElementSibling.cloneNode(true);
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
       for (const childEl of codeEl.children) {
         if (isCodeAnnotation(childEl)) {
           childEl.remove();
         }
       }
       return codeEl.innerText;
-  }
-  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
-    text: getTextToCopy
-  });
-  clipboard.on('success', onCopySuccess);
-  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
-      text: getTextToCopy,
-      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
     });
-    clipboardModal.on('success', onCopySuccess);
-  }
-    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
-    var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
-    var isInternal = (href) => {
-        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
     }
-    // Inspect non-navigation links and adorn them if external
- 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
-    for (var i=0; i<links.length; i++) {
-      const link = links[i];
-      if (!isInternal(link.href)) {
-        // undo the damage that might have been done by quarto-nav.js in the case of
-        // links that we want to consider external
-        if (link.dataset.originalHref !== undefined) {
-          link.href = link.dataset.originalHref;
-        }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
-    }
-  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-    const config = {
-      allowHTML: true,
-      maxWidth: 500,
-      delay: 100,
-      arrow: false,
-      appendTo: function(el) {
-          return el.parentElement;
-      },
-      interactive: true,
-      interactiveBorder: 10,
-      theme: 'quarto',
-      placement: 'bottom-start',
-    };
-    if (contentFn) {
-      config.content = contentFn;
-    }
-    if (onTriggerFn) {
-      config.onTrigger = onTriggerFn;
-    }
-    if (onUntriggerFn) {
-      config.onUntrigger = onUntriggerFn;
-    }
-    window.tippy(el, config); 
-  }
-  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-  for (var i=0; i<noterefs.length; i++) {
-    const ref = noterefs[i];
-    tippyHover(ref, function() {
-      // use id or data attribute instead here
-      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-      try { href = new URL(href).hash; } catch {}
-      const id = href.replace(/^#\/?/, "");
-      const note = window.document.getElementById(id);
-      if (note) {
-        return note.innerHTML;
-      } else {
-        return "";
-      }
-    });
-  }
-  const xrefs = window.document.querySelectorAll('a.quarto-xref');
-  const processXRef = (id, note) => {
-    // Strip column container classes
-    const stripColumnClz = (el) => {
-      el.classList.remove("page-full", "page-columns");
-      if (el.children) {
-        for (const child of el.children) {
-          stripColumnClz(child);
-        }
-      }
-    }
-    stripColumnClz(note)
-    if (id === null || id.startsWith('sec-')) {
-      // Special case sections, only their first couple elements
-      const container = document.createElement("div");
-      if (note.children && note.children.length > 2) {
-        container.appendChild(note.children[0].cloneNode(true));
-        for (let i = 1; i < note.children.length; i++) {
-          const child = note.children[i];
-          if (child.tagName === "P" && child.innerText === "") {
-            continue;
-          } else {
-            container.appendChild(child.cloneNode(true));
-            break;
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
           }
         }
-        if (window.Quarto?.typesetMath) {
-          window.Quarto.typesetMath(container);
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
         }
-        return container.innerHTML
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
       } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
         if (window.Quarto?.typesetMath) {
           window.Quarto.typesetMath(note);
         }
-        return note.innerHTML;
-      }
-    } else {
-      // Remove any anchor links if they are present
-      const anchorLink = note.querySelector('a.anchorjs-link');
-      if (anchorLink) {
-        anchorLink.remove();
-      }
-      if (window.Quarto?.typesetMath) {
-        window.Quarto.typesetMath(note);
-      }
-      if (note.classList.contains("callout")) {
-        return note.outerHTML;
-      } else {
-        return note.innerHTML;
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
       }
     }
-  }
-  for (var i=0; i<xrefs.length; i++) {
-    const xref = xrefs[i];
-    tippyHover(xref, undefined, function(instance) {
-      instance.disable();
-      let url = xref.getAttribute('href');
-      let hash = undefined; 
-      if (url.startsWith('#')) {
-        hash = url;
-      } else {
-        try { hash = new URL(url).hash; } catch {}
-      }
-      if (hash) {
-        const id = hash.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note !== null) {
-          try {
-            const html = processXRef(id, note.cloneNode(true));
-            instance.setContent(html);
-          } finally {
-            instance.enable();
-            instance.show();
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
           }
         } else {
-          // See if we can fetch this
-          fetch(url.split('#')[0])
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
           .then(res => res.text())
           .then(html => {
             const parser = new DOMParser();
             const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.getElementById(id);
+            const note = htmlDoc.querySelector('main.content');
             if (note !== null) {
-              const html = processXRef(id, note);
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
               instance.setContent(html);
             } 
           }).finally(() => {
@@ -772,185 +1829,161 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
             instance.show();
           });
         }
-      } else {
-        // See if we can fetch a full url (with no hash to target)
-        // This is a special case and we should probably do some content thinning / targeting
-        fetch(url)
-        .then(res => res.text())
-        .then(html => {
-          const parser = new DOMParser();
-          const htmlDoc = parser.parseFromString(html, "text/html");
-          const note = htmlDoc.querySelector('main.content');
-          if (note !== null) {
-            // This should only happen for chapter cross references
-            // (since there is no id in the URL)
-            // remove the first header
-            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-              note.children[0].remove();
-            }
-            const html = processXRef(null, note);
-            instance.setContent(html);
-          } 
-        }).finally(() => {
-          instance.enable();
-          instance.show();
-        });
-      }
-    }, function(instance) {
-    });
-  }
-      let selectedAnnoteEl;
-      const selectorForAnnotation = ( cell, annotation) => {
-        let cellAttr = 'data-code-cell="' + cell + '"';
-        let lineAttr = 'data-code-annotation="' +  annotation + '"';
-        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-        return selector;
-      }
-      const selectCodeLines = (annoteEl) => {
-        const doc = window.document;
-        const targetCell = annoteEl.getAttribute("data-target-cell");
-        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-        const lineIds = lines.map((line) => {
-          return targetCell + "-" + line;
-        })
-        let top = null;
-        let height = null;
-        let parent = null;
-        if (lineIds.length > 0) {
-            //compute the position of the single el (top and bottom and make a div)
-            const el = window.document.getElementById(lineIds[0]);
-            top = el.offsetTop;
-            height = el.offsetHeight;
-            parent = el.parentElement.parentElement;
-          if (lineIds.length > 1) {
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-            height = bottom - top;
-          }
-          if (top !== null && height !== null && parent !== null) {
-            // cook up a div (if necessary) and position it 
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
-            }
-            div.style.top = top - 2 + "px";
-            div.style.height = height + 4 + "px";
-            div.style.left = 0;
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
-            }
-            gutterDiv.style.top = top - 2 + "px";
-            gutterDiv.style.height = height + 4 + "px";
-          }
-          selectedAnnoteEl = annoteEl;
-        }
-      };
-      const unselectCodeLines = () => {
-        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-        elementsIds.forEach((elId) => {
-          const div = window.document.getElementById(elId);
-          if (div) {
-            div.remove();
-          }
-        });
-        selectedAnnoteEl = undefined;
-      };
-        // Handle positioning of the toggle
-    window.addEventListener(
-      "resize",
-      throttle(() => {
-        elRect = undefined;
-        if (selectedAnnoteEl) {
-          selectCodeLines(selectedAnnoteEl);
-        }
-      }, 10)
-    );
-    function throttle(fn, ms) {
-    let throttle = false;
-    let timer;
-      return (...args) => {
-        if(!throttle) { // first call gets through
-            fn.apply(this, args);
-            throttle = true;
-        } else { // all the others get throttled
-            if(timer) clearTimeout(timer); // cancel #2
-            timer = setTimeout(() => {
-              fn.apply(this, args);
-              timer = throttle = false;
-            }, ms);
-        }
-      };
-    }
-      // Attach click handler to the DT
-      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-      for (const annoteDlNode of annoteDls) {
-        annoteDlNode.addEventListener('click', (event) => {
-          const clickedEl = event.target;
-          if (clickedEl !== selectedAnnoteEl) {
-            unselectCodeLines();
-            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-            if (activeEl) {
-              activeEl.classList.remove('code-annotation-active');
-            }
-            selectCodeLines(clickedEl);
-            clickedEl.classList.add('code-annotation-active');
-          } else {
-            // Unselect the line
-            unselectCodeLines();
-            clickedEl.classList.remove('code-annotation-active');
-          }
-        });
-      }
-  const findCites = (el) => {
-    const parentEl = el.parentElement;
-    if (parentEl) {
-      const cites = parentEl.dataset.cites;
-      if (cites) {
-        return {
-          el,
-          cites: cites.split(' ')
-        };
-      } else {
-        return findCites(el.parentElement)
-      }
-    } else {
-      return undefined;
-    }
-  };
-  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-  for (var i=0; i<bibliorefs.length; i++) {
-    const ref = bibliorefs[i];
-    const citeInfo = findCites(ref);
-    if (citeInfo) {
-      tippyHover(citeInfo.el, function() {
-        var popup = window.document.createElement('div');
-        citeInfo.cites.forEach(function(cite) {
-          var citeDiv = window.document.createElement('div');
-          citeDiv.classList.add('hanging-indent');
-          citeDiv.classList.add('csl-entry');
-          var biblioDiv = window.document.getElementById('ref-' + cite);
-          if (biblioDiv) {
-            citeDiv.innerHTML = biblioDiv.innerHTML;
-          }
-          popup.appendChild(citeDiv);
-        });
-        return popup.innerHTML;
+      }, function(instance) {
       });
     }
-  }
-});
-</script>
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
       <a href="./chapter_9.html" class="pagination-link" aria-label="The quality of the environment">

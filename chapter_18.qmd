@@ -1,150 +1,301 @@
-# How institutions affect economic development?
+# Future Design Workshop 2: From vision to mission and strategy
 
-The Prize in Economic Sciences 2024 – Daron Acemoglu, Simon Johnson and James Robinson – have demonstrated the importance of societal institutions for a country’s prosperity. Societies with a poor rule of law and institutions that exploit the population do not generate growth or change for the better. The laureates’ research helps us understand why.
+（フューチャー・デザイン・ワークショップ2：ビジョンからミッションとストラテジーへ）
 
-![The Prize in Economic Sciences 2024](figures/L17/Nobel_2024.png){fig-align="center"}
+## From vision to mission and strategy
 
-## The question
+- Each section below has two tabs. Choose **English** or **日本語**.（以下の各節には2つのタブがあります。**English** か **日本語** を選んでください。）
 
-The most trite yet crucial question in the field of economic growth and development is: Why are some countries much poorer than others?
+- Before this lecture, have the bold vision you submitted after Lecture 7 ready. The online form will show it to you.（この講義の前に、第7回の後に提出した尖ったビジョンを用意してください。オンラインフォームに表示されます。）
 
-## What is institution
+## Today's goal and flow
 
-An institution is a system of social factors that conjointly generate a regularity of behavior. For instance; government, university, bank etc.
+::: panel-tabset
+### English
 
-### How institutions are formed and affect prosperity
+![Figure: Turning your vision into a plan (Source: Tosajuku Future Design workshop materials)](figures/L18/city2046.jpg){width="500"}
 
-When Europeans colonized large parts of the globe, the institutions in those societies changed. This was sometimes dramatic, but did not occur in the same way everywhere.
+- Today's goal is to turn the bold vision you pictured in Lecture 7 into a **mission** (the problems to solve and the capital to build) and a **strategy** (the habits that carry you there).
 
-- In some places the **aim was to exploit the indigenous population and extract resources** for the colonizers’ benefit.
-- In others, the colonizers **formed inclusive political and economic systems** for the long-term benefit of European migrants.
+- The workshop is one 60-minute session. Every member of your group is a future design leader again.
 
-1.  **Examples of extractive colonies** include the Democratic Republic of Congo, Peru, Bolivia, India, and much of Sub-Saharan Africa. In these places, European colonizers established institutions designed to extract natural resources and labor from indigenous populations. These institutions often relied on forced labor, heavy taxation, and limited protection of property rights for the majority of the population. Political power was highly concentrated, and economic opportunities were restricted to a small elite.
+| Time              | Activity                                           |
+|:------------------|:---------------------------------------------------|
+| 0:00              | Goal and workshop etiquette                        |
+| 0:03              | Look back: your growth since Lecture 7             |
+| 0:11              | Recap: a bold vision sets a new mission            |
+| 0:17              | Write your mission                                 |
+| 0:23              | Write your strategy                                |
+| 0:30              | Group discussion: people of 2046 review your plans |
+| 0:48              | Revise your vision, mission and strategy           |
+| 0:55              | Homework                                           |
+| After the session | Survey (10 minutes, by QR code)                    |
 
-2.  **Examples of inclusive colonies** include the United States, Canada, Australia, and New Zealand. In these settler colonies, Europeans established institutions that protected private property, enforced the rule of law, and allowed broad participation in economic and political activities. These institutions encouraged investment, innovation, and human capital accumulation.
+### 日本語
 
-According to Acemoglu, Johnson, and Robinson, the key determinant of these differences was settler mortality. In regions where European settlers faced high mortality due to disease, they were unlikely to settle permanently and instead set up extractive institutions. In regions with low settler mortality, Europeans settled in large numbers and created inclusive institutions resembling those in Europe.
+![図：ビジョンを計画に変える（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L18/city2046.jpg){width="500"}
 
-The long-run economic outcomes of these two groups of countries differ sharply. Countries with a history of inclusive institutions now have much higher levels of income per capita, stronger states, and more stable economic growth. In contrast, countries with a history of extractive institutions tend to exhibit lower income levels, weaker property rights, greater inequality, and persistent political instability.
+- 今日の目標は、第7回で思い描いた尖ったビジョンを、**ミッション**（解決すべき課題と蓄積すべき資本）と**ストラテジー**（そこへ向かうための習慣）に変えることです。
 
-![](figures/L18/L18_1.png){fig-align="center"}
+- ワークショップは60分間の1セッションです。グループ全員が、再びフューチャー・デザインのリーダーです。
 
-- Modern European colonialism began in the 15th century, when Spain and Portugal established overseas empires. By the early 20th century, it had peaked: the United Kingdom and France dominated, and nearly 100 modern-day countries were under European control, mostly in Africa, Asia, and the Caribbean.
+| 時間             | 内容                                       |
+|:-----------------|:-------------------------------------------|
+| 0:00             | 目標とワークショップのエチケット           |
+| 0:03             | 振り返り：第7回からの成長                  |
+| 0:11             | 復習：尖ったビジョンは新しいミッション     |
+| 0:17             | ミッションを考える                         |
+| 0:23             | ストラテジーを考える                       |
+| 0:30             | グループ討論：2046年の人として計画を見直す |
+| 0:48             | ビジョン・ミッション・ストラテジーを見直す |
+| 0:55             | 宿題                                       |
+| セッション終了後 | 調査（10分間、QRコードから回答）           |
+:::
 
-- As the chart shows, this changed rapidly after World War II. A wave of decolonization spread across the world, especially in the 1950s and 1960s. Colonies became independent countries, formed their own governments, joined international institutions, and started having their own voice in global decisions.
+## Workshop etiquette
 
-- Colonial expansion by Europeans into Africa, Asia, Australia, the Caribbean and Pacific Islands, and North and South America profoundly shaped minority experiences in these areas of the world. Europeans were eager to move to new territories opened to them by exploration to seek freedom and economic opportunities.
+::: panel-tabset
+### English
 
-- The laureates have shown that one explanation for differences in countries’ prosperity is the societal institutions that were introduced during colonization. Inclusive institutions were often introduced in countries that were poor when they were colonized, over time resulting in a generally prosperous population. This is an important reason for why former colonies that were once rich are now poor, and viceversa.
+- **Everyone speaks.** No one person talks too much.
 
-- Some countries become trapped in a situation with extractive institutions and low economic growth. The introduction of inclusive institutions would create long-term benefits for everyone, but extractive institutions provide short-term gains for the people in power. As long as the political system guarantees they will remain in control, no one will trust their promises of future economic reforms. According to the laureates, this is why no improvement occurs.
+- **Say what you think.** Put every idea on the table. No judging.
 
-### Economic institutions matter for economic growth
+- **Listen to each other.** In the spirit of "Yes, and". No interrupting.
 
-- Economic institutions shape the incentives of key economic actors in society, in particular, they influence investments in physical and human capital and technology, and the organization of production.
-- Although cultural and geographical factors may also matter for economic performance, differences in economic institutions are the major source of cross-country differences in economic growth and prosperity.
-- Economic institutions not only determine the aggregate economic growth potential of the economy, but also an array of economic outcomes, including the distribution of resources in the future (i.e., the distribution of wealth, of physical capital or human capital).
-- In other words, they influence not only the size of the aggregate pie, but how this pie is divided among different groups and individuals in society. We summarize these ideas schematically as (where the subscript t refers to current period and t+1 to the future):
+- **Enjoy differences.** Take an interest in views unlike your own.
 
-$$ Economic \ Institutions => \left\{ \begin{array}{ll}
-Economic \ performance_t & \\
-Distribution \ of \ resources_{t+1} & 
-\end{array} \right. $$
+### 日本語
 
-### Three fundamental causes of income differences
+- **全員発言。** 一人が話しすぎないようにします。
 
-#### Economic institutions
+- **思ったことは素直に。** 意見はすべてテーブル上に出します。判断しません。
 
-At its core, the hypothesis that differences in economic institutions are the fundamental cause of different patterns of economic growth is based on the notion that it is the way that humans themselves decide to organize their societies that determines whether or not they prosper. Some ways of organizing societies encourage people to innovate, to take risks, to save for the future, to find better ways of doing things, to learn and educate themselves, solve problems of collective action and provide public goods. Others do not.
+- **相手の話に耳を傾けよう。** 「Yes, and」の精神で。割り込んだり、さえぎったりしません。
 
-- Institutions shape the incentives and opportunities.
-- log GDP per capita and World Bank’s rule of law index
+- **違いを楽しもう。** 自分と異なる意見に関心を持ってみましょう。
+:::
 
-![Figure: Correlation between institutions and GDP](figures/L18/GDP_Lawindex.png){fig-align="center"}
+## Look back: how far have you grown?
 
-- The "Rule of Law Index" evaluates 142 countries and jurisdictions around the world. For the seventh year in a row, the rule of law has declined in most countries.
+::: panel-tabset
+### English
 
-![Figure: Rules and Law Index in 2024](figures/L18/Rules_of_law_ind.png){fig-align="center"}
+- How far have you grown toward your vision since Lecture 7? Think about three things:
 
-You can find the recent Rules and Law Index from the following link: <https://worldjusticeproject.org/rule-of-law-index/global>
+  1.  **Your vision:** what did you set in Lecture 7? The online form shows it.
+  2.  **Your growth:** how far have you moved toward it since then?
+  3.  **Your walls:** what got in the way, and what did you learn?
 
-##### Institutions are endogenous
+- Solo, 3 minutes: write your answers in the online form (memo 1).
 
-- Correlation between institutions and prosperity does not imply a causal effect from institutions
-- Perhaps rich countries can “afford” better institutions, or their populations “demand” such institutions
-- Or omitted factors influence both institutions and prosperity
+- Group, 5 minutes: share your growth in 1 minute each.
 
-##### European colonial history
+### 日本語
 
-- Colonialism is one of the most formative institutional events of the millennium
-- It also provides a laboratory for understanding the effects of institutions
-- Europeans set up—and led to the development of—very different sets of institutions across the colonial empire
-- We see in the colonial world the whole range of institutions, from highly extractive to broadly inclusive ones. But why?
-- We need a theory
+- 第7回から、ビジョンに向けてどの程度成長出来たでしょうか？次の3つを考えます。
 
-##### How institutions matter
+  1.  **自分のビジョン：** 第7回で何を設定したか？オンラインフォームに表示されます。
+  2.  **自分の成長：** それ以降、どの程度近づけたか？
+  3.  **直面した壁：** 何が妨げになり、何を学んだか？
 
-- Political institutions and the distribution of resources (capital, land, human capital) as state variables.
-- Economic institutions shape incentives for investment, innovation and economic participation.
-- Institutional persistence and institutional change caused by the interplay of these dynamics
+- ソロ3分：オンラインフォームに記入します（メモ欄①）。
 
-#### Geography
+- グループ5分：1人1分で成長を共有します。
+:::
 
-While institutional theories emphasize the importance of man-made factors shaping incentives, an alternative is to focus on the role of “nature”, that is, on the physical and geographical environment. In the context of understanding cross-country differences in economic performance, this approach emphasizes differences in geography, climate and ecology that determine both the preferences and the opportunity set of individual economic agents in different societies. We refer to this broad approach as the “geography hypothesis”. There are at least three main versions of the geography hypothesis, each emphasizing a different mechanism for how geography affects prosperity.
+## Recap: a bold vision sets a new mission
 
-- First, climate may be an important determinant of work effort, incentives, or even productivity.
-- Second, geography may determine the technology available to a society, especially in agriculture.
-- The third variant of the geography hypothesis, especially popular over the past decade, links poverty in many areas of the world to their “disease burden”, emphasizing that: “The burden of infectious disease is similarly higher in the tropics than in the temperate zones”
+::: panel-tabset
+### English
 
-#### Culture
+![Figure: From the current state to a bold vision (Source: Tosajuku Future Design workshop materials)](figures/L18/bust_vision.jpg){width="200"}
 
-The final fundamental explanation for economic growth emphasizes the idea that different societies (or perhaps different races or ethnic groups) have different cultures, because of different shared experiences or different religions. Culture is viewed as a key determinant of the values, preferences and beliefs of individuals and societies and, the argument goes, these differences play a key role in shaping economic performance.
+- A bold vision has a **striking edge**: it is differentiated and original, not ordinary.
 
-### Institutions matter
+- Between today and that vision lie the problems you must overcome and the capital you must build. **That gap is your mission.**
 
-We now argue that there is convincing empirical support for the hypothesis that differences in economic institutions, rather than geography or culture, cause differences in incomes per-capita. Why do institutions matter?
+```{mermaid}
+flowchart BT
+  A["Current state<br>you today"] -->|"Mission: problems to solve,<br>capital to build"| B["Bold vision<br>you, 20 years from now"]
+```
 
-- **Incentives**: Institutions determine economic rewards and risks.
-- **Political Power**: Those in power influence institutions to benefit themselves.
-- **Long-term Development**: Good institutions promote investment, innovation, and efficiency.
+- **Change your mind, and your life changes:** mind → attitude → action → habit → character → destiny → life. Vision, mission and strategy can each be conceived, set and acted on (Nomura, 2005).
 
-Acemoglu et al 2019 suggests that, on average, democratizations increase GDP per capita by about 20 percent in the long run (Figure below). However, that does not mean that one can just introduce elections and hope to get the observed average boost-effect. State capacity – shaped by the incentives, beliefs and professional norms shared among state personnel - is crucial to explain differences in institutional performance and policy effectiveness.
+### 日本語
 
-![Figure: GDP Per Capita before and after Democratization](figures/L18/Democracy.png){fig-align="center" width="605"}
+![図：現状から尖ったビジョンへ（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L18/bust_vision.jpg){width="200"}
 
-#### The Korean Experiment
+- 尖ったビジョンには**「ハッとする」尖り**があります。差異化・独自性があり、ありきたりではありません。
 
-- Natural experiment: Korea was divided into North and South after WWII.
+- 現状とビジョンの間には、克服・解決すべき課題と、蓄積すべき資本があります。**そのギャップがミッションになります。**
 
-The division of Korea into North and South Korea after World War II is often considered a "natural experiment" by social scientists, as it provides a unique opportunity to study how two populations with largely similar cultural backgrounds can develop vastly different economic and political systems due to the contrasting political ideologies imposed on them by the occupying powers, the US and the Soviet Union, following the Cold War division along the 38th parallel. The Cold War division of Korea in 1948 can be viewed as an ongoing natural experiment in institutional change (Acemoglu et al., 2005).
+```{mermaid}
+flowchart BT
+  A["現状<br>今の自分"] -->|"ミッション：解決すべき課題、<br>蓄積すべき資本"| B["尖ったビジョン<br>20年後の自分"]
+```
 
-![](figures/L18/Korea.jpg){fig-align="center" width="342"}
+- **心が変われば、人生が変わる：** 心 → 態度 → 行動 → 習慣 → 人格 → 運命 → 人生。ビジョン・ミッション・ストラテジーは、それぞれ着想・設定・実行できます（野村、2005）。
+:::
 
-- Same culture and geography, but different institutions
-- North Korea: Centrally planned economy → stagnation
-- South Korea: Market-oriented institutions → rapid growth
-- Conclusion: Institutional differences led to economic divergence
+## Mission: the problems on the way
 
-#### The Colonial Experiment
+::: panel-tabset
+### English
 
-When Europeans colonized large parts of the globe, the institutions in those societies changed. This was sometimes dramatic, but did not occur in the same way everywhere. In some places the aim was to exploit the indigenous population and extract resources for the colonizers’ benefit. In others, the colonizers formed inclusive political and economic systems for the long-term benefit of European migrants.
+![Figure: Thinking about your mission (Source: Tosajuku Future Design workshop materials)](figures/L18/meeting.jpg){width="300"}
 
-- Colonization changed institutions worldwide.
-- Different institutions were established in different regions:
-- Extractive Institutions: Latin America, Africa (forced labor, elite rule).
-- Inclusive Institutions: North America, Australia (broad property rights).
-- Long-term impact: Regions with inclusive institutions became wealthier.
+DEFINITION: A mission is the set of problems, questions and challenges you must overcome, solve or explore to reach your vision, together with the capital you must build, ideally each with a date.
 
-#### Policy Implications
+| Part | Question | What to write |
+|:----------------|:---------------------|:--------------------------------|
+| **Problem** | What must you solve? | The problems and questions between you and your vision |
+| **Capital** | What must you build? | The knowledge, skills, trust and experience you will need |
+| **Time** | By when? | A date for each one, if you can |
 
-- Economic development requires institutional reform
-- Democracies tend to have stronger institutions
-- Constraints on government power promote stable growth
-- Reducing corruption and ensuring property rights are key
+- Solo, 5 minutes: write 3 to 5 bullet points in the online form (memo 2).
 
-**References:**
+### 日本語
 
-- Nobel Prize Lecture by Daron Acemoglu, Simon Johnson and James Robinson.
-- Acemoglu, D., Johnson, S., and Robinson, J. (2005). Institutions as a Fundamental Cause of Long-Run Growth. Handbook of Economic Growth.
-- North, D. (1990). Institutions, Institutional Change, and Economic Performance. Cambridge University Press.
-- Acemoglu, D., Naidu, S., Restrepo, P., and Robinson, J. (2019). Democracy does cause growth. *Journal of political economy*, *127*, 47-100.
+![図：ミッションを考える（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L18/meeting.jpg){width="300"}
+
+定義：ミッションとは、ビジョン達成のために克服・解決・探求するべき課題、問い、問題と、蓄積すべき資本のことです。出来ればそれぞれに期限を設けます。
+
+| 要素     | 問い             | 書くこと                       |
+|:---------|:-----------------|:-------------------------------|
+| **課題** | 何を解決するか？ | ビジョンとの間にある課題・問い |
+| **資本** | 何を蓄積するか？ | 必要な知識・スキル・信頼・経験 |
+| **期限** | いつまでに？     | 出来ればそれぞれに期限を       |
+
+- ソロ5分：3〜5つの箇条書きをオンラインフォームに記入します（メモ欄②）。
+:::
+
+## Strategy: habits that carry you there
+
+::: panel-tabset
+### English
+
+DEFINITION: A strategy is the set of changes to your daily actions, habits, use of time and way of thinking, together with a way to keep those changes going.
+
+- **New habits:** which new habits will you bring into your daily life?
+
+- **Time allocation:** how will you divide your time?
+
+- **Keep going:** how long will you keep it up, and who will you be by when?
+
+- Solo, 5 minutes: write your strategy as bullet points in the online form (memo 3).
+
+### 日本語
+
+定義：ストラテジーとは、日々の行動・習慣・時間配分・考え方の変容と、その変容を継続する仕組みのことです。
+
+- **新たな習慣：** どういう習慣を日々の暮らしに新たに取り入れるか？
+
+- **時間配分：** 時間をどう配分するか？
+
+- **継続と予想：** どの位継続して、どんな人間に何時頃なるのか？
+
+- ソロ5分：ストラテジーを箇条書きでオンラインフォームに記入します（メモ欄③）。
+:::
+
+## Group discussion: people of 2046 review your plans
+
+::: panel-tabset
+### English
+
+- Every member is a future design leader again. Write "2046" on your name card. Take turns, about 3½ minutes each. (18 minutes)
+
+| Step | Time | What happens |
+|:-----------------|:-----------------|:------------------------------------|
+| Read your plan | 1 min | Read your vision, mission and strategy to the group. |
+| Answer as people of 2046 | 2½ min | The others respond as people living in 2046: Would we thank you for this vision? What is missing from your mission and strategy? |
+
+- Rules:
+
+  1.  Speak in the present tense, as if it is 2046.
+  2.  Each presenter notes the feedback in the online form (memo 4).
+
+### 日本語
+
+- 全員が再びフューチャー・デザインのリーダーです。名札に「2046」と書き、1人約3分半ずつ順番に行います（18分）。
+
+| ステップ | 時間 | 内容 |
+|:-------------------------------|:-------------------|:-------------------|
+| 計画を読み上げる | 1分 | 自分のビジョン・ミッション・ストラテジーをグループに読み上げる。 |
+| 2046年の人として応える | 2分半 | 他のメンバーが2046年に生きる人として応える：このビジョンに感謝するか？ミッションとストラテジーに足りないものは何か？ |
+
+- ルール：
+
+  1.  2046年にいるつもりで、現在形で話します。
+  2.  発表者は受け取った意見をオンラインフォームに記入します（メモ欄④）。
+:::
+
+## Revise your vision, mission and strategy
+
+::: panel-tabset
+### English
+
+- Use the feedback from the people of 2046 and complete these sentences in the online form (memo 5). (7 minutes)
+
+  - **Vision:** in 20 years, I …
+  - **Mission:** to get there, I must solve and build …
+  - **Strategy:** every day, I will …
+
+- Check your plan:
+
+  - Does the vision have a striking edge?
+  - Does the mission cover the whole gap?
+  - Is the strategy something you do every day, and can you keep it up?
+  - Would people of 2046 thank you?
+
+### 日本語
+
+- 2046年の人々からの意見を生かし、オンラインフォームで次の文を完成させます（メモ欄⑤）（7分）。
+
+  - **ビジョン：** 20年後、私は……
+  - **ミッション：** そのために解決・蓄積すべきことは……
+  - **ストラテジー：** 毎日、私は……
+
+- 計画を確認しましょう：
+
+  - ビジョンに「ハッとする」尖りがあるか？
+  - ミッションはギャップ全体を埋めるか？
+  - ストラテジーは日々実行でき、継続出来るか？
+  - 2046年の人々は感謝するか？
+:::
+
+## Final homework and survey
+
+::: panel-tabset
+### English
+
+![Figure: Your bold vision (Source: Tosajuku Future Design workshop materials)](figures/L18/future_girl.jpg){width="500"}
+
+- **Final homework: your bold vision.** In 20 years, what value will you create, in a way only you can, for yourself, others, organisations and society? What work will you do, and what society and way of life will you help create?
+
+- Submit your final vision, mission and strategy in the online form by **\[date\]**.
+
+- Start your strategy tomorrow.
+
+- **Right after the session:** answer the survey (10 minutes) in Qualtrics, using the QR code on the last slide.
+
+### 日本語
+
+![図：尖ったビジョン（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L18/future_girl.jpg){width="500"}
+
+- **最後の宿題：尖ったビジョン。** 20年後、自分にしか出来ない形で、自分・他者・組織・社会へどんな価値を創造し、どんな仕事をしたいのか。その時の理想像と、実現したい社会や暮らしは何か。
+
+- **\[日付\]**までに、最終的なビジョン・ミッション・ストラテジーをオンラインフォームで提出してください。
+
+- 明日からストラテジーを始めましょう。
+
+- **セッションの直後：** 最後のスライドのQRコードから、Qualtricsで調査（10分）に回答してください。
+:::
+
+**References（参考文献）:**
+
+1.  Nomura, K. (2005). *Nomura Note*（野村克也『野村ノート』）. Shogakukan, Tokyo.
+
+2.  Saijo, T. (2020). Future Design: Bequeathing Sustainable Natural Environments and Sustainable Societies to Future Generations. *Sustainability*, 12(16), 6467.
+
+3.  Research Institute for Future Design, Kochi University of Technology (2026). Tosajuku Future Design Workshop materials.

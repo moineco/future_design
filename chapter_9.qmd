@@ -23,7 +23,7 @@ Pollution problems are not new to mankind. Urban areas have always had bad pollu
 **Then and now: pollution travels further**
 
 | When | What happened | How far the harm reached | Who had to act |
-|:-----------------|:-----------------|:-----------------|:-----------------|
+|:---|:---|:---|:---|
 | **1952** | The Great Smog, caused largely by coal smoke, covers London for five days. About 4,000 deaths were linked to it at the time, and later estimates are higher. | One city | One national government, which passed the Clean Air Act of 1956 |
 | **1970s to 1990s** | Sulfur from power plants returns as acid rain on forests and lakes, often in another country. | A whole region | Groups of neighboring countries |
 | **Today** | Greenhouse gases from every country mix in one atmosphere and change the climate for everyone. | The whole planet, including people not yet born | Almost every government at once |
@@ -52,7 +52,7 @@ We will treat the environment as a patient. Each category ends with a short **pa
 ## Patient chart: air
 
 |  |  |
-|:-----------------------------------|:-----------------------------------|
+|:---|:---|
 | **Symptom** | Sickness, physical irritation and reduced human performance. Air pollution was linked to about **7.9 million deaths** worldwide in 2023 (Health Effects Institute, 2025). |
 | **Cause** | Burning fuels for electricity, transport, industry, heating and cooking. |
 | **Who suffers** | City residents above all. About 90% of the deaths occur in low- and middle-income countries. |
@@ -71,7 +71,7 @@ We will treat the environment as a patient. Each category ends with a short **pa
 ## Patient chart: water
 
 |  |  |
-|:-----------------------------------|:-----------------------------------|
+|:---|:---|
 | **Symptom** | Algae, cloudy water, acidified lakes and contaminated wells. |
 | **Cause** | Organic waste, fertilizer running off farmland, and acid deposition from the air. |
 | **Who suffers** | People, fishers and wildlife downstream, and anyone who drinks from the aquifer. |
@@ -100,7 +100,7 @@ Lead was added to petrol from 1922. In 2002 the UN Environment Programme (UNEP) 
 ## Patient chart: toxics
 
 |  |  |
-|:-----------------------------------|:-----------------------------------|
+|:---|:---|
 | **Symptom** | Poisoned soil, water and people, sometimes long after the source has closed. |
 | **Cause** | Heavy metals and other chemicals from industry, accidents and abandoned sites. |
 | **Who suffers** | Children, workers, and people who live near old industrial sites, often without knowing the risk. |
@@ -123,7 +123,7 @@ Lead was added to petrol from 1922. In 2002 the UN Environment Programme (UNEP) 
 ## Patient chart: ecosystems
 
 |  |  |
-|:-----------------------------------|:-----------------------------------|
+|:---|:---|
 | **Symptom** | Bleached corals, shrinking habitats and disappearing species. |
 | **Cause** | Growth in population and consumption, which converts and strains wild land and sea. |
 | **Who suffers** | Wild species, communities that live from forests and fisheries, and future generations. |
@@ -165,7 +165,7 @@ There is a surprising amount of similarity in how countries around the world hav
 Governments have two broad kinds of treatment to choose from. **Rules** tell polluters what they may emit. **Economic incentives**, such as fees and tradable permits, put a price on pollution and let polluters decide how to respond. All three cases below use a mixture of both.
 
 |   | **European Union** | **Russia** | **United States** |
-|------------------|------------------|------------------|------------------|
+|----|----|----|----|
 | **Regulatory approach** | Directives that every member country must turn into national law | Health-based standards inherited from the Soviet Union, with technology-based permits added from 2019 | Federal laws, with powers shared between the national government and the states |
 | **Main economic incentive** | Water charges in Germany and the Netherlands; EU-wide carbon trading since 2005 | Emission fees since the early 1990s | Tradable sulfur permits, created in 1990 |
 | **Result** | Emissions from power and industry in the carbon market are about 50% below 2005 | Studies found the fees too low to provide much incentive | Sulfur dioxide from power plants in 2023 was 96% below 1995 |

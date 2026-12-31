@@ -1,113 +1,531 @@
-# Globalization and the environment
+# Future Design Workshop 1: Finding your bold vision
 
-## What is Globalization
+（フューチャー・デザイン・ワークショップ1：尖ったビジョンを見つける）
 
-Definition: Globalization describes the growing interdependence of the world’s economies, cultures, and populations, brought about by cross-border trade in goods and services, technology, and flows of investment, people, and information.
+## Find your bold vision
 
-Globalization significantly impacts the environment by increasing pollution (transportation, industry), deforestation, and resource depletion through heightened trade, production, and consumption, but it also offers potential benefits like diffusing cleaner technologies and fostering global environmental regulations, creating a complex dynamic where economic growth often clashes with ecological sustainability, requiring careful policy to balance.
+- Each section below has two tabs. Choose **English** or **日本語**.（以下の各節には2つのタブがあります。**English** か **日本語** を選んでください。）
 
-### Negative Impacts
+## Today's goal and flow
 
-- Pollution: Increased global shipping and manufacturing raise greenhouse gas emissions, contributing to climate change, ocean acidification, and poor air quality, with major issues like plastic waste accumulation.
+::: panel-tabset
+### English
 
-- Deforestation & Land Degradation: Expansion of commercial agriculture, urbanization, and logging clear forests, leading to habitat loss, soil erosion, desertification, and biodiversity decline.
+- Today's goal is to find **work only you can do**, and to picture a future that no one has imagined yet.
 
-- Resource Depletion: Greater demand for resources like fresh water and fossil fuels strains natural supplies, particularly in developing nations.
+- The workshop is one 60-minute session. Every member of your group is a future design leader.
 
-## Positive Impacts
+| Time              | Activity                              |
+|:------------------|:--------------------------------------|
+| 0:00              | Goal and workshop etiquette           |
+| 0:03              | Warm-up: you in 20 years              |
+| 0:10              | Short talk: why a bold vision matters |
+| 0:25              | Three approaches, solo work           |
+| 0:37              | Group discussion as people of 2046    |
+| 0:52              | Draft your bold vision                |
+| 0:57              | Homework                              |
+| After the session | Survey (10 minutes, by QR code)       |
 
-- Technology Diffusion: Globalization can spread cleaner technologies and more efficient production methods globally.
+### 日本語
 
-- Environmental Governance: It fosters international cooperation, leading to global agreements and coordinated environmental practices (e.g., treaties on tropical timber).
+- 今日の目標は、**自分にしか出来ない仕事**を見つけ、まだ誰も着想していない未来を思い描くことです。
 
-- Economic Growth & Reform: While sometimes driving pollution, growth also provides resources for environmental investment; some research suggests political globalization can moderate emissions.
+- ワークショップは60分間の1セッションです。グループ全員がフューチャー・デザインのリーダーです。
 
-## The Environmental Kuznets Curve (EKC)
+| 時間             | 内容                             |
+|:-----------------|:---------------------------------|
+| 0:00             | 目標とワークショップのエチケット |
+| 0:03             | ウォーミングアップ：20年後の自分 |
+| 0:10             | 講義：尖ったビジョンの重要性     |
+| 0:25             | 3つのアプローチ（ソロワーク）    |
+| 0:37             | 2046年の人としてグループ討論     |
+| 0:52             | 尖ったビジョンの下書き           |
+| 0:57             | 宿題                             |
+| セッション終了後 | 調査（10分間、QRコードから回答） |
+:::
 
-Definition: The environmental Kuznets curve suggests that economic development initially leads to a deterioration in the environment, but after a certain level of economic growth, a society begins to improve its relationship with the environment and levels of environmental degradation reduces.
+## Workshop etiquette
 
-### The inverted U-shaped EKC
+::: panel-tabset
+### English
 
-- Empirical evidence suggests that as economies grow, they initially do increasing environmental damage--but they become more environmentally friendly once they become sufficiently rich. China, where the environment is deteriorating as the economy expands, is in effect moving from A to B. Richer countries may be moving from C to D, using some of their growth to improve the environment.
+- **Everyone speaks.** No one person talks too much.
 
-![Figure: Environmental Kuznet Curve](figures/L10/L10_1.jpg){width="598"}
+- **Say what you think.** Put every idea on the table. No judging.
 
-- In the early 1990s, Princeton economists Gene Grossman and Alan Krueger, studying the relationship between national income levels and pollutants such as sulfur dioxide, found that these offsetting effects of economic growth lead to a distinctive "inverted U" relationship between per-capita income and environmental damage known as the environmental Kuznets curve. This concept, whose relevance has been confirmed by a great deal of further research, is illustrated schematically in Figure 9a.
+- **Listen to each other.** In the spirit of "Yes, and". No interrupting.
 
-- The idea is that as a country's income per-capita rises due to economic growth, the initial effect is growing damage to the environment. Thus, China, whose economy has surged in recent decades, is in effect moving from point A to point B: As the country burns more coal in its power plants and produces more goods in its factories, it emits more sulfur dioxide into the air and dumps more effluent into its rivers.
+- **Enjoy differences.** Take an interest in views unlike your own.
 
-- But when a country gets sufficiently rich, it can afford to take action to protect the environment. As the United States has grown richer in recent decades, it has also moved to limit pollution. For example, cars are required to have catalytic converters that reduce smog, and a government-licensing scheme limits emissions of sulfur dioxide from power plants. In terms of Figure 9a, the United States has on some fronts, such as local air pollution, moved from C to D: growing richer and doing less damage to the environment. Figure 9b shows different stages of EKC.
+### 日本語
 
-![Figure: Different stages in EKC](figures/L10/L10_2.jpg){width="642"}
+- **全員発言。** 一人が話しすぎないようにします。
 
-- Below is the UK CO2 output per capita. In a way it neatly mirrors the environmental Kuznets curve. From 1820 to 1970, CO2 pollution increased from 2 tonnes per capita to 12 tonnes. But, since then it has fallen. A large part of this reflects the decline in coal production, one of the main stays of the industrial revolution.
+- **思ったことは素直に。** 意見はすべてテーブル上に出します。判断しません。
 
-![](figures/L10/uk-co2-per-capita-1820-2019.png){fig-align="center"}
+- **相手の話に耳を傾けよう。** 「Yes, and」の精神で。割り込んだり、さえぎったりしません。
 
-### The N-shaped EKC
+- **違いを楽しもう。** 自分と異なる意見に関心を持ってみましょう。
+:::
 
-- Scholars supporting N-shaped EKC have proposed a different theory. They believed that even at a higher stage of economic development if innovation cannot keep up with the speed of economic growth and the increase in technological effects is slower than the scale effect, environmental pollution may reappear (Lorente and Álvarez-Herranz, 2016).
+## Warm-up: you in 20 years
 
-- In other words, the shape of the EKC may extend from an inverted U-shape to an N-shape. This N-shaped model assumes that economic growth leads to environmental degradation that reverses with economic progress after reaching a positive peak and that pollution levels approach a negative peak before starting to rise again with further economic progress.
+::: panel-tabset
+### English
 
-- Compared with the inverted U-shaped EKC, the most critical gap lies in the rebound of environmental pollution in the third stage. Scholars refer to this pattern as the technological obsolescence effect, representing the re-emergence of scale effects and overcoming the compositional and technological effects that preceded the second turning point (Lorente and Álvarez-Herranz, 2016; Balsalobre-Lorente et al., 2018).
+- Picture yourself 20 years from now, in 2046. Think about three things:
 
-- The emergence of this phenomenon is believed to be related to neglected environmental regulations and slow technological innovation.
+  1.  **Person:** the person I want to be.
+  2.  **Work:** the work I want to do.
+  3.  **Society:** the society I want to create.
 
-![Figure: N-shaped EKC](figures/L10/L10_4.png){width="766"}
+![Figure: You in 2046 (Source: Tosajuku Future Design workshop materials)](figures/L10/city2046.jpg){width="500"}
 
-## Causes of Environmental Kuznets curve
+- Solo, 4 minutes: jot down as many ideas as you can in the online form (memo 1).
 
-- **Empirical evidence of declining pollution levels with economic growth**. Studies found that higher economic growth in the US led to increased use of cars, but at the same time – due to regulation, levels of air pollution (in particular sulphur dioxide levels declined). See: Kuznets curve a Primer
+- Group, 3 minutes: introduce yourself and your 20-year self in 30 seconds each.
 
-- **Spare income with growth**. With higher rates of economic growth, people have more discretionary income after paying for basic necessities; therefore, they are more amenable to paying higher prices in return for better environmental standards.
+### 日本語
 
-- **Focus on living standards as opposed to real GDP**. Traditional economic theory concentrates on increasing real GDP and rates of economic growth. But there is a growing awareness the link between economic growth and living standards can be weak. Focusing on living standards can become politically popular.
+- 20年後、2046年の自分を思い描いてみましょう。次の3つを考えます。
 
-- **Improved technology**. The primary driving force behind long-term economic growth is improved technology and higher productivity. With higher productivity, we can see higher output, with less raw materials used. For example, since the 1950s, the technology of car use has significantly improved fuel efficiency. In the 1950s, many cars had very low miles per gallon. In recent years, car manufacturers have made strides in reducing fuel consumption and have started to develop hybrid technology.
+  1.  **人：** こんな人間になりたい。
+  2.  **仕事：** こんな仕事をしてみたい。
+  3.  **社会：** こんな社会を実現したい。
 
-- **Solar and renewable energy**. A good example of how improved technology has reduced potential for environmental damage is the progress in solar technology. In recent years, the cost of solar energy has significantly fallen – raising the prospect of clean technology. See: Solar technology
+![図：2046年の自分（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L10/city2046.jpg){width="500"}
 
-- **De-industrialization**. Initially, economic development leads to shifting from farming to manufacturing. This leads to greater environmental degradation. However, increased productivity and rising real incomes see a third shift from industrial to the service sector. An economy like the UK has seen industrialization shrink as a share of the economy. The service sector usually has a lower environmental impact than manufacturing.
+- ソロ4分：思いつくアイデアを、できるだけ多くオンラインフォームにメモします（メモ欄①）。
 
-- **Role of government regulation**. Economic growth and development usually see a growth in the size of government as a share of GDP. The government are able to implement taxes and regulations in an attempt to solve environmental externalities which harm health and living standards.
+- グループ3分：1人30秒で、自己紹介と20年後の自分を発表します。
+:::
 
-- **Diminishing marginal utility of income**. Rising income has a diminishing marginal utility. The benefit from your first £10,000 annual income is very high. But, if income rises from £90,000- £100,000 the gain is very limited in comparison. Having a very high salary is of little consolation if you live with environmental degradation (e.g. congestion, pollution and ill health). Therefore a rational person who is seeing rising incomes will begin to place greater stress on improving other aspects of living standards.
+## Why a bold vision matters
 
-## Criticisms of Kuznets Environmental Curve
+::: panel-tabset
+### English
 
-- **Empirical evidence is mixed**. There is no guarantee that economic growth will see a decline in pollutants. We have seen a fall in visible pollution (e.g. London smogs of the 1950s). But, a growth in less visible pollutants, such as Amonia, Nitrous Oxide (N₂O)- increasing at about \~1 ppb per year in recent decades and Methane 2.6× higher today than in the 1700s.
+> Without dreams, there are no ideals. Without ideals, there are no plans. Without plans, there is no action. Without action, there is no success. So, without dreams, there is no success. — Yoshida Shoin
 
-- **Pollution is not simply a function of income, but many factors**. For example, the effectiveness of government regulation, the development of the economy, population levels.
+![Figure: Yoshida Shoin (Source: Tosajuku Future Design workshop materials)](figures/L10/yoshida.jpg){width="300"}
 
-- **Global pollution**. Many developed economies have seen a reduction in industry and growth in the service sector, but they are still importing goods from developing countries. In that sense, they are exporting environmental degradation. Pollution may reduce in the UK, US, but countries who export to these countries are seeing higher levels of environmental degradation. One example is with regard to deforestation. Higher-income countries tend to stop the process of deforestation, but at the same time, they still import meat and furniture from countries who are creating farmland out of forests.
+- Now replace "dream" with "bold vision".
 
-- **Growth leads to greater resource use**. Some economists argue that there is a degree of reduced environmental degradation post-industrialization. But, if the economy continues to expand, then inevitably some resources will continue to be used in greater measure. There is no guarantee that long-term levels of environmental degradation will continue to fall.
+- A bold vision has a **striking edge**: it is differentiated and original, not ordinary.
 
-- **Countries with the highest GDP have highest levels of CO2 emission**. For example, US has CO2 emissions of 17.564 tonnes per-capita. Ethiopia has by comparison 0.075 tonnes per-capita. China’s CO2 emissions have increased from 1,500 million tonnes in 1981 to 8,000 million tonnes in 2009.
+  1.  It is an exciting, short statement of the future that others want to share, too. You can picture it.
+  2.  It guides you whenever you are unsure what to decide or do.
 
-## Trade liberalization and Environmental Kuznets Curve
+- The gap between where you are today and your vision is the **new problem you set yourself**. In other words, a bold vision sets a new mission.
 
-- Trade liberalization is often advocated on the grounds that it will promote economic growth. To the extent that it succeeds in accomplishing this end, it will raise per-capita income. Will this improve or worsen environmental quality? It depends which side of the environmental Kuznets curve an economy is on. In their original paper, which was in part a response to critics of the North American Free Trade Agreement who argued that the agreement would be environmentally harmful, Grossman and Krueger suggested that Mexico might be on the right side of the curve---that is, to the extent that NAFTA raises Mexican income, it might actually lead to a reduction in environmental damage.
+```{mermaid}
+flowchart BT
+  A["Current state<br>where you are today"] -->|"Gap = new mission"| B["Bold vision<br>the future you picture"]
+```
 
-- However, the environmental Kuznets curve does not, by any means, necessarily imply that globalization is good for the environment. In fact, it's fairly easy to make the argument that at a world level, globalization has indeed harmed the environment---at least so far.
+DEFINITION: A bold vision is a short, exciting picture of your future that has a striking edge (it is differentiated and original) and guides your decisions and actions.
 
-- This argument would run as follows: The biggest single beneficiary of globalization has arguably been China, whose export-led economy has experienced incredible growth since 1980. Meanwhile, the single biggest environmental issue is surely climate change: There is broad scientific consensus that emissions of carbon dioxide and other greenhouse gases are leading to a rise in the Earth's average temperature.
+### 日本語
 
-- China's boom has been associated with a huge increase in its emissions of carbon dioxide. Figure 9c shows carbon dioxide emissions of the United States, Europe, and China from 1980 to 2011. In 1980, China was a minor factor in global warming; by 2008, it was, by a substantial margin, the world's leading emitter of greenhouse gases. It's important to realize, though, that the problem here isn't globalization per se---it's China's economic success, which has to some extent come as a result of globalization. And despite environmental concerns, it's difficult to argue that China's growth, which has raised hundreds of millions of people out of dire poverty, is a bad thing.
+> 夢なき者に理想なし、理想なき者に計画なし、計画なき者に実行なし、実行なき者に成功なし。故に、夢なき者に成功なし。 ― 吉田松陰
 
-![Figure: Carbon Dioxide Emissions (The rapid economic growth of China has turned it from a minor factor in climate change to the world's largest emitter of carbon dioxide.)](figures/L10/L10_3.jpg){width="607"}
+![図：吉田松陰（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L10/yoshida.jpg){width="300"}
 
-## The Problem of "Pollution Havens"
+- 「夢」を「尖ったビジョン」に置き換えてみましょう。
 
-When ships get too old to continue operating, they are disassembled to recover their scrap metal and other materials. One way to look at "ship-breaking" is that it is a form of recycling: Instead of leaving a ship to rust, a ship-breaking firm extracts and reuses its components. Ultimately, this salvaging means that less iron ore needs to be mined, less oil extracted, and so on. One might expect ship-breaking to be good for the environment. The task itself, however, can be environmentally hazardous: Everything from the residual oil in a ship's tanks to the plastic in its chairs and interior fittings, if not handled carefully, can be toxic to the local environment.
+- 尖ったビジョンには**「ハッとする」尖り**があります。差異化・独自性があり、ありきたりではありません。
 
-Pollution is the classic example of a negative externality---a cost that individuals impose on others but don't pay for. That's why pollution is a valid reason for government intervention. However, different forms of pollution have very different geographical reach---and only those that extend across national boundaries obviously justify international concern.
+  1.  自分だけでなく他の人も共感する、ワクワク感のある短いステートメント。映像が浮かびます。
+  2.  意思決定や行動に迷った時の指針になります。
 
-Thus, to the extent that Indian ship breaking pollutes the local environment. this is a problem for India; it's less clear that it is a problem for other countries. Similarly, air pollution in Mexico City is a problem for Mexico; it's not clear why it's a valid U.S. interest. On the other hand, emissions of carbon dioxide affect the future climate for all countries: They're an international externality and deserve to be the subject of international negotiation.
+- 現状とビジョンのギャップが、**自分で設定する新しい課題**になります。つまり、尖ったビジョンの着想は、新しいミッションの設定です。
 
-![](figures/L10/Shipbreaking-1200x675.jpg){fig-align="center"}
+```{mermaid}
+flowchart BT
+  A["現状<br>今の自分"] -->|"ギャップ＝新しいミッション"| B["尖ったビジョン<br>思い描く未来"]
+```
 
-**References:**
+定義：尖ったビジョンとは、「ハッとする」尖り（差異化・独自性）を持ち、意思決定や行動の指針となる、ワクワクする短い未来像のことです。
+:::
 
-1.  Paul Krugman, Maurice Obstfeld, and Marc Melitz, International Trade: Theory and Policy, 11th edition.
+## How economic activity has changed
+
+::::: panel-tabset
+### English
+
+| Stage | Society | Exchange | Wealth and capital | From about |
+|:------------|:------------|:------------|:-------------------|:------------|
+| 1 | Hunter-gatherer society | Barter | No strict idea of wealth or capital | \_\_\_ years ago |
+| 2 | Agricultural society | Exchange by money | Ideas of capital, rich and poor take shape | \_\_\_ years ago |
+| 3 | Industrial society | Mass production, mass consumption | Pursuit of material wealth; gaps between rich and poor. Capital: tangible and intangible technology, knowledge and culture | \_\_\_ years ago |
+
+::: {layout-ncol="3"}
+![Hunter-gatherer society](figures/L10/hunter.jpg)
+
+![Agricultural society](figures/L10/farming.jpg)
+
+![Industrial society: gaps between rich and poor](figures/L10/gaps.jpg)
+:::
+
+- Quiz: how many years ago did each stage begin? We answer this together in class.
+
+### 日本語
+
+| 段階 | 社会 | 交換 | 富と資本 | 始まり |
+|:-------------|:-------------|:-------------|:---------------|:-------------|
+| 1 | 狩猟採集社会 | 物々交換 | 厳密な貧富や資本の概念は無い | 約\_\_\_年前から |
+| 2 | 農耕社会 | 貨幣による交換 | 資本と貧富の概念が形成される | 約\_\_\_年前から |
+| 3 | 産業社会 | 大量生産・大量消費 | 物質的豊かさの追求と、貧富などの格差。資本：有形と無形の技術・知識・文化 | 約\_\_\_年前から |
+
+::: {layout-ncol="3"}
+![狩猟採集社会](figures/L10/hunter.jpg)
+
+![農耕社会](figures/L10/farming.jpg)
+
+![産業社会：貧富などの格差](figures/L10/gaps.jpg)
+:::
+
+- クイズ：それぞれの段階は、何年前に始まったでしょう？授業で一緒に考えます。
+:::::
+
+## Differentiation as the source of profit
+
+::::: panel-tabset
+### English
+
+- Capitalism keeps asking people, organisations and society to **differentiate** in search of profit. What makes a difference has moved from place, to production, to meaning.
+
+| Period | Source of difference | What it means |
+|:----------------|:--------------------------------|:---------------------|
+| 15th–18th century | **Place** | From farming to industry: profit from physical and geographic conditions, moving goods, resources and labour from A to B. |
+| 19th–20th century | **Production** | Growing industry: profit from the production process, built on factories, machines and transport networks. Valued: solving problems that already have answers. |
+| 21st century | **Meaning** | The information age: profit from meaning and significance, turning information into knowledge, stories and lived skill. Rising value: setting a vision and new problems, and acting on them. |
+
+::: {layout-ncol="3"}
+![Place: trade by sea](figures/L10/port.jpg)
+
+![Production: the factory line](figures/L10/factory.jpg)
+
+![Meaning: the information age](figures/L10/digital.jpg)
+:::
+
+- **The more you differ, the more value you create.**
+
+![Figure: Standing out from the crowd (Source: Tosajuku Future Design workshop materials)](figures/L10/yellowbird.jpg){width="600"}
+
+- Work that others, machines or AI can also do is easy to replace, so it earns less over time.
+- Work only you can do is hard to replace, so it creates value that others thank you for.
+
+### 日本語
+
+- 資本主義は、人々・組織・社会に、利潤を求めて**差異化**することを求め続けます。差異の源泉は、場所から生産へ、そして意味へと移ってきました。
+
+| 時代 | 差異の源泉 | 内容 |
+|:------------------|:-----------------------------------|:------------------|
+| 15〜18世紀 | **場所** | 農耕社会から産業社会への過渡期。物理的・地理的条件による差異化（商品・資源・労働をAからBへ）。 |
+| 19〜20世紀 | **生産** | 成長期の産業社会。生産過程による差異化。工場・機械・交通網などの有形資本が重要。価値：答えのある課題を解く能力。 |
+| 21世紀 | **意味** | 情報の時代。意味と意義による差異化。情報の知識化・物語化・身体化。価値が増大：ビジョン・課題設定・継続実行能力。 |
+
+::: {layout-ncol="3"}
+![場所：海の交易](figures/L10/port.jpg)
+
+![生産：工場の生産ライン](figures/L10/factory.jpg)
+
+![意味：情報の時代](figures/L10/digital.jpg)
+:::
+
+- **周りと異なるほど、価値を生み出せます。**
+
+![図：周りと異なる存在（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L10/yellowbird.jpg){width="600"}
+
+- 他の人・機械・AIでも出来る仕事は、代わりがきくため、時間とともに稼げなくなります。
+- 貴方にしか出来ない仕事は、代わりがきかず、人から感謝される価値を生みます。
+:::::
+
+## Capital
+
+::: panel-tabset
+### English
+
+DEFINITION: Capital is anything you can accumulate that raises productivity and creativity.
+
+- Capital exists at four levels: the individual, the group, the organisation and society.
+
+|   | Intangible capital | Tangible capital |
+|:-------------|:------------------------------|:--------------------------|
+| **Individual** | Human: knowledge, skills, experience, health, confidence, values, vision and problem-setting ability | Personal: home, PC, car, tools, savings, muscle |
+| **Group** | Relational: trust, teamwork, shared understanding, communication, fellowship | Shared: common spaces, shared equipment and tools |
+| **Organisation** | Intellectual: know-how, technology, patents, data, brand, culture, processes | Physical and financial: offices, factories, machines, land, funds |
+| **Society** | Social and cultural: language, social trust, laws, culture, norms, education, networks | Infrastructure and nature: roads, rail, schools, hospitals, energy, forests, water |
+
+- The more kinds of capital you build, and the more unusual the mix, the more you stand out.
+
+- **Combine unusual experiences into your edge.** Experiences and capital A, B, C, D, E and F, combined in your own way, become work only you can do: value that other people, other companies, AI and IT can't create.
+
+![Figure: Combining your own experiences and capital (Source: Tosajuku Future Design workshop materials)](figures/L10/combine.jpg){width="500"}
+
+- **How much value do you create?**
+
+$$
+\text{Value} = \text{Better impact} \times \text{How long it lasts}
+$$
+
+- The value you create, and the thanks you receive, become your income.
+
+### 日本語
+
+定義：資本とは、蓄積出来るモノやコトのうち、生産性と創造性を高めるものです。
+
+- 資本は、個人・グループ・組織・社会の4つのレベルに存在します。
+
+|   | 無形資本 | 有形資本 |
+|:---------------|:---------------------------|:---------------------------|
+| **個人** | 人的資本：知識、スキル、経験、健康、自信、価値観、ビジョン課題設定能力、継続実行能力 | 個人資産：住宅、PC、自動車、道具、金融資産、筋肉 |
+| **グループ** | 関係資本：信頼、チームワーク、共通理解、コミュニケーション、仲間意識 | 共有資産：共同スペース、共有の設備・道具 |
+| **組織** | 知的・組織資本：ノウハウ、技術、特許、データ、ブランド、組織文化 | 物的・金融資本：オフィス、工場、機械、土地、資金 |
+| **社会** | 社会関係・文化資本：言語、社会的信頼、法律・制度、文化、規範、教育水準 | 社会インフラ・自然資本：道路、鉄道、学校、病院、エネルギー設備、森林、水 |
+
+- 資本を蓄積するほど、異なる資本を掛け算するほど、自分が尖り始めます。
+
+- **独自の経験・資本の掛け算が尖りになります。** 経験・資本A、B、C、D、E、Fを自分なりに組み合わせると、他社・他者・AI・ITでは出来ない価値創造、つまり貴方にしか出来ない仕事になります。
+
+![図：独自の経験・資本の掛け算（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L10/combine.jpg){width="500"}
+
+- **どれだけの価値を生み出せるか？**
+
+$$
+\text{価値} = \text{より良いインパクト} \times \text{インパクトの継続時間}
+$$
+
+- 価値創造・感謝の量が、貴方の収入になります。
+:::
+
+## No bold vision, no new problem
+
+::: panel-tabset
+### English
+
+| Vision          | Problem you can see       |
+|:----------------|:--------------------------|
+| No vision       | The problem is never seen |
+| Ordinary vision | An ordinary problem       |
+| Bold vision     | A new problem             |
+
+- Without a new problem, nothing new gets created, so no new value.
+
+- **Change your mind, and your life changes:** mind → attitude → action → habit → character → destiny → life.
+
+- Vision, mission and strategy can each be conceived, set and acted on. The ability to set a vision and keep acting on it can be learned (Nomura, 2005).
+
+### 日本語
+
+| ビジョン             | 見える課題             |
+|:---------------------|:-----------------------|
+| ビジョン無し         | 課題を認識出来ていない |
+| ありきたりなビジョン | ありきたりな課題       |
+| 尖ったビジョン       | 新しい課題             |
+
+- 新しい課題が無ければ、新しい価値創造にも繋がりません。
+
+- **心が変われば、人生が変わる：** 心 → 態度 → 行動 → 習慣 → 人格 → 運命 → 人生。
+
+- ビジョン・ミッション・ストラテジーは、それぞれ着想・設定・実行できます。「ビジョン課題設定・継続実行能力」は後天的に伸ばせます（野村、2005）。
+:::
+
+## Three approaches to a bold vision
+
+::::: panel-tabset
+### English
+
+![Figure: How do we find a bold vision? (Source: Tosajuku Future Design workshop materials)](figures/L10/thinkers.jpg){width="400"}
+
+| Approach | View | Question | Time |
+|:-------------------|:---------------|:-------------------|:---------------|
+| 1\. Experience and capital | Inward | What do you love and are good at, and what distinctive experience could you build from it? | 4 min |
+| 2\. Discomfort | Outward | What feels wrong, odd or dull to you? It may be a problem only you have noticed. | 4 min |
+| 3\. Future design | Time | How has the world changed from the past to now, and how will it change in the next 20 years? | 4 min, then discussion |
+
+### Approach 1: experience and capital
+
+1.  List many things you have enjoyed, liked and been good at in your life so far.
+2.  Starting from them, what exciting experiences and capital do you want to build next, unlike anyone else's?
+3.  Write them in the online form (memo 2).
+
+![Figure: Build experience unlike anyone else's](figures/L10/leafcow.jpg){width="300"}
+
+- Why it works: something only you can do may be hiding in those experiences.
+
+### Approach 2: discomfort
+
+1.  List the discomforts you notice in daily life, your studies, your town and society.
+2.  For each, ask: why does this bother me, when others seem not to notice?
+3.  Write them in the online form (memo 3).
+
+![Figure: Point out what feels wrong](figures/L10/samurai.jpg){width="300"}
+
+- Why it works: that discomfort may be a problem only you have noticed.
+
+### Approach 3: future design
+
+- Future design asks us to look across generations: past generations (100, 50 and 20 years ago), us today (2026) and future generations (2046).
+
+- 2 minutes, past to now: how have Japan and Kochi changed in the world over 100, 50 and 20 years? What existed then and still exists, what has gone, and what is new?
+
+- 2 minutes, now to 2046: what will still exist in 20 years, what will have vanished, and what will be new?
+
+::: {layout-ncol="2"}
+![Then: the horse carriage](figures/L10/carriage.jpg)
+
+![Now: the car](figures/L10/car.jpg)
+:::
+
+- Write both in the online form (memo 4).
+
+DEFINITION: Future design is an approach in which people take the standpoint of future generations, and design today's society and decisions from that standpoint (Saijo, 2020).
+
+### 日本語
+
+![図：尖ったビジョンはどうやって見つけるの？（出典：土佐塾フューチャー・デザイン・ワークショップ資料）](figures/L10/thinkers.jpg){width="400"}
+
+| アプローチ | 視点 | 問い | 時間 |
+|:-------------------------|:---------------|:---------------|:---------------|
+| 1\. 経験・資本蓄積 | 内向的 | 好きな事・得意な事は何か。そこからどんな独自の経験を築けるか？ | 4分 |
+| 2\. 違和感・面白く無い | 外向的 | 何に違和感や面白く無さを感じるか？自分しか気付いていない問題かもしれない。 | 4分 |
+| 3\. フューチャー・デザイン | 時系列的 | 過去から現在、世界はどう変わったか。これから20年でどう変わるか？ | 4分＋討論 |
+
+### アプローチ1：経験・資本蓄積
+
+1.  これまでの人生で、面白かった事・好きな事・得意な事を数多く書き出します。
+2.  それらを起点に、人と異なる、ワクワクする経験や資本蓄積をこれからどう重ねたいか考えます。
+3.  オンラインフォームに記入します（メモ欄②）。
+
+![図：人と異なる経験を重ねる](figures/L10/leafcow.jpg){width="300"}
+
+- なぜ効くのか：その経験の中に、自分にしか出来ない事が隠れているかもしれません。
+
+### アプローチ2：違和感・面白く無い
+
+1.  日常生活、学び、地域、社会の中で感じる違和感を書き出します。
+2.  それぞれについて、なぜ自分は気になるのに、他の人は気にしないのかを考えます。
+3.  オンラインフォームに記入します（メモ欄③）。
+
+![図：違和感を指摘する](figures/L10/samurai.jpg){width="300"}
+
+- なぜ効くのか：その違和感や面白く無さは、自分しか気付いていない問題である可能性があります。
+
+### アプローチ3：フューチャー・デザイン
+
+- フューチャー・デザインでは、世代を超えて考えます。過去世代（100年前・50年前・20年前）、今の私たち（2026年）、将来世代（2046年）です。
+
+- 2分・過去から現在へ：100年前、50年前、20年前から現在へ、世界の中で日本と高知はどう変化してきたか？過去にあって今もあるもの、無くなったもの、過去に無くて今あるものは何か？
+
+- 2分・現在から2046年へ：今あって20年後もあるもの、無くなるもの、今無くて20年後に新しくあるものは何か？
+
+::: {layout-ncol="2"}
+![過去：馬車](figures/L10/carriage.jpg)
+
+![現在：自動車](figures/L10/car.jpg)
+:::
+
+- 両方をオンラインフォームに記入します（メモ欄④）。
+
+定義：フューチャー・デザインとは、人々が将来世代の立場に立ち、その立場から今の社会や意思決定をデザインする方法です（西條、2020）。
+:::::
+
+## Group discussion: now you all live in 2046
+
+::: panel-tabset
+### English
+
+- Every member of your group is a future design leader. Write "2046" on your name card and speak as a person living then. (15 minutes)
+
+- **Round 1, 5 minutes: life in 2046.** Each member, 1 minute: what is your life like, and what is society like around you?
+
+- **Round 2, 10 minutes: looking back at 2026.** What would we thank the people of 2026 for? What would we blame them for?
+
+- Rules:
+
+  1.  Speak in the present tense, as if it is 2046. No "but today we can't…".
+  2.  One member types the group's 5 key ideas into the group form.
+
+### 日本語
+
+- グループ全員がフューチャー・デザインのリーダーです。名札に「2046」と書き、その時代に生きる人として話しましょう（15分）。
+
+- **ラウンド1・5分：2046年の暮らし。** 1人1分ずつ：あなたの暮らしはどうなっていますか？周りの社会はどうですか？
+
+- **ラウンド2・10分：2026年を振り返る。** 2026年の人々の何に感謝しますか？何を責めますか？
+
+- ルール：
+
+  1.  2046年にいるつもりで、現在形で話します。「でも今は無理…」は禁止です。
+  2.  1人が、グループの主なアイデア5つをグループ用フォームに入力します。
+:::
+
+## Draft your bold vision
+
+::: panel-tabset
+### English
+
+- Using all three approaches, complete these sentences in the online form (memo 5). (5 minutes)
+
+  - In 20 years, I am …
+  - I do the work that only I can do: …
+  - I help create a society where …
+
+- Check your draft:
+
+  - Does it have a striking edge?
+  - Could anyone else say the same?
+  - Can you picture it?
+  - Would it guide a decision?
+
+### 日本語
+
+- 3つのアプローチをすべて使い、オンラインフォームで次の文を完成させます（メモ欄⑤）（5分）。
+
+  - 20年後、私は……
+  - 自分にしか出来ない仕事として……
+  - ……な社会の実現に貢献している。
+
+- 下書きを確認しましょう：
+
+  - 「ハッとする」尖りがあるか？
+  - 他の人でも言えることではないか？
+  - 映像が浮かぶか？
+  - 迷った時の指針になるか？
+:::
+
+## Homework and survey
+
+::: panel-tabset
+### English
+
+- **Before Lecture 13:** sharpen your bold vision and keep polishing it: the person you want to be, the work only you can do, and the society you want to create.
+
+- Submit it in the online form by **\[date\]**.
+
+- In Lecture 13 we turn your vision into a mission and a strategy.
+
+- **Right after the session:** answer the survey (10 minutes) in Qualtrics, using the QR code on the last slide.
+
+### 日本語
+
+- **第13回までに：** 尖ったビジョンを磨き続けてください。未来のなりたい自分、自分にしか出来ない仕事、実現したい社会です。
+
+- **\[日付\]**までにオンラインフォームで提出してください。
+
+- 第13回では、ビジョンをミッションとストラテジーにつなげます。
+
+- **セッションの直後：** 最後のスライドのQRコードから、Qualtricsで調査（10分）に回答してください。
+:::
+
+**References（参考文献）:**
+
+1.  Nomura, K. (2005). *Nomura Note*（野村克也『野村ノート』）. Shogakukan, Tokyo.
+
+2.  Saijo, T. (2020). Future Design: Bequeathing Sustainable Natural Environments and Sustainable Societies to Future Generations. *Sustainability*, 12(16), 6467.
+
+3.  Iwai, K. (2009; 2014), and Maruyama, S. and NHK "Capitalism of Desire" production team（丸山俊一・NHK「欲望の資本主義」制作班）, as cited in the Tosajuku Future Design workshop materials (2026).
+
+4.  Research Institute for Future Design, Kochi University of Technology (2026). Tosajuku Future Design Workshop materials.
